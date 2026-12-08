@@ -4,7 +4,7 @@ Make short videos in approved Remotion styles from a script and a voice-over: `/
 
 Install (private repo: the Mac needs GitHub access, `gh auth login` then `gh auth setup-git`):
 
-    /plugin install video-skill --marketplace <owner>/<repo>
+    /plugin install video-skill --marketplace WalidCherifi31/video-skill
 Built by `tools/build-plugin.mjs` from the repo; do not edit here.
 
 - Styles: kinetic-editorial 0.7.1

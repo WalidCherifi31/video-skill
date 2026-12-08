@@ -2,6 +2,9 @@
 
 Each entry: date · what changed · where · outcome / approval.
 
+## 2026-12-09: pushed to GitHub
+- User: "create new repo and push". Private repo created with gh: https://github.com/WalidCherifi31/video-skill, `main` pushed. Plugin README install line filled in (`/plugin install video-skill --marketplace WalidCherifi31/video-skill`); marketplace validation passes without warnings.
+
 ## 2026-12-09: Skill approved, first commit
 - User approved the build. `git init` (branch `main`), `.gitignore` widened to leave out every `keyframes/` folder. First commit `9fa5793`: 202 files (library, engine, skill, built plugin, marketplace, kinetic pilot without renders). Push waits for the user's private GitHub repo.
 

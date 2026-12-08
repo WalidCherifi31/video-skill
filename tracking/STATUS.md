@@ -22,7 +22,7 @@ A reusable Remotion video system: pick a **style** and an orientation, give a **
 | 8 | Motion + sound draft v03 | ✅ approved 2026-12-08 (`drafts/v03-540p.mp4`) |
 | 9 | Second test: **rebuild** from the same script + VO (user's choice) | ✅ run; 9 style.md gaps found, waiting on the user |
 | 9b | **User edits after the rebuild** (one grid kind, lighter grid, no corner text, arc captions) | ✅ built (style 0.8.0-draft); stills + test clip waiting on approval |
-| 10 | Build the Skill: plugin on a private GitHub marketplace (`SKILL-PLAN.md`) | ✅ built, tested, approved; committed (`9fa5793`); push pending |
+| 10 | Build the Skill: plugin on a private GitHub marketplace (`SKILL-PLAN.md`) | ✅ built, tested, approved; pushed to private repo `WalidCherifi31/video-skill` |
 
 ## Style `kinetic-editorial`: APPROVED 2026-12-08 (ready for the Skill phase)
 User asked to copy the style of a reference video (17.9 s, English VO) and save it as a new style. Analysed frame by frame (frames every 0.5 s and 0.1 s around transitions, colours sampled, grid measured, audio transcribed and measured).
@@ -47,11 +47,11 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - Stills: `videos/2026-12-08-dental-booking/keyframes/v04/` (`sheet-v.png`, `sheet-h.png`). Test clip (0–22 s, mastered): `drafts/v04-arc-test.mp4`. Sync check at 8 onsets: `drafts/v04-arc-sync-check.png`.
 
 ## Next
-- Skill (phase 10) **built** (SKILL-PLAN.md → "Built"): generic engine (contract + generated registry; 30/30 stills identical), STYLE-SCHEMA.md + check, specs → scenes tool, make-video skill, plugin build + marketplace (validated), end-to-end test from a fresh workspace (3-scene video to a mastered 1080p final). Git: repo initialised, first commit `9fa5793` (2026-12-09); push when the user gives the private repo.
+- Skill (phase 10) **built** (SKILL-PLAN.md → "Built"): generic engine (contract + generated registry; 30/30 stills identical), STYLE-SCHEMA.md + check, specs → scenes tool, make-video skill, plugin build + marketplace (validated), end-to-end test from a fresh workspace (3-scene video to a mastered 1080p final). Git: pushed to the private repo https://github.com/WalidCherifi31/video-skill (2026-12-09). A plugin release = bump `skill/plugin.json` version, `node tools/build-plugin.mjs`, commit, push.
 - After approval: render + master full draft v04; then write the remaining rebuild gaps into style.md; then the Skill build.
 
 ## Waiting on the user
-- Push: create a private GitHub repo and give its name (then I add the remote, push `main`, and put `<owner>/<repo>` in the plugin README's install line). Load test in your own session: `/plugin marketplace add "/Users/walidcherifi/Desktop/Video Skill"`, `/plugin install video-skill@video-skill`, then `/video-skill:make-video`.
+- Load test in your own session: `/plugin marketplace add WalidCherifi31/video-skill`, `/plugin install video-skill@video-skill`, then `/video-skill:make-video` (not yet run: the CLI here is signed out).
 - Approve the arc captions / grid / no-HUD look (stills + test clip), or say what to change.
 - Grid kind: dots (current default), lines or dashed.
 - Key-word gap is settled by the arc; still open from the rebuild: hand offsets (fixed rule vs per-video nudges).
