@@ -1,0 +1,51 @@
+# Video System — Agreed Decisions (2026-12-08)
+
+## Goal
+Remotion-based system: pick a **style** + orientation, give a **script + voice-over**, get an MP4 that follows the style consistently.
+
+## Per-video pipeline
+1. Inputs: script (always — avoids transcription), voice-over file, optional brand assets (logo, colours, screenshots).
+2. Timing: local `whisper-cli` word timestamps, aligned to the script (script = truth for words, Whisper = timing).
+3. Ask orientation first: **vertical 1080×1920** (Reels/TikTok) or **horizontal 1920×1080** (YouTube). MP4, 30 fps.
+4. Text direction follows script language: Arabic → RTL, English → LTR.
+5. If the script has no on-screen text track, the skill writes it → **user approves** before rendering.
+6. **Text storyboard → user approves** before rendering.
+7. Everything built in code (SVG, icon libraries, Lottie, three.js, user images). Icons8 icons / Ouch illustrations allowed through the Icons8 skills and MCP, stored per video (decided 2026-12-08, R2). **No AI-generated images.** If a style needs an asset the model can't build, the skill asks the user for it.
+8. Review: 540p draft MP4 per iteration; 1080p final after approval (Remotion Studio for scrubbing when needed).
+
+## Styles
+- Folder `styles/<name>/`: `style.md` (mandatory; version + changelog) + optional `components/`, `assets/`, `references/`.
+- Every style supports **vertical and horizontal** (shared identity + per-orientation layout rules).
+- Captions: **full, word-synced captions of the whole VO** (decided 2026-12-08, R1), not key phrases. How they look is a per-style rule (pilot style since 0.8.0: arc captions, the spoken word highlighted at the top of the arc).
+- Illustrations follow the script: **one illustration per spoken idea**, its action on the word that names it; a silent viewer must get the idea from the pictures and transitions alone (storyboard "muted read" column).
+- Pilot style decision (2026-12-08, R2): **one plain ground for the whole video** (off-white or gray), colour only in the illustrations (vivid hues), and **no cuts**: scenes flow by shape morph. Recorded in the style's style.md §3 and §8.
+- Colour **roles** (background, surface, primary, accent, text…) each marked **brand-replaceable** or **locked**; brand colours fill only replaceable roles; a contrast guard falls back to the style colour. No brand colours → style palette.
+- Missing logo → generate an SVG logo in code, once, saved to the brand kit.
+- Sound: the style defines the **rules** (music or not, which events may sound, timing, levels, mastering). The **sounds belong to each video**: picked per scene from the Soundza MCP after storyboard approval, stored in `videos/<slug>/sfx/` with a manifest and licence; never in the style's `assets/`. Master to −14 LUFS / ≤ −1 dBTP.
+- Reference videos: dropped into the project; frames extracted with ffmpeg (scene detection + dense sampling) and studied frame by frame; copy motion language, not brand assets.
+
+## Brand kits & projects
+- `brands/<app>/` stores logo, colours, generated SVG logo — reused across videos.
+- `videos/<date>-<slug>/` holds inputs, timings, storyboard, keyframes, renders; records the style version used.
+
+## Style creation (pilot) process
+1. Description and/or reference video.
+2. Text storyboard → **5 vertical keyframes** (hero frame = scene fully built, rendered from the real scene code).
+3. Draft `style.md` grows with every approved decision.
+4. Motion phase: transitions, camera, VO sync; 540p drafts.
+5. Style **approved** when: 5 vertical keyframes ✔ · 2 horizontal keyframes ✔ · full motion video ✔ · `style.md` complete ✔ · a **second, different VO** produces an approved video from the style folder alone ✔.
+- The "5 keyframes" rule applies only to style creation, not to production videos.
+- **2026-12-08, user's choice:** the second test of the pilot uses the **same script and voice-over**, not a different VO. It runs as a clean **rebuild**: a new video folder made from `style.md` and the tools alone (no copying of the pilot's `film.ts`, storyboard or timing), with no edits to the style's components. What `style.md` fails to decide is logged as a gap and fixed in the style. This proves the style folder can reproduce a film; it does not prove the style on a new topic (that check moves to the first real production video).
+
+- **2026-12-08:** second style `kinetic-editorial` started from a user reference video (analysis → `style.md` draft); it follows the same creation process (storyboard → 5 vertical keyframes → horizontal → motion → sound). A reference video is studied for its style only; its script, wording and compositions are never copied.
+- **2026-12-08, user's choice:** the second test of `kinetic-editorial` is also a clean **rebuild** from the same dental script and VO (same rules as the pictogram rebuild above). Object source: code-drawn objects **plus Icons8** (user's choice); how Icons8 fits the style is settled before the rebuild starts.
+
+- **2026-12-08, user's choice (after the kinetic rebuild re-run):** a video's **storyboard scene specs** (one block per scene: lines, roles, colours, sizes, boxes, object actions on words) are the contract. They are filled in from the style's rules, approved with the keyframes, and `film.ts` is built from them. A style's layout rules give defaults for a new video; they are not expected to reproduce a film on their own.
+
+## Skill phase (decided 2026-12-08, user)
+- **Form:** a Claude Code **plugin** in a **private GitHub repo** that is also its marketplace (install with `/plugin marketplace add` + `/plugin install`).
+- **Libraries:** styles and brand kits live in **this project** (the repo). The plugin is built from it.
+- **Styles offered:** **approved only** (today `kinetic-editorial`); `pictogram-motion` joins when approved.
+- **Scope of version 1:** **make a video** (style + orientation + script + VO → approved MP4). New styles are made by hand following the style schema.
+- **Repo contents from videos/:** the approved kinetic pilot as a worked example; renders and other test folders left out.
+- Plan for approval: `SKILL-PLAN.md` (mandatory style.md sections, workspace, engine contract, workflow).

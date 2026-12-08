@@ -1,0 +1,7 @@
+{
+  "name": "video-skill",
+  "version": "0.1.0",
+  "description": "Make short videos in approved Remotion styles from a script and a voice-over, with approval at each stage (storyboard, keyframes, motion, sound, final).",
+  "author": {"name": "Video Skill"},
+  "keywords": ["video", "remotion", "motion design", "voice-over", "reels"]
+}

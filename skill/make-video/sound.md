@@ -1,0 +1,65 @@
+# Sound (stage 6)
+
+Read the style's §11 first. It decides:
+- music or not (kinetic-editorial: **SFX only**);
+- the sound **roles** and when each fires;
+- a **brief per role** (what it should sound like);
+- levels and the master.
+
+The video owns its sound files (DECISIONS.md); the style owns no sounds.
+
+## 1. Start from a sound kit
+The worked example `videos/_example-*/sfx/` has a full, approved kit for kinetic-editorial: 19 Soundza files, `manifest.json` with peaks, `index.ts` with gains, `SOUNDZA-LICENSE.txt`.
+
+**Default:**
+1. Copy that folder to `videos/<slug>/sfx/`.
+2. Fix the import path in `index.ts`: `../../../styles/…` stays the same depth.
+3. Copy the example's sound book from its `film.ts`, the `sound` object.
+
+Then replace only the sounds whose role doesn't fit this video, or that the user wants changed. Tell the user you started from the approved kit.
+
+## 2. Picking a new sound (Soundza MCP)
+1. `search_sounds` with the role's brief from style.md §11. Prefer `ai_generated: false`; keep it short.
+2. `download_sound` gives a URL that **expires in about 15 minutes**. Download it right away with `curl -L -o videos/<slug>/sfx/soundza-<name>.wav "<url>"`.
+3. Add it to `sfx/manifest.json`: `soundza_id`, `title`, `page`, `ai_generated`. `tools/sfx_peaks.py` fills `duration` and `peak`.
+4. Keep `SOUNDZA-LICENSE.txt` in the folder: free for commercial use, no attribution required, no redistributing the files on their own.
+
+Then:
+```
+python3 tools/sfx_peaks.py videos/<slug>/sfx
+```
+Every file gets its `peak`: the sound starts at hit − peak, so its loudest moment lands on the hit.
+
+## 3. Wire it
+In `sfx/index.ts`:
+```ts
+const sfx = (src, file, gain, maxDur?) => ({src, peak: M[file].peak, gain, maxDur});
+export const S = {zoom: sfx(zoomWav, 'soundza-….wav', 0.36), …};
+```
+`maxDur` cuts a long file, with a 4-frame fade.
+
+In `film.ts`:
+- import `{S}` from `./sfx`;
+- set `const sound: KSoundBook = {'cut.zoom': S.zoom, 'cut.push': [S.swishA, S.swishB], …}`. A list rotates.
+- A role with no sound stays silent.
+
+Add a sound-only check composition to the default export:
+```ts
+export default defineVideo({style: '…', film, formats: ['vertical'], variants: {sfxcheck: {film: {...film, voiceOver: undefined}, format: 'vertical'}}});
+```
+
+## 4. Level check
+1. Render the SFX alone: `npx remotion render src/index.ts <FilmId>-sfxcheck /tmp/…/sfx.wav --codec=wav`. Use your scratch folder.
+2. Mix it with the VO and measure, using ffmpeg `amix=normalize=0` and `ebur128`.
+3. **The VO + SFX mix should be about 0.5–1 LU louder than the VO alone.** If it's more, lower the loud roles; if less, raise the quiet ones.
+4. Rules from the pilot:
+   - thumps low (≈ 0.15);
+   - a ring under speech ≈ 0.4;
+   - ticks, keys and shimmer can sit higher.
+5. Listen for the cues that matter: the role of every object action must be audible on its word.
+
+## 5. Draft
+Render and master the 540p draft (render.md), send it, and stop for approval. In `VIDEO.md`, log:
+- the kit used;
+- the sounds replaced;
+- the level result.

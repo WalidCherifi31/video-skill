@@ -1,0 +1,36 @@
+{
+  "name": "video-style-system",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "register": "node tools/register.mjs",
+    "studio": "node tools/register.mjs && remotion studio src/index.ts",
+    "render": "node tools/register.mjs && remotion render src/index.ts",
+    "still": "node tools/register.mjs && remotion still src/index.ts",
+    "check": "node tools/register.mjs && tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "4.0.549",
+    "@remotion/layout-utils": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@fontsource/alexandria": "5.3.1",
+    "@fontsource/amiri": "^5.3.1",
+    "@fontsource/anton": "^5.3.1",
+    "@fontsource/aref-ruqaa": "^5.3.1",
+    "@fontsource/dm-mono": "5.3.1",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@fontsource/inter-tight": "5.3.1",
+    "@fontsource/lalezar": "^5.3.1",
+    "@fontsource/unbounded": "^5.3.1",
+    "@types/react": "19.3.3",
+    "typescript": "7.0.2"
+  }
+}

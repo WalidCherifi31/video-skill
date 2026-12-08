@@ -1,0 +1,26 @@
+Sounds from Soundza — https://soundza.com
+=========================================
+Licensed under the Soundza Standard License: https://soundza.com/license
+Free for commercial and personal use. No attribution required. If this project is shared publicly, a link to soundza.com is appreciated, e.g. 'Sound effects: soundza.com'.
+Do not redistribute the files on their own or in a sample pack, resell them, or train AI on them.
+
+Sounds:
+- soundza-bright-thump-ui-tap.wav — "Bright Thump UI Tap" — https://soundza.com/sound/bright-thump-ui-tap
+- soundza-bubble-pop-ui-tap.wav — "Bubble Pop UI Tap" — https://soundza.com/sound/bubble-pop-ui-tap
+- soundza-glassy-shimmer.wav — "Glassy Shimmer" — https://soundza.com/sound/glassy-shimmer
+- soundza-marker-pen-scribbling-two.wav — "Marker Pen Scribbling Two" — https://soundza.com/sound/marker-pen-scribbling-two [AI-generated]
+- soundza-metal-ding-4.wav — "Metal Ding 4" — https://soundza.com/sound/metal-ding-4
+- soundza-rotary-phone-ring.wav — "Rotary Phone Ring" — https://soundza.com/sound/rotary-phone-ring
+- soundza-soft-bell-notification-1.wav — "Soft Bell Notification 1" — https://soundza.com/sound/soft-bell-notification-1 [AI-generated]
+- soundza-soft-short-phone-chat-message.wav — "Soft Short Phone Chat Message" — https://soundza.com/sound/soft-short-phone-chat-message [AI-generated]
+- soundza-soft-ui-button-click.wav — "Soft UI Button Click" — https://soundza.com/sound/soft-ui-button-click-1
+- soundza-space-swoosh.wav — "Space Swoosh" — https://soundza.com/sound/space-swoosh
+- soundza-thud-impact.wav — "Thud Impact" — https://soundza.com/sound/thud-impact
+- soundza-fast-swish-whoosh-1.wav — "Fast Swish Whoosh 1" — https://soundza.com/sound/fast-swish-whoosh-1 [AI-generated]
+- soundza-whoosh-swish-high-big-05.wav — "whoosh swish high big 05" — https://soundza.com/sound/whoosh-swish-high-big-05
+- soundza-whoosh-swish-high-big-04.wav — "whoosh swish high big 04" — https://soundza.com/sound/whoosh-swish-high-big-04
+- soundza-cartoon-pop.wav — "Cartoon Pop" — https://soundza.com/sound/cartoon-pop-1
+- soundza-pop-4.wav — "Pop 4" — https://soundza.com/sound/pop-4
+- soundza-button-tick.wav — "Button Tick" — https://soundza.com/sound/button-tick
+- soundza-wood-hit-1.wav — "Wood Hit 1" — https://soundza.com/sound/wood-hit-1-1
+- soundza-keyboard-keystroke-b.wav — "Keyboard Keystroke" — https://soundza.com/sound/keyboard-keystroke

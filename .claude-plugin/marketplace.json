@@ -1,0 +1,12 @@
+{
+  "name": "video-skill",
+  "description": "Private marketplace for the video-skill plugin (Remotion style library + make-video skill).",
+  "owner": {"name": "Video Skill"},
+  "plugins": [
+    {
+      "name": "video-skill",
+      "source": "./plugins/video-skill",
+      "description": "Make short videos in approved Remotion styles from a script and a voice-over, with approval at each stage."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+# Storyboard + scene specs (stage 3)
+
+Read first:
+- the style's `style.md`: §1–§9, plus §5b (scene design rules) and §15 (storyboard template and spec grammar);
+- the worked example `videos/_example-*/storyboard.md`: the approved pilot, a table plus specs for 23 scenes.
+
+## 1. Cut the voice-over into scenes
+- One scene = one idea = one sentence or clause of the script, usually 1.5–4 s.
+- A scene starts on the onset of its first word: `first` = that word's index in `timing/captions.json` (stage 2 printed `index:word@onset`).
+- The first scene starts at word 0.
+- Group scenes into chapters as the style says (kinetic-editorial: hook / problem / offer / price + call to action). The ground changes only between chapters, and that change is a cut (§8).
+
+## 2. The table
+Columns, from §15 of the style:
+- #
+- Start (s)
+- VO
+- Ground
+- Type (role per word)
+- Object · action on the word
+- K (keyframe)
+
+For each scene:
+- **One key word**, the idea.
+- **One hero object** from the style's object library (`styles/<style>/components/objects/`; the `OBJECTS` registry lists the names), with its action on the word that names it.
+  - Read the object's file for its action parameters (e.g. `slashAt`, `glowAt`, `tapAt`).
+  - Prefer an existing object whose meaning fits over a new one.
+  - If no object fits:
+    - **Icons8** if the style allows it (kinetic-editorial §6: "Liquid Glass Color", 512 px PNG into `videos/<slug>/icons/` plus `icons/manifest.json`, object `icon`); or
+    - **a new code object**. That is a style change, so tell the user it needs their approval as a style change, not a video change.
+- A scene with no object puts its key words in the mid line.
+
+## 3. The scene specs (the contract)
+- Write the `## Scene specs` section with one fenced block, in the exact grammar of style.md §15.
+- Fill every scene with the §5b defaults: sense-group lines, ≤ 3 serif words per line, the heavy key word, sizes (k), colour accents by meaning, numbers in digits, strike timing, the action word and its offset.
+- Where a §5b rule leaves a choice, pick one and keep it the same across the film.
+
+Then:
+```
+node styles/<style>/tools/specs.mjs videos/<slug>
+```
+It writes `scenes.gen.json` or stops with the line it can't read. Typical errors:
+- a word written differently from the caption (drop the final `.` `…` `،`, keep `؟` and `«»`);
+- a word skipped in the middle of a line;
+- an unknown attribute.
+
+The colour names must exist in the style's `tokens.ts`. `fromSpecs` refuses unknown names at render time.
+
+## 4. Brand kit (when the user gave a brand)
+`brands/<name>/Logo.tsx` exports `BRAND = {name, colors}` and a `<Name>Mark` component that draws the mark in a 200×200 box. Use `brands/dental-n/Logo.tsx` as the model.
+- **Logo file given:** redraw the mark as SVG paths in code. Keep the source file in the kit.
+- **No logo:** design a simple SVG mark from the name, once, and show it to the user.
+- **Colours:** only the style's brand-replaceable roles take brand colours (style.md §3). A colour that fails the contrast guard falls back to the style colour.
+
+In film.ts, uncomment the brand import and `brand: {Mark: …}`.
+
+## 5. What to show the user
+- The table.
+- The scene count.
+- The length (`durationSec` from `scenes.gen.json`, i.e. last word end + the style's tail).
+- Any choice the rules left open.
+
+Don't paste the spec block unless asked; it is in the file.

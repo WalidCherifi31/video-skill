@@ -1,0 +1,17 @@
+# packages and generated files
+node_modules/
+src/registry.gen.ts
+.DS_Store
+.claude/settings.local.json
+
+# renders (rebuildable from the sources)
+*.mp4
+**/drafts/
+**/keyframes/
+**/final/
+**/archive-*/
+**/timing/vo16k.wav
+
+# videos: only the approved kinetic pilot is kept as the worked example (DECISIONS.md, Skill phase)
+videos/*
+!videos/2026-12-08-dental-booking-kinetic/

@@ -1,0 +1,43 @@
+# Rendering (stages 4, 5, 7)
+
+All commands run from the workspace. Every render tool registers the videos first (`tools/register.mjs`). A composition id is `<FilmId>-<format>`; `node tools/new-video.mjs` printed it, and `VIDEO.md` lists it.
+
+## Stills (stage 4)
+```
+L=$(node styles/<style>/tools/scene-frames.mjs videos/<slug>)      # "S01:66 S02:143 …" (one per scene, 0.25 s before the next)
+node tools/render-keyframes.mjs <Composition> videos/<slug>/keyframes $L
+python3 tools/contact-sheet.py videos/<slug>/keyframes/contact-sheet.png 6 videos/<slug>/keyframes/S*.png
+```
+In zsh, write the list as `${=L}`.
+
+To re-render only some scenes, pass just those `name:frame` pairs.
+
+Before sending, look at every still. Check for:
+- text running off the frame or under the object;
+- empty halves of the frame;
+- the wrong word boxed or struck;
+- an object that doesn't read at phone size.
+
+## Draft (stages 5 and 6)
+```
+npx remotion render src/index.ts <Composition> videos/<slug>/drafts/raw.mp4 --scale=0.5
+python3 tools/master.py videos/<slug>/drafts/raw.mp4 videos/<slug>/drafts/<stage>-v01-540p.mp4
+```
+Then delete `raw.mp4`, which is your own temporary file.
+
+The first render bundles for about 30 s; a 60 s film takes a few minutes. Use `--log=error` to keep the output short.
+
+**Sync check (motion):**
+1. Pick 3–5 object actions.
+2. Render stills at the action word's onset + 0.1 s and + 0.4 s.
+3. Confirm each action is visibly happening then, not before the word.
+
+## Final (stage 7)
+```
+npx remotion render src/index.ts <Composition> videos/<slug>/final/raw.mp4
+python3 tools/master.py videos/<slug>/final/raw.mp4 videos/<slug>/final/<slug>.mp4
+```
+Master target: −14 LUFS integrated, ≤ −1 dBTP. `master.py` prints in/out loudness; put the result in VIDEO.md.
+
+## Disk
+A 1080p render needs about 1–2 GB free while it runs. Check with `df -h .` before rendering. If space is short, tell the user; never delete their files to make room.

@@ -1,0 +1,878 @@
+{
+ "source": "storyboard.md ## Scene specs",
+ "durationSec": 64.4,
+ "scenes": [
+  {
+   "id": "01",
+   "first": 0,
+   "ground": "white",
+   "title": [
+    [
+     {
+      "i": 0
+     },
+     {
+      "i": 1
+     }
+    ],
+    [
+     {
+      "i": 2
+     },
+     {
+      "i": 3
+     }
+    ],
+    [
+     {
+      "i": 4
+     },
+     {
+      "i": 5
+     }
+    ]
+   ]
+  },
+  {
+   "id": "02",
+   "first": 6,
+   "ground": "white",
+   "transition": "zoom",
+   "head": [
+    [
+     {
+      "i": 6
+     },
+     {
+      "i": 7
+     },
+     {
+      "i": 8
+     }
+    ],
+    [
+     {
+      "i": 9
+     },
+     {
+      "i": 10,
+      "role": "heavy",
+      "color": "indigo"
+     }
+    ]
+   ],
+   "object": {
+    "name": "megaphone",
+    "at": {
+     "slashAt": 1.36
+    }
+   }
+  },
+  {
+   "id": "03",
+   "first": 11,
+   "ground": "gray",
+   "head": [
+    [
+     {
+      "i": 11
+     },
+     {
+      "i": 12
+     },
+     {
+      "i": 13
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 14,
+      "role": "heavy"
+     },
+     {
+      "i": 15,
+      "role": "heavy",
+      "color": "redOrange"
+     }
+    ]
+   ],
+   "object": {
+    "name": "calendarNoShow",
+    "at": {
+     "bookAt": 0.2,
+     "xAt": 1.577
+    }
+   }
+  },
+  {
+   "id": "04",
+   "first": 16,
+   "ground": "gray",
+   "head": [
+    [
+     {
+      "i": 16
+     },
+     {
+      "i": 17
+     }
+    ],
+    [
+     {
+      "i": 18,
+      "role": "heavy"
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 19
+     },
+     {
+      "i": 20,
+      "role": "wide",
+      "color": "amber",
+      "k": 0.55
+     }
+    ]
+   ],
+   "object": {
+    "name": "chair",
+    "dotted": true
+   }
+  },
+  {
+   "id": "05",
+   "first": 21,
+   "ground": "gray",
+   "head": [
+    [
+     {
+      "i": 21,
+      "role": "heavy",
+      "k": 1.1
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 22,
+      "role": "heavy",
+      "color": "redOrange",
+      "k": 0.7,
+      "glitch": true
+     },
+     {
+      "i": 23
+     },
+     {
+      "i": 24
+     },
+     {
+      "i": 25
+     }
+    ]
+   ],
+   "object": {
+    "name": "stars"
+   }
+  },
+  {
+   "id": "06",
+   "first": 26,
+   "ground": "gray",
+   "head": [
+    [
+     {
+      "i": 26
+     },
+     {
+      "i": 27
+     },
+     {
+      "i": 28
+     }
+    ],
+    [
+     {
+      "i": 29
+     },
+     {
+      "i": 30,
+      "role": "heavy",
+      "color": "indigo",
+      "k": 0.8
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 31
+     },
+     {
+      "i": 32
+     }
+    ],
+    [
+     {
+      "i": 33,
+      "role": "heavy",
+      "k": 0.6
+     },
+     {
+      "i": 34
+     }
+    ]
+   ],
+   "object": {
+    "name": "barChart",
+    "at": {
+     "growAt": 1.197
+    }
+   }
+  },
+  {
+   "id": "07",
+   "first": 35,
+   "ground": "gray",
+   "head": [
+    [
+     {
+      "i": 35
+     },
+     {
+      "i": 36
+     }
+    ],
+    [
+     {
+      "i": 37
+     },
+     {
+      "i": 38
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 39,
+      "role": "heavy",
+      "k": 0.8,
+      "box": true
+     }
+    ]
+   ],
+   "object": {
+    "name": "patients"
+   }
+  },
+  {
+   "id": "08",
+   "first": 40,
+   "ground": "gray",
+   "head": [
+    [
+     {
+      "i": 40
+     },
+     {
+      "i": 41
+     }
+    ],
+    [
+     {
+      "i": 42,
+      "role": "heavy",
+      "color": "indigo",
+      "glitch": true
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 43,
+      "k": 1.15,
+      "box": true
+     }
+    ]
+   ],
+   "object": {
+    "name": "bell",
+    "dotted": true,
+    "at": {
+     "ringAt": 0.827
+    }
+   }
+  },
+  {
+   "id": "09",
+   "first": 44,
+   "ground": "gray",
+   "title": [
+    [
+     {
+      "i": 44
+     },
+     {
+      "i": 45
+     }
+    ],
+    [
+     {
+      "i": 46
+     },
+     {
+      "i": 47
+     }
+    ],
+    [
+     {
+      "i": 48
+     }
+    ]
+   ]
+  },
+  {
+   "id": "10",
+   "first": 49,
+   "ground": "gray",
+   "head": [
+    [
+     {
+      "i": 49
+     },
+     {
+      "i": 50,
+      "role": "heavy",
+      "color": "indigo",
+      "k": 0.75
+     }
+    ],
+    [
+     {
+      "i": 51
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 52,
+      "box": true
+     },
+     {
+      "i": 53,
+      "box": true
+     }
+    ]
+   ],
+   "object": {
+    "name": "browserLogo",
+    "at": {
+     "logoAt": 1.338
+    }
+   }
+  },
+  {
+   "id": "11",
+   "first": 54,
+   "ground": "gray",
+   "head": [
+    [
+     {
+      "i": 54
+     },
+     {
+      "i": 55
+     },
+     {
+      "i": 56
+     }
+    ],
+    [
+     {
+      "i": 57
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 58,
+      "role": "heavy",
+      "color": "green"
+     }
+    ]
+   ],
+   "object": {
+    "name": "phoneTap",
+    "at": {
+     "tapAt": 1.492
+    }
+   }
+  },
+  {
+   "id": "12",
+   "first": 59,
+   "ground": "gray",
+   "head": [
+    [
+     {
+      "i": 59
+     },
+     {
+      "i": 60
+     },
+     {
+      "i": 61
+     }
+    ],
+    [
+     {
+      "i": 62,
+      "role": "heavy",
+      "color": "ink"
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 63
+     },
+     {
+      "i": 64,
+      "role": "wide",
+      "color": "steel",
+      "k": 0.5
+     }
+    ],
+    [
+     {
+      "i": 65
+     },
+     {
+      "i": 66
+     }
+    ]
+   ],
+   "object": {
+    "name": "phoneReminder",
+    "at": {
+     "bubbleAt": 0.885
+    }
+   }
+  },
+  {
+   "id": "13",
+   "first": 67,
+   "ground": "gray",
+   "head": [
+    [
+     {
+      "i": 67
+     },
+     {
+      "i": 68
+     }
+    ],
+    [
+     {
+      "i": 69
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 70
+     },
+     {
+      "i": 71,
+      "role": "heavy",
+      "color": "redOrange",
+      "strikeAt": 35.93
+     }
+    ]
+   ],
+   "object": {
+    "name": "deskPhone",
+    "at": {
+     "slashAt": 1.88
+    }
+   }
+  },
+  {
+   "id": "14",
+   "first": 72,
+   "ground": "gray",
+   "head": [
+    [
+     {
+      "i": 72
+     },
+     {
+      "i": 73
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 74,
+      "role": "heavy",
+      "color": "indigo",
+      "k": 1.2
+     }
+    ]
+   ],
+   "object": {
+    "name": "target",
+    "at": {
+     "hitAt": 1.327
+    }
+   }
+  },
+  {
+   "id": "15",
+   "first": 75,
+   "ground": "gray",
+   "head": [
+    [
+     {
+      "i": 75,
+      "role": "heavy"
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 76
+     },
+     {
+      "i": 77,
+      "role": "heavy",
+      "color": "violet",
+      "k": 0.7
+     }
+    ]
+   ],
+   "object": {
+    "name": "calendarGaps",
+    "at": {
+     "glowAt": 1.659
+    }
+   }
+  },
+  {
+   "id": "16",
+   "first": 78,
+   "ground": "gray",
+   "head": [
+    [
+     {
+      "i": 78
+     },
+     {
+      "i": 79
+     },
+     {
+      "i": 80
+     }
+    ],
+    [
+     {
+      "i": 81,
+      "role": "heavy"
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 82
+     }
+    ]
+   ],
+   "object": {
+    "name": "browserSlots",
+    "at": {
+     "glowAt": 0.847
+    }
+   }
+  },
+  {
+   "id": "17",
+   "first": 83,
+   "ground": "gray",
+   "head": [
+    [
+     {
+      "i": 83
+     },
+     {
+      "i": 84,
+      "box": true
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 85,
+      "role": "heavy"
+     },
+     {
+      "i": 86
+     }
+    ]
+   ],
+   "object": {
+    "name": "newBooking",
+    "at": {
+     "fillAt": 0.928
+    }
+   }
+  },
+  {
+   "id": "18",
+   "first": 87,
+   "ground": "gray",
+   "head": [
+    [
+     {
+      "i": 87
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 88,
+      "role": "heavy"
+     },
+     {
+      "i": 89,
+      "role": "heavy",
+      "color": "indigo"
+     }
+    ]
+   ],
+   "object": {
+    "name": "moon"
+   }
+  },
+  {
+   "id": "19",
+   "first": 90,
+   "ground": "gray",
+   "head": [
+    [
+     {
+      "i": 90
+     },
+     {
+      "i": 91,
+      "role": "heavy",
+      "color": "indigo",
+      "k": 0.8
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 92
+     },
+     {
+      "i": 93
+     },
+     {
+      "i": 94
+     }
+    ],
+    [
+     {
+      "i": 95,
+      "box": true
+     }
+    ]
+   ],
+   "object": {
+    "name": "barChartFull",
+    "at": {
+     "growAt": 0.157
+    }
+   }
+  },
+  {
+   "id": "20",
+   "first": 96,
+   "ground": "white",
+   "stars": true,
+   "align": "center",
+   "head": [
+    [
+     {
+      "i": 96
+     },
+     {
+      "i": 97
+     }
+    ]
+   ],
+   "mid": [
+    [
+     {
+      "i": 98,
+      "role": "wide",
+      "color": "amber",
+      "k": 1.5,
+      "count": {
+       "to": 750,
+       "end": 54.11
+      }
+     }
+    ],
+    [
+     {
+      "i": 100,
+      "role": "heavy",
+      "k": 0.6
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 101
+     },
+     {
+      "i": 102,
+      "role": "wide",
+      "k": 0.55,
+      "show": "1500",
+      "strikeAt": 55.69
+     }
+    ]
+   ]
+  },
+  {
+   "id": "21",
+   "first": 104,
+   "ground": "white",
+   "head": [
+    [
+     {
+      "i": 104
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 105,
+      "role": "heavy",
+      "color": "indigo",
+      "k": 0.8,
+      "box": true
+     }
+    ],
+    [
+     {
+      "i": 106
+     }
+    ]
+   ],
+   "object": {
+    "name": "comment",
+    "at": {
+     "typeAt": 0.1
+    }
+   }
+  },
+  {
+   "id": "22",
+   "first": 107,
+   "ground": "white",
+   "head": [
+    [
+     {
+      "i": 107
+     },
+     {
+      "i": 108
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 109,
+      "role": "heavy",
+      "k": 0.8
+     }
+    ]
+   ],
+   "object": {
+    "name": "planePhone",
+    "at": {
+     "arriveAt": 0.5
+    }
+   }
+  },
+  {
+   "id": "23",
+   "first": 110,
+   "ground": "white",
+   "head": [
+    [
+     {
+      "i": 110,
+      "role": "heavy",
+      "k": 0.8
+     }
+    ],
+    [
+     {
+      "i": 111
+     },
+     {
+      "i": 112
+     },
+     {
+      "i": 113
+     }
+    ]
+   ],
+   "foot": [
+    [
+     {
+      "i": 114
+     },
+     {
+      "i": 115,
+      "role": "heavy",
+      "color": "indigo",
+      "k": 0.8
+     }
+    ]
+   ],
+   "object": {
+    "name": "share",
+    "at": {
+     "shareAt": 0.15,
+     "clinicsAt": 1.476
+    }
+   }
+  }
+ ]
+}
