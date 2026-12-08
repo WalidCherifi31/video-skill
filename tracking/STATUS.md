@@ -3,7 +3,7 @@
 > Read this first in every new session, then `tracking/LOG.md` (history) and `DECISIONS.md` (agreed rules).
 > Update this file at the end of every work step: **Now**, **Next**, **Waiting on the user**.
 
-_Last updated: 2026-12-08_
+_Last updated: 2026-12-09_
 
 ## Project in one line
 A reusable Remotion video system: pick a **style** and an orientation, give a **script and a voice-over**, and get an MP4 that follows the style. Right now we are running the **pilot** of the first style, `styles/pictogram-motion/`, on the dental-booking video `videos/2026-12-08-dental-booking/`. The Skill itself is built only after the pilot is approved.
@@ -22,7 +22,7 @@ A reusable Remotion video system: pick a **style** and an orientation, give a **
 | 8 | Motion + sound draft v03 | ✅ approved 2026-12-08 (`drafts/v03-540p.mp4`) |
 | 9 | Second test: **rebuild** from the same script + VO (user's choice) | ✅ run; 9 style.md gaps found, waiting on the user |
 | 9b | **User edits after the rebuild** (one grid kind, lighter grid, no corner text, arc captions) | ✅ built (style 0.8.0-draft); stills + test clip waiting on approval |
-| 10 | Build the Skill: plugin on a private GitHub marketplace (`SKILL-PLAN.md`) | ✅ built + end-to-end test passed; git/commit waiting on approval |
+| 10 | Build the Skill: plugin on a private GitHub marketplace (`SKILL-PLAN.md`) | ✅ built, tested, approved; committed (`9fa5793`); push pending |
 
 ## Style `kinetic-editorial`: APPROVED 2026-12-08 (ready for the Skill phase)
 User asked to copy the style of a reference video (17.9 s, English VO) and save it as a new style. Analysed frame by frame (frames every 0.5 s and 0.1 s around transitions, colours sampled, grid measured, audio transcribed and measured).
@@ -47,11 +47,11 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - Stills: `videos/2026-12-08-dental-booking/keyframes/v04/` (`sheet-v.png`, `sheet-h.png`). Test clip (0–22 s, mastered): `drafts/v04-arc-test.mp4`. Sync check at 8 onsets: `drafts/v04-arc-sync-check.png`.
 
 ## Next
-- Skill (phase 10) **built** (SKILL-PLAN.md → "Built"): generic engine (contract + generated registry; 30/30 stills identical), STYLE-SCHEMA.md + check, specs → scenes tool, make-video skill, plugin build + marketplace (validated), end-to-end test from a fresh workspace (3-scene video to a mastered 1080p final). Next after approval: git init + first commit; push when the user says, to the private repo they create.
+- Skill (phase 10) **built** (SKILL-PLAN.md → "Built"): generic engine (contract + generated registry; 30/30 stills identical), STYLE-SCHEMA.md + check, specs → scenes tool, make-video skill, plugin build + marketplace (validated), end-to-end test from a fresh workspace (3-scene video to a mastered 1080p final). Git: repo initialised, first commit `9fa5793` (2026-12-09); push when the user gives the private repo.
 - After approval: render + master full draft v04; then write the remaining rebuild gaps into style.md; then the Skill build.
 
 ## Waiting on the user
-- Approve the built plugin (test results in SKILL-PLAN.md), then: git init + commit. For the push: create a private GitHub repo and give its name. Load test in your own session: `/plugin marketplace add "/Users/walidcherifi/Desktop/Video Skill"`, `/plugin install video-skill@video-skill`, then `/video-skill:make-video` (the CLI here is signed out, so I could not run it).
+- Push: create a private GitHub repo and give its name (then I add the remote, push `main`, and put `<owner>/<repo>` in the plugin README's install line). Load test in your own session: `/plugin marketplace add "/Users/walidcherifi/Desktop/Video Skill"`, `/plugin install video-skill@video-skill`, then `/video-skill:make-video`.
 - Approve the arc captions / grid / no-HUD look (stills + test clip), or say what to change.
 - Grid kind: dots (current default), lines or dashed.
 - Key-word gap is settled by the arc; still open from the rebuild: hand offsets (fixed rule vs per-video nudges).

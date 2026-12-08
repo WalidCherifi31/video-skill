@@ -2,6 +2,9 @@
 
 Each entry: date · what changed · where · outcome / approval.
 
+## 2026-12-09: Skill approved, first commit
+- User approved the build. `git init` (branch `main`), `.gitignore` widened to leave out every `keyframes/` folder. First commit `9fa5793`: 202 files (library, engine, skill, built plugin, marketplace, kinetic pilot without renders). Push waits for the user's private GitHub repo.
+
 ## 2026-12-08: Skill built (plugin video-skill 0.1.0)
 - User approved SKILL-PLAN.md. Built: `src/contract.ts` + `tools/register.mjs` + generic `Root.tsx` (30/30 stills identical); `STYLE-SCHEMA.md` + `tools/check-style.mjs` (numbering of the existing styles kept); kinetic-editorial 0.7.1 (front matter, `tools/specs.mjs`, `components/specs.ts`, `tools/scene-frames.mjs`, `templates/film.ts`); engine tools `new-video.mjs`, `timing.sh`, `contact-sheet.py`; skill `skill/make-video/`; `tools/build-plugin.mjs` → `plugins/video-skill/`; `.claude-plugin/marketplace.json`; `.gitignore`. `claude plugin validate` passes.
 - End-to-end test in a fresh workspace: 3-scene video, every stage through a mastered 1080p final. Fixed: `fromSpecs` colour bug (black title text), `--update` reinstalling packages. Not tested: skill loading in a session (CLI signed out), Soundza download. Waiting on the user: approve, then git init + commit.
