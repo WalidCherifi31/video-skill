@@ -51,7 +51,7 @@ export default defineVideo({style: '…', film, formats: ['vertical'], variants:
 ## 4. Level check
 1. Render the SFX alone: `npx remotion render src/index.ts <FilmId>-sfxcheck /tmp/…/sfx.wav --codec=wav`. Use your scratch folder.
 2. Mix it with the VO and measure, using ffmpeg `amix=normalize=0` and `ebur128`.
-3. **The VO + SFX mix should be about 0.5–1 LU louder than the VO alone.** If it's more, lower the loud roles; if less, raise the quiet ones.
+3. **The VO + SFX mix should match the target in the style's §11 "Levels"** (kinetic-editorial 0.8.0+: ≈ +0.1 LU over the VO alone, because the style applies `SFX_LEVEL` = SFX −65 %). The render already includes the style level: tune only the balance between roles, never raise the gains to undo the style level.
 4. Rules from the pilot:
    - thumps low (≈ 0.15);
    - a ring under speech ≈ 0.4;

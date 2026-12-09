@@ -1,6 +1,6 @@
 ---
 name: kinetic-editorial
-version: 0.7.2
+version: 0.8.0
 status: approved (2026-12-08): keyframes, motion, sound and the second test (rebuild) approved by the user; the final style.md schema is set in the Skill phase
 orientations: [vertical, horizontal]
 text_directions: [rtl]           # rendered and approved in RTL (Arabic); LTR rendered on an engine check (videos/_checks/kinetic-ltr, 0.7.2), waiting on the user's approval
@@ -13,6 +13,7 @@ source_reference: user's reference clip (17.9 s, 720×1280, English VO); frame s
 > Sections marked **TBD** are decided during the pilot (keyframes → motion → sound), as for every style (DECISIONS.md, style creation process).
 
 ## Changelog
+- 0.8.0 (2026-12-09): **SFX level −65 %** (user). Every SFX cue's amplitude is multiplied by `SFX_LEVEL = 0.35` (≈ −9.1 dB) in `components/sfx.ts` (`planKCues`), on top of the video's own gains; §11 Levels updated. Pilot measured: SFX alone −35.2 LUFS, VO + SFX now +0.1 LU over the VO alone (was +0.6 LU).
 - 0.7.2 (2026-12-09): **direction fix** (code bug, rule unchanged). Head and foot blocks now start at the reading-side margin: in RTL a block was right-aligned inside itself but sat at the left of its column (vertical x 80 instead of ending at x 1000; horizontal ended at x 1650 instead of 1800). The strike bar grows from the reading start (right in RTL). Four-point stars mirror with the layout (RTL: light star top right, dark star bottom left, spin reversed). §2 states the anchoring rule; push direction comment corrected (no motion change). Every Arabic scene with a head or foot moves; LTR checked on `videos/_checks/kinetic-ltr` (vertical + horizontal).
 - 0.7.1 (2026-12-08): front matter brought to STYLE-SCHEMA.md (`orientations`, `text_directions`); engine entry `index.tsx` (src/contract.ts) listed in §12; `tools/specs.mjs` + `components/specs.ts` turn the storyboard's scene specs into the film's scenes (checked: the pilot comes back with 0 differences); `tools/scene-frames.mjs` picks one still per scene. No rule changes.
 - 0.7.0 (2026-12-08): **second test approved** by the user (rebuild + re-run with 0.6.1). All style-creation checks passed (DECISIONS.md rule 5, with the user's same-VO rebuild in place of a second VO). Style ready for the Skill phase.
@@ -181,7 +182,8 @@ The storyboard (§15) records every decision below per scene. These rules are th
   | `glow`, `reveal` | glassy shimmer, cut to 1.2 s |
   | `count.tick` / `count.land`, `check` | tiny UI tick / metal ding |
   A video on the same topic may reuse another video's sounds and book.
-- **Levels:** VO at 1.0; gains in the video's `sfx/index.ts` (pilot: 0.15–0.72; thumps kept low or they jump out; a ring under speech needs ≈ 0.4 to be heard). Check with the SFX-only composition (`<id>-sfxcheck`, render `--codec=wav`): the VO + SFX mix should be ≈ 0.5–1 LU louder than the VO alone (pilot: +0.6 LU). Then list the planned cues (`planKCues`) and match each to an onset in the SFX-only render (pilot: 86 cues, all audible at their hit).
+- **Style SFX level (since 0.8.0, user 2026-12-09): SFX −65 %.** `SFX_LEVEL = 0.35` in `sfx.ts` multiplies every cue's amplitude (≈ −9.1 dB) on top of the video's gains. It is a style rule: never raise the video's gains to win it back.
+- **Levels:** VO at 1.0; gains in the video's `sfx/index.ts` set the balance between sounds, before the style level (pilot: 0.15–0.72; thumps kept low or they jump out; a ring under speech ≈ 0.4). Check with the SFX-only composition (`<id>-sfxcheck`, render `--codec=wav`, already at the style level): the VO + SFX mix should be ≈ +0.1 LU over the VO alone (pilot at 0.8.0: VO −22.2, mix −22.1, SFX alone −35.2 LUFS; before 0.8.0 it was +0.6 LU). Then list the planned cues (`planKCues`) and match each to an onset in the SFX-only render (pilot: 86 cues, all audible at their hit).
 - **Master:** `python3 tools/master.py` → −14 LUFS, ≤ −1 dBTP, measured on the final MP4.
 
 ## 12. Components

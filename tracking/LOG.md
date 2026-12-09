@@ -2,6 +2,10 @@
 
 Each entry: date · what changed · where · outcome / approval.
 
+## 2026-12-09: kinetic-editorial 0.8.0: SFX −65 % (plugin 0.1.2)
+- User asked for a rule in the production style: SFX volume −65 %. `SFX_LEVEL = 0.35` in `components/sfx.ts` (`planKCues`) multiplies every cue's amplitude (≈ −9.1 dB) on top of the video's gains; style.md §11 + changelog, `skill/make-video/sound.md` level check now points to the style's target.
+- Pilot measured (DentalKinetic-sfxcheck): VO −22.2 LUFS, VO + SFX −22.1 (+0.1 LU, was +0.6), SFX alone −35.2. Plugin rebuilt (0.1.2), typecheck clean. Not committed.
+
 ## 2026-12-09: kinetic-editorial 0.7.2: RTL / LTR anchoring fix (plugin 0.1.1)
 - User asked to refactor the production style; first issue: Arabic text anchored on the left. Cause: the head / foot wrapper in `KineticFilm.tsx` had no `direction`, so `flex-start` = left and the shrink-wrapped phrase sat at the column's left edge. Fix: the wrapper takes the film's direction. Also: strike bar grows from the reading start; four-point stars mirror in RTL; push comment corrected (motion unchanged).
 - Checked: before / after stills of the Arabic pilot (S01, S02, S04, S06, S10, S13, S20, H06, H20) with margins measured; new LTR engine check `videos/_checks/kinetic-ltr` (vertical + horizontal, synthetic English words). style.md §2 anchoring rule + changelog; plugin rebuilt. Waiting on approval.

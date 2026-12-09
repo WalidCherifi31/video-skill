@@ -11,6 +11,13 @@
 import type {KFilm, KTransition} from './KineticFilm';
 import {KT} from './KineticFilm';
 
+/**
+ * Style-wide SFX level (style.md §11, since 0.8.0, user 2026-12-09): every cue's amplitude is
+ * multiplied by this on top of the video's own gains, i.e. SFX −65 % (≈ −9.1 dB). The video's
+ * gains set the balance between sounds; this sets how far the whole SFX layer sits under the VO.
+ */
+export const SFX_LEVEL = 0.35;
+
 /** One sound as the video supplies it. peak = seconds to the file's loudest moment. */
 export type KSfx = {src: string; peak: number; gain: number; maxDur?: number};
 /** A role may hold several sounds: successive uses rotate through them. */
@@ -100,7 +107,7 @@ export const planKCues = (film: KFilm, kinds: KTransition[], sound: KSoundBook):
 	const cues: KCue[] = [];
 	for (const e of events) {
 		const sfx = pick(e.role);
-		if (sfx) cues.push({sfx, hit: e.hit, gain: sfx.gain * (e.gain ?? 1), role: e.role});
+		if (sfx) cues.push({sfx, hit: e.hit, gain: sfx.gain * (e.gain ?? 1) * SFX_LEVEL, role: e.role});
 	}
 	return cues.sort((a, b) => a.hit - b.hit);
 };
