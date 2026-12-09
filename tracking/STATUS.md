@@ -42,7 +42,7 @@ User asked to copy the style of a reference video (17.9 s, English VO) and save 
 ## Now: teal-noir APPROVED, in the plugin (2026-12-10, style 0.8.0, plugin 0.2.0)
 - User: "Approve second test" → `styles/teal-noir/style.md` **0.8.0, approved** (text direction rtl).
 - Skill phase for teal-noir: plugin **video-skill 0.2.0** built: styles kinetic-editorial 0.8.0 + teal-noir 0.8.0; examples `dental-kinetic` + `clinic-teal` (the teal pilot, so its sound kit ships); brands dental-n + dental-clinic. Skill text made style-neutral (spec tool, sound kit and sound book per style); new `styles/teal-noir/tools/scene-frames.mjs`. Marketplace validation passes; an unpacked copy typechecks and renders the teal example pixel-identical to the pilot.
-- **Not committed or pushed** (repo `WalidCherifi31/video-skill`).
+- Committed `3cd012c` and pushed to `main` of `WalidCherifi31/video-skill` (user: "commit and push"). Users get it with `/plugin update`.
 
 ## Earlier: teal-noir second test (2026-12-09, style 0.7.0-draft; re-run done)
 - Sound draft v02 **approved** (user). Pilot film done (keyframes, motion, sound).
@@ -101,7 +101,7 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - After approval: render + master full draft v04; then write the remaining rebuild gaps into style.md; then the Skill build.
 
 ## Waiting on the user
-- **teal-noir in the plugin**: say whether to commit and push plugin 0.2.0 to `WalidCherifi31/video-skill` (users then update with `/plugin update`).
+- Nothing for teal-noir: approved and shipped.
 - **kinetic-editorial 0.8.0 SFX −65 %**: listen to a draft with the quieter SFX (quiet roles like `count.tick` or a ring under speech may now be hard to hear). Plugin 0.1.2 is pushed.
 - **kinetic-editorial 0.7.2 direction fix**: approve the new Arabic anchoring (every scene with a head / foot moved to the right margin) and the LTR check stills; then `text_directions` gets `ltr` (the fix itself is already pushed). Next refactor items: the user's list.
 - Decision: in a start-aligned scene, the light star (top of the reading side) sits on the first word of the head (seen in the LTR check L03 / LH03; true in either direction, the pilot avoids it because S20 is centred). Option: a rule that stars only go in centred scenes.

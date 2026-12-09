@@ -4,7 +4,7 @@ Each entry: date · what changed · where · outcome / approval.
 
 ## 2026-12-10: teal-noir 0.8.0 approved; plugin video-skill 0.2.0
 - User: "Approve second test". teal-noir → 0.8.0, status approved, text_directions [rtl]; §14 items 5–6 settled from the pilot (Arabic faces; headline on the reading side).
-- Skill phase: `tools/build-plugin.mjs` ships one example per style (`clinic-teal` = the teal pilot with its sfx kit, backups left out); `skill/make-video` SKILL.md + sound.md made style-neutral; `styles/teal-noir/tools/scene-frames.mjs`; plugin 0.2.0 built (12.5 MB), marketplace validation passes. Unpacked-plugin check: typecheck clean, teal example stills S01/S06/S12 pixel-identical to the pilot. DECISIONS.md "Styles offered" and "Repo contents" updated. Not committed; waiting on the user.
+- Skill phase: `tools/build-plugin.mjs` ships one example per style (`clinic-teal` = the teal pilot with its sfx kit, backups left out); `skill/make-video` SKILL.md + sound.md made style-neutral; `styles/teal-noir/tools/scene-frames.mjs`; plugin 0.2.0 built (12.5 MB), marketplace validation passes. Unpacked-plugin check: typecheck clean, teal example stills S01/S06/S12 pixel-identical to the pilot. DECISIONS.md "Styles offered" and "Repo contents" updated. User: "commit and push": committed `3cd012c`, pushed to `main`.
 
 ## 2026-12-09: teal-noir 0.7.0-draft: rebuild gaps written in, re-run
 - User: "Yes, fix and re-run".
