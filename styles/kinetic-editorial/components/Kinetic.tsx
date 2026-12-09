@@ -86,7 +86,7 @@ export const fitLine = (ln: Line, words: Word[], scale: number, maxWidth: number
 	return fit.map((f) => f * u);
 };
 
-export const KWord: React.FC<{tok: Token; w: Word; time: number; scale: number; fit?: number}> = ({tok, w, time, scale, fit = 1}) => {
+export const KWord: React.FC<{tok: Token; w: Word; time: number; scale: number; fit?: number; dir?: 'rtl' | 'ltr'}> = ({tok, w, time, scale, fit = 1, dir = 'ltr'}) => {
 	const role = tok.role ?? 'serif';
 	const face = FACE[role];
 	const fs = SIZE[role] * (tok.k ?? 1) * scale * fit;
@@ -139,7 +139,8 @@ export const KWord: React.FC<{tok: Token; w: Word; time: number; scale: number; 
 			{text}
 			{boxP > 0 && <SelectionBox p={boxP} />}
 			{strikeP > 0 && (
-				<span style={{position: 'absolute', left: '-4%', right: '-4%', top: '52%', height: fs * 0.08, background: C.redOrange, borderRadius: fs, transformOrigin: 'left', transform: `scaleX(${strikeP})`}} />
+				// the strike draws from the reading start (right in RTL), even across a digits token
+				<span style={{position: 'absolute', left: '-4%', right: '-4%', top: '52%', height: fs * 0.08, background: C.redOrange, borderRadius: fs, transformOrigin: dir === 'rtl' ? 'right' : 'left', transform: `scaleX(${strikeP})`}} />
 			)}
 		</span>
 	);
@@ -162,7 +163,7 @@ export const Phrase: React.FC<{
 			return (
 				<div key={li} style={{display: 'flex', alignItems: 'baseline', columnGap: `${gap}em`, fontSize: 60 * scale, marginTop: li ? -6 * scale : 0}}>
 					{ln.map((tok, k) => (
-						<KWord key={k} tok={tok} w={words[tok.i]} time={time} scale={scale} fit={fit[k]} />
+						<KWord key={k} tok={tok} w={words[tok.i]} time={time} scale={scale} fit={fit[k]} dir={dir} />
 					))}
 				</div>
 			);

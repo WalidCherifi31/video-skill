@@ -39,7 +39,15 @@ User asked to copy the style of a reference video (17.9 s, English VO) and save 
 - **Second test approved** by the user (2026-12-08). Style → 0.7.0. All creation checks passed.
 - The pictogram-motion arc-caption changes are still waiting on the user's list of changes.
 
-## Now: user edits built, style 0.8.0-draft (2026-12-08)
+## Now: kinetic-editorial refactor, step 1 = text direction (2026-12-09, style 0.7.2, plugin 0.1.1)
+User asked to refactor the production `kinetic-editorial` style; first issue: RTL / LTR anchoring.
+- Bug: head / foot blocks were right-aligned inside themselves but sat at the **left** of their column (Arabic started at x ≈ 850 instead of the right margin x 1000). Fixed in `KineticFilm.tsx` (block takes the film's `direction`). Strike bar grows from the reading start; stars mirror in RTL. Push direction was already correct (comment fixed).
+- Measured: Arabic lines now end at x ≈ 1000 (vertical) / 1800 (horizontal); English starts at x 80 / 120.
+- LTR engine check (synthetic English words): `videos/_checks/kinetic-ltr/film.ts` (compositions `KineticLtrCheck-vertical`, `-horizontal`).
+- Sheets: `videos/_checks/kinetic-ltr/direction-rtl-vertical.png` (before / after), `direction-ltr-vertical.png`, `direction-horizontal.png`, `direction-strike.png`, `direction-stars.png` (S20 / H20 before / after).
+- Plugin rebuilt (`plugins/video-skill`, 0.1.1). Not committed yet.
+
+## Earlier: user edits built, style 0.8.0-draft (2026-12-08)
 User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove the small corner text; (3) captions on an arc, the spoken word highlighted at the top, synced; (4) a much lighter grid.
 - Grid: one kind per film, default `dots` (r 4, 20 %); lines 9 %, dashed 13 %. Pilot film.ts → `dots`.
 - HUD corner text off (progress ticks stay).
@@ -51,6 +59,9 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - After approval: render + master full draft v04; then write the remaining rebuild gaps into style.md; then the Skill build.
 
 ## Waiting on the user
+- **kinetic-editorial 0.7.2 direction fix**: approve the new Arabic anchoring (every scene with a head / foot moved to the right margin) and the LTR check stills; then `text_directions` gets `ltr`, and the change is committed + pushed. Next refactor items: the user's list.
+- Decision: in a start-aligned scene, the light star (top of the reading side) sits on the first word of the head (seen in the LTR check L03 / LH03; true in either direction, the pilot avoids it because S20 is centred). Option: a rule that stars only go in centred scenes.
+- Noted, not fixed: the `script` (Aref Ruqaa) and `naskh` (Amiri upright) faces have no Latin files, so an English glyph swap or naskh word falls back to another face.
 - Load test in your own session: `/plugin marketplace add WalidCherifi31/video-skill`, `/plugin install video-skill@video-skill`, then `/video-skill:make-video` (not yet run: the CLI here is signed out).
 - Approve the arc captions / grid / no-HUD look (stills + test clip), or say what to change.
 - Grid kind: dots (current default), lines or dashed.

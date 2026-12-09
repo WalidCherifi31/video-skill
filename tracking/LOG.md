@@ -2,6 +2,10 @@
 
 Each entry: date · what changed · where · outcome / approval.
 
+## 2026-12-09: kinetic-editorial 0.7.2: RTL / LTR anchoring fix (plugin 0.1.1)
+- User asked to refactor the production style; first issue: Arabic text anchored on the left. Cause: the head / foot wrapper in `KineticFilm.tsx` had no `direction`, so `flex-start` = left and the shrink-wrapped phrase sat at the column's left edge. Fix: the wrapper takes the film's direction. Also: strike bar grows from the reading start; four-point stars mirror in RTL; push comment corrected (motion unchanged).
+- Checked: before / after stills of the Arabic pilot (S01, S02, S04, S06, S10, S13, S20, H06, H20) with margins measured; new LTR engine check `videos/_checks/kinetic-ltr` (vertical + horizontal, synthetic English words). style.md §2 anchoring rule + changelog; plugin rebuilt. Waiting on approval.
+
 ## 2026-12-09: pushed to GitHub
 - User: "create new repo and push". Private repo created with gh: https://github.com/WalidCherifi31/video-skill, `main` pushed. Plugin README install line filled in (`/plugin install video-skill --marketplace WalidCherifi31/video-skill`); marketplace validation passes without warnings.
 

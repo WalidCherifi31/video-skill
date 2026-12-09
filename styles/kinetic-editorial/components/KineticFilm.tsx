@@ -58,7 +58,10 @@ export const planKTransitions = (film: KFilm): KTransition[] => {
 };
 
 const SceneLayer: React.FC<{film: KFilm; sc: KScene; time: number; t: number; width: number; height: number}> = ({film, sc, time, t, width, height}) => {
+	// reading side: where a line starts (right in RTL, left in LTR); the far side is the other one
 	const side = film.dir === 'rtl' ? 'right' : 'left';
+	const far = film.dir === 'rtl' ? 'left' : 'right';
+	const mirror = film.dir === 'rtl' ? -1 : 1; // flips rotations so decorations mirror with the layout
 	const horizontal = width > height;
 	// Layout per format (style.md §2). Horizontal: text column on the reading side, object stage on the other.
 	const S = horizontal ? 0.8 : width / 1080;
@@ -73,8 +76,10 @@ const SceneLayer: React.FC<{film: KFilm; sc: KScene; time: number; t: number; wi
 	const driftR = Math.sin(t * 1.1 + 1) * 1.2;
 	const uid = `s${sc.id}`;
 	const startT = time - t;
+	// The column sits on the reading side; inside it the block starts at the reading start
+	// (`direction` makes flex-start = right in RTL, left in LTR).
 	const block = (lines: Line[], top: number) => (
-		<div style={{position: 'absolute', top, [side]: L.pad, width: L.colW, display: 'flex', justifyContent: sc.align === 'center' ? 'center' : 'flex-start'}}>
+		<div style={{position: 'absolute', top, [side]: L.pad, width: L.colW, direction: film.dir, display: 'flex', justifyContent: sc.align === 'center' ? 'center' : 'flex-start'}}>
 			<Phrase lines={lines} words={film.words} time={time} dir={film.dir} align={sc.align} scale={S} maxWidth={L.colW} />
 		</div>
 	);
@@ -82,11 +87,12 @@ const SceneLayer: React.FC<{film: KFilm; sc: KScene; time: number; t: number; wi
 		<AbsoluteFill>
 			{sc.stars && (
 				<>
-					<div style={{position: 'absolute', left: -40 * S, top: 120 * S, transform: `scale(${popScale(interpolate(t, [0.1, 0.5], [0, 1], clamp))})`}}>
-						<Star4 uid={`${uid}a`} size={260 * S} rot={-8 + t * 6} />
+					{/* light star at the top of the reading start, dark star at the bottom of the far side; spin mirrors too */}
+					<div style={{position: 'absolute', [side]: -40 * S, top: 120 * S, transform: `scale(${popScale(interpolate(t, [0.1, 0.5], [0, 1], clamp))})`}}>
+						<Star4 uid={`${uid}a`} size={260 * S} rot={mirror * (-8 + t * 6)} />
 					</div>
-					<div style={{position: 'absolute', right: -70 * S, bottom: 260 * S, transform: `scale(${popScale(interpolate(t, [0.25, 0.65], [0, 1], clamp))})`}}>
-						<Star4 uid={`${uid}b`} size={300 * S} dark rot={12 - t * 5} />
+					<div style={{position: 'absolute', [far]: -70 * S, bottom: 260 * S, transform: `scale(${popScale(interpolate(t, [0.25, 0.65], [0, 1], clamp))})`}}>
+						<Star4 uid={`${uid}b`} size={300 * S} dark rot={mirror * (12 - t * 5)} />
 					</div>
 				</>
 			)}
@@ -94,7 +100,7 @@ const SceneLayer: React.FC<{film: KFilm; sc: KScene; time: number; t: number; wi
 				<div style={{position: 'absolute', top: L.title, left: 0, width, display: 'flex', justifyContent: 'center'}}>
 					<div style={{position: 'relative'}}>
 						<TitleBox lines={sc.title} words={film.words} time={time} dir={film.dir} t0={startT} scale={S} />
-						<div style={{position: 'absolute', [film.dir === 'rtl' ? 'left' : 'right']: -70 * S, top: -140 * S, transform: `translateY(${driftY}px) scale(${popScale(interpolate(t, [0.35, 0.75], [0, 1], clamp))})`}}>
+						<div style={{position: 'absolute', [far]: -70 * S, top: -140 * S, transform: `translateY(${driftY}px) scale(${popScale(interpolate(t, [0.35, 0.75], [0, 1], clamp))})`}}>
 							<Sphere uid={`${uid}sp`} t={t} at={{}} r={78 * S} />
 						</div>
 					</div>
@@ -141,7 +147,9 @@ export const KineticFilm: React.FC<{film: KFilm}> = ({film}) => {
 	const changeT = leadNext ? startOf(next) : startOf(idx);
 	const inIdx = leadNext ? -1 : idx; // during the lead the new scene has not started yet
 	const showIdx = leadNext ? idx : idx;
-	const sign = film.dir === 'rtl' ? 1 : -1; // push towards the reading end
+	// push: the old scene leaves towards the side its lines start from (right in RTL, left in LTR),
+	// as a page turns forward in that script
+	const sign = film.dir === 'rtl' ? 1 : -1;
 	let outStyle: React.CSSProperties = {};
 	if (outIdx >= 0 && outKind !== 'cut') {
 		const w = KT[outKind];

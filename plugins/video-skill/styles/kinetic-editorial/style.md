@@ -1,9 +1,9 @@
 ---
 name: kinetic-editorial
-version: 0.7.1
+version: 0.7.2
 status: approved (2026-12-08): keyframes, motion, sound and the second test (rebuild) approved by the user; the final style.md schema is set in the Skill phase
 orientations: [vertical, horizontal]
-text_directions: [rtl]           # rendered and approved in RTL (Arabic); LTR is built in the engine but not yet checked on a film
+text_directions: [rtl]           # rendered and approved in RTL (Arabic); LTR rendered on an engine check (videos/_checks/kinetic-ltr, 0.7.2), waiting on the user's approval
 source_reference: user's reference clip (17.9 s, 720×1280, English VO); frame sheets in references/
 ---
 
@@ -13,6 +13,7 @@ source_reference: user's reference clip (17.9 s, 720×1280, English VO); frame s
 > Sections marked **TBD** are decided during the pilot (keyframes → motion → sound), as for every style (DECISIONS.md, style creation process).
 
 ## Changelog
+- 0.7.2 (2026-12-09): **direction fix** (code bug, rule unchanged). Head and foot blocks now start at the reading-side margin: in RTL a block was right-aligned inside itself but sat at the left of its column (vertical x 80 instead of ending at x 1000; horizontal ended at x 1650 instead of 1800). The strike bar grows from the reading start (right in RTL). Four-point stars mirror with the layout (RTL: light star top right, dark star bottom left, spin reversed). §2 states the anchoring rule; push direction comment corrected (no motion change). Every Arabic scene with a head or foot moves; LTR checked on `videos/_checks/kinetic-ltr` (vertical + horizontal).
 - 0.7.1 (2026-12-08): front matter brought to STYLE-SCHEMA.md (`orientations`, `text_directions`); engine entry `index.tsx` (src/contract.ts) listed in §12; `tools/specs.mjs` + `components/specs.ts` turn the storyboard's scene specs into the film's scenes (checked: the pilot comes back with 0 differences); `tools/scene-frames.mjs` picks one still per scene. No rule changes.
 - 0.7.0 (2026-12-08): **second test approved** by the user (rebuild + re-run with 0.6.1). All style-creation checks passed (DECISIONS.md rule 5, with the user's same-VO rebuild in place of a second VO). Style ready for the Skill phase.
 - 0.6.1-draft (2026-12-08): **one-group rule fixed** (user, after the re-run): with an object, a one-group phrase is split around it, never put all in the head (it left the bottom third empty and shrank long lines, rebuild S18, S21–S23). **The storyboard's scene specs are the contract** for a video (§15); §5b only fills in a new spec.
@@ -39,6 +40,7 @@ source_reference: user's reference clip (17.9 s, 720×1280, English VO); frame s
 | Margins | 80 px sides | 120 px on the column side |
 - Frame rate: reference is 29.97 fps; the system renders **30 fps**.
 - Text alignment: left-aligned blocks for LTR (reference); RTL mirrors to right-aligned. Short title moments can be centred (the hook box).
+- **Anchoring (since 0.7.2)**: every head / foot block starts at the reading-side margin and lines run towards the far side: RTL, the first word of each line touches the right margin (x 1000 vertical, x 1800 horizontal); LTR, the left margin (x 80 / x 120). Words fill a line in reading order (right → left in Arabic). Everything with a side mirrors with the direction: the text column and the object stage (horizontal), the sphere on the title box (far top corner), the four-point stars (light one at the top of the reading side, dark one at the bottom of the far side), the strike bar (grows from the reading start) and the push (the old scene leaves towards the reading side). Centred blocks (title box, big mid line, `align center`) and digits (`show`, count-up: always LTR inside the line) do not change.
 - Ground decorations (grid step, arcs, lime corner arcs) scale with the frame's **short side**, so they look the same in both formats.
 
 ## 3. Colour
