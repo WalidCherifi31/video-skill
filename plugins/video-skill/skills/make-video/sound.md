@@ -1,7 +1,7 @@
 # Sound (stage 6)
 
 Read the style's §11 first. It decides:
-- music or not (kinetic-editorial: **SFX only**);
+- music or not (kinetic-editorial and teal-noir: **SFX only**);
 - the sound **roles** and when each fires;
 - a **brief per role** (what it should sound like);
 - levels and the master.
@@ -9,12 +9,14 @@ Read the style's §11 first. It decides:
 The video owns its sound files (DECISIONS.md); the style owns no sounds.
 
 ## 1. Start from a sound kit
-The worked example `videos/_example-*/sfx/` has a full, approved kit for kinetic-editorial: 19 Soundza files, `manifest.json` with peaks, `index.ts` with gains, `SOUNDZA-LICENSE.txt`.
+Each style has a worked example with a full, approved kit in `videos/_example-<name>/sfx/`: Soundza files, `manifest.json` with peaks, `index.ts` with gains, `SOUNDZA-LICENSE.txt`.
+- kinetic-editorial: `_example-dental-kinetic` (19 files; `index.ts` exports the gains `S`, the sound book is the `sound` object in its `film.ts`);
+- teal-noir: `_example-clinic-teal` (23 files; `index.ts` exports the whole sound book `SOUND`, gains as in style.md §11).
 
 **Default:**
-1. Copy that folder to `videos/<slug>/sfx/`.
+1. Copy the example's `sfx/` folder of your style to `videos/<slug>/sfx/`.
 2. Fix the import path in `index.ts`: `../../../styles/…` stays the same depth.
-3. Copy the example's sound book from its `film.ts`, the `sound` object.
+3. Wire the sound book: kinetic-editorial, copy the `sound` object from the example's `film.ts`; teal-noir, `import {SOUND} from './sfx'` and set `const sound = SOUND` (the template has both lines).
 
 Then replace only the sounds whose role doesn't fit this video, or that the user wants changed. Tell the user you started from the approved kit.
 
@@ -40,10 +42,10 @@ export const S = {zoom: sfx(zoomWav, 'soundza-….wav', 0.36), …};
 
 In `film.ts`:
 - import `{S}` from `./sfx`;
-- set `const sound: KSoundBook = {'cut.zoom': S.zoom, 'cut.push': [S.swishA, S.swishB], …}`. A list rotates.
+- set the sound book, typed by the style (kinetic-editorial `KSoundBook`, teal-noir `TSoundBook`): `{'cut.zoom': S.zoom, 'cut.push': [S.swishA, S.swishB], …}`. A list rotates. Role names are in the style's §11.
 - A role with no sound stays silent.
 
-Add a sound-only check composition to the default export:
+Add a sound-only check composition to the default export (the teal-noir template already has it, named `sfx`; then the composition is `<FilmId>-sfx`):
 ```ts
 export default defineVideo({style: '…', film, formats: ['vertical'], variants: {sfxcheck: {film: {...film, voiceOver: undefined}, format: 'vertical'}}});
 ```
@@ -51,7 +53,7 @@ export default defineVideo({style: '…', film, formats: ['vertical'], variants:
 ## 4. Level check
 1. Render the SFX alone: `npx remotion render src/index.ts <FilmId>-sfxcheck /tmp/…/sfx.wav --codec=wav`. Use your scratch folder.
 2. Mix it with the VO and measure, using ffmpeg `amix=normalize=0` and `ebur128`.
-3. **The VO + SFX mix should match the target in the style's §11 "Levels"** (kinetic-editorial 0.8.0+: ≈ +0.1 LU over the VO alone, because the style applies `SFX_LEVEL` = SFX −65 %). The render already includes the style level: tune only the balance between roles, never raise the gains to undo the style level.
+3. **The VO + SFX mix should match the target in the style's §11 "Levels"** (kinetic-editorial 0.8.0+: ≈ +0.1 LU over the VO alone, because the style applies `SFX_LEVEL` = SFX −65 %; teal-noir: < 0.1 LU over the VO alone, the SFX stem ≈ 14 dB under the VO, `SFX_LEVEL` 0.25). The render already includes the style level: tune only the balance between roles, never raise the gains to undo the style level.
 4. Rules from the pilot:
    - thumps low (≈ 0.15);
    - a ring under speech ≈ 0.4;

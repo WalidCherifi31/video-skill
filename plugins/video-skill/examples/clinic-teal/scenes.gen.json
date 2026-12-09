@@ -1,0 +1,583 @@
+{
+ "source": "storyboard.md ## Scene specs",
+ "durationSec": 42,
+ "scenes": [
+  {
+   "id": "01",
+   "first": 0,
+   "transition": "whip",
+   "ghost": 5,
+   "head": [
+    [
+     {
+      "i": 0,
+      "role": "italic"
+     }
+    ],
+    [
+     {
+      "i": 5,
+      "role": "heavy"
+     },
+     {
+      "i": 6,
+      "role": "heavy"
+     }
+    ]
+   ],
+   "object": {
+    "name": "phoneOpen",
+    "enter": "drop",
+    "at": {
+     "openAt": 1.61
+    }
+   },
+   "satellites": [
+    {
+     "name": "sparkle",
+     "x": 900,
+     "y": 760,
+     "size": 60
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "first": 7,
+   "transition": "slide",
+   "ghost": 12,
+   "head": [
+    [
+     {
+      "i": 11,
+      "role": "heavy"
+     }
+    ],
+    [
+     {
+      "i": 12,
+      "role": "italic"
+     }
+    ]
+   ],
+   "object": {
+    "name": "cinemaPhone",
+    "enter": "slide",
+    "at": {
+     "clapAt": 1.812
+    }
+   },
+   "satellites": [
+    {
+     "name": "play",
+     "x": 920,
+     "y": 600,
+     "size": 86
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "first": 13,
+   "transition": "mosaic",
+   "ghost": 17,
+   "head": [
+    [
+     {
+      "i": 13,
+      "role": "italic"
+     },
+     {
+      "i": 14,
+      "role": "italic"
+     },
+     {
+      "i": 15,
+      "role": "italic"
+     }
+    ],
+    [
+     {
+      "i": 16,
+      "role": "heavy"
+     },
+     {
+      "i": 17,
+      "role": "heavy"
+     }
+    ]
+   ],
+   "object": {
+    "name": "sameSites",
+    "enter": "pop",
+    "at": {
+     "snapAt": 1.943
+    }
+   },
+   "satellites": [
+    {
+     "name": "equals",
+     "x": 900,
+     "y": 600,
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "first": 18,
+   "transition": "whip",
+   "ghost": 19,
+   "head": [
+    [
+     {
+      "i": 18,
+      "role": "heavy"
+     },
+     {
+      "i": 19,
+      "role": "heavy"
+     }
+    ],
+    [
+     {
+      "i": 20,
+      "role": "italic"
+     },
+     {
+      "i": 21,
+      "role": "italic"
+     }
+    ]
+   ],
+   "bracket": "none",
+   "object": {
+    "name": "staticPage",
+    "enter": "drop",
+    "at": {
+     "pauseAt": 0.35,
+     "pileAt": 1.396
+    }
+   }
+  },
+  {
+   "id": "05",
+   "first": 22,
+   "transition": "slide",
+   "ghost": 23,
+   "head": [
+    [
+     {
+      "i": 23,
+      "role": "heavy",
+      "box": true
+     },
+     {
+      "i": 24,
+      "role": "heavy"
+     }
+    ],
+    [
+     {
+      "i": 25,
+      "role": "italic",
+      "color": "text"
+     },
+     {
+      "i": 26,
+      "role": "italic",
+      "color": "text"
+     },
+     {
+      "i": 27,
+      "role": "italic",
+      "color": "text"
+     }
+    ],
+    [
+     {
+      "i": 28,
+      "role": "italic"
+     },
+     {
+      "i": 29,
+      "role": "italic"
+     }
+    ]
+   ],
+   "bracket": "none",
+   "object": {
+    "name": "pageClose",
+    "enter": "pop",
+    "dy": 60,
+    "at": {
+     "closeAt": 0.245,
+     "dimAt": 2.945
+    }
+   },
+   "satellites": [
+    {
+     "name": "close",
+     "x": 900,
+     "y": 640,
+     "size": 80,
+     "rot": -10
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "first": 30,
+   "transition": "tealWipe",
+   "ghost": 36,
+   "head": [
+    [
+     {
+      "i": 31,
+      "role": "heavy",
+      "box": true,
+      "show": "دنتل كلينك"
+     }
+    ],
+    [
+     {
+      "i": 34,
+      "role": "italic"
+     },
+     {
+      "i": 35,
+      "role": "italic"
+     },
+     {
+      "i": 36,
+      "role": "italic"
+     }
+    ]
+   ],
+   "object": {
+    "name": "siteLayers",
+    "enter": "rise",
+    "at": {
+     "moveAt": 1.702,
+     "scrollAt": 2.702
+    }
+   },
+   "satellites": [
+    {
+     "name": "wheel",
+     "x": 100,
+     "y": 700,
+     "size": 86
+    },
+    {
+     "name": "chevrons",
+     "x": 100,
+     "y": 830,
+     "size": 66
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "first": 37,
+   "transition": "slide",
+   "ghost": 42,
+   "head": [
+    [
+     {
+      "i": 37,
+      "role": "light"
+     },
+     {
+      "i": 38,
+      "role": "light"
+     },
+     {
+      "i": 39,
+      "role": "light"
+     }
+    ],
+    [
+     {
+      "i": 42,
+      "role": "heavy"
+     },
+     {
+      "i": 43,
+      "role": "italic"
+     },
+     {
+      "i": 44,
+      "role": "heavy"
+     }
+    ]
+   ],
+   "object": {
+    "name": "shotByShot",
+    "enter": "slide",
+    "at": {
+     "shot1": 2.006,
+     "shot2": 2.986
+    }
+   }
+  },
+  {
+   "id": "08",
+   "first": 45,
+   "transition": "fly",
+   "ghost": 46,
+   "head": [
+    [
+     {
+      "i": 46,
+      "role": "heavy"
+     }
+    ],
+    [
+     {
+      "i": 47,
+      "role": "italic"
+     },
+     {
+      "i": 48,
+      "role": "italic"
+     }
+    ]
+   ],
+   "object": {
+    "name": "contactCards",
+    "enter": "pop",
+    "at": {
+     "addrAt": 0.3,
+     "numAt": 0.845
+    }
+   }
+  },
+  {
+   "id": "09",
+   "first": 49,
+   "transition": "slide",
+   "ghost": 50,
+   "head": [
+    [
+     {
+      "i": 49,
+      "role": "heavy",
+      "box": true,
+      "show": "زر الحجز"
+     }
+    ],
+    [
+     {
+      "i": 51,
+      "role": "italic"
+     },
+     {
+      "i": 52,
+      "role": "italic"
+     }
+    ]
+   ],
+   "object": {
+    "name": "bookButton",
+    "enter": "rise",
+    "at": {
+     "tapAt": 1.254
+    }
+   },
+   "satellites": [
+    {
+     "name": "clock",
+     "x": 900,
+     "y": 640,
+     "size": 86
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "first": 53,
+   "transition": "scatter",
+   "ghost": 53,
+   "head": [
+    [
+     {
+      "i": 53,
+      "role": "heavy",
+      "k": 1.25
+     }
+    ],
+    [
+     {
+      "i": 56,
+      "role": "italic"
+     },
+     {
+      "i": 57,
+      "role": "italic"
+     }
+    ],
+    [
+     {
+      "i": 58,
+      "role": "italic",
+      "color": "text"
+     },
+     {
+      "i": 59,
+      "role": "italic",
+      "color": "text"
+     },
+     {
+      "i": 60,
+      "role": "italic",
+      "color": "text"
+     }
+    ]
+   ],
+   "bracket": "none",
+   "object": {
+    "name": "trustBadge",
+    "enter": "pop",
+    "dy": 60,
+    "at": {
+     "trustAt": 1.365
+    }
+   },
+   "satellites": [
+    {
+     "name": "sparkle",
+     "x": 960,
+     "y": 640,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "first": 61,
+   "transition": "zoom",
+   "ghost": 64,
+   "head": [
+    [
+     {
+      "i": 61,
+      "role": "italic"
+     },
+     {
+      "i": 62,
+      "role": "italic"
+     }
+    ],
+    [
+     {
+      "i": 63,
+      "role": "heavy"
+     },
+     {
+      "i": 64,
+      "role": "heavy"
+     }
+    ]
+   ],
+   "object": {
+    "name": "phoneSphere",
+    "enter": "pop",
+    "at": {
+     "faceAt": 0.998
+    }
+   },
+   "satellites": [
+    {
+     "name": "question",
+     "x": 900,
+     "y": 620,
+     "size": 86
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "first": 65,
+   "transition": "slide",
+   "ghost": 67,
+   "head": [
+    [
+     {
+      "i": 65,
+      "role": "italic"
+     },
+     {
+      "i": 66,
+      "role": "italic"
+     }
+    ],
+    [
+     {
+      "i": 67,
+      "role": "heavy",
+      "box": true,
+      "k": 1.2
+     }
+    ]
+   ],
+   "object": {
+    "name": "commentBubble",
+    "enter": "pop",
+    "dy": -40,
+    "at": {
+     "typeAt": 0.798,
+     "sendAt": 1.436
+    }
+   },
+   "satellites": [
+    {
+     "name": "chat",
+     "x": 900,
+     "y": 640,
+     "size": 96,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "first": 68,
+   "transition": "whip",
+   "ghost": 69,
+   "head": [
+    [
+     {
+      "i": 69,
+      "role": "heavy"
+     },
+     {
+      "i": 70,
+      "role": "heavy"
+     }
+    ],
+    [
+     {
+      "i": 71,
+      "role": "italic"
+     },
+     {
+      "i": 73,
+      "role": "italic"
+     },
+     {
+      "i": 74,
+      "role": "italic"
+     }
+    ]
+   ],
+   "object": {
+    "name": "shareSend",
+    "enter": "drop",
+    "at": {
+     "landAt": 2.411
+    }
+   }
+  }
+ ]
+}

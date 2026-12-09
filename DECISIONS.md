@@ -42,10 +42,14 @@ Remotion-based system: pick a **style** + orientation, give a **script + voice-o
 
 - **2026-12-08, user's choice (after the kinetic rebuild re-run):** a video's **storyboard scene specs** (one block per scene: lines, roles, colours, sizes, boxes, object actions on words) are the contract. They are filled in from the style's rules, approved with the keyframes, and `film.ts` is built from them. A style's layout rules give defaults for a new video; they are not expected to reproduce a film on their own.
 
+- **2026-12-09:** third style `teal-noir` started from a user reference video (analysis → `style.md` 0.1.0-draft); same creation process. Where the reference conflicts with a system rule (full captions, no AI images, no copied branding), the system rule wins and the style finds its own way to meet it.
+
+- **2026-12-09, user's choice:** the second test of `teal-noir` is also a clean **rebuild** from the same clinic script and VO (same rules as the kinetic rebuild: new folder; not copied from the pilot: `film.ts`, `timing/`; no edits to `styles/teal-noir/components/`; inputs: `Script.md`, `vo.mp3`, the approved storyboard table, the brand, `style.md`). Gaps go to a `REBUILD-REPORT.md` and are fixed in the style.
+
 ## Skill phase (decided 2026-12-08, user)
 - **Form:** a Claude Code **plugin** in a **private GitHub repo** that is also its marketplace (install with `/plugin marketplace add` + `/plugin install`).
 - **Libraries:** styles and brand kits live in **this project** (the repo). The plugin is built from it.
-- **Styles offered:** **approved only** (today `kinetic-editorial`); `pictogram-motion` joins when approved.
+- **Styles offered:** **approved only** (today `kinetic-editorial`, and `teal-noir` since 2026-12-10, plugin 0.2.0); `pictogram-motion` joins when approved.
 - **Scope of version 1:** **make a video** (style + orientation + script + VO → approved MP4). New styles are made by hand following the style schema.
-- **Repo contents from videos/:** the approved kinetic pilot as a worked example; renders and other test folders left out.
+- **Repo contents from videos/:** one approved pilot per style as a worked example (kinetic: dental-booking-kinetic; teal-noir: clinic-cinematic-site, added 2026-12-10, so the style's sound kit ships with it); renders and other test folders left out.
 - Plan for approval: `SKILL-PLAN.md` (mandatory style.md sections, workspace, engine contract, workflow).

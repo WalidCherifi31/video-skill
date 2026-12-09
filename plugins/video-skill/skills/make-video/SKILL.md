@@ -1,6 +1,6 @@
 ---
 name: make-video
-description: Makes a short promo or explainer video (MP4) in one of the approved Remotion styles of the video-skill library, from a script and a voice-over, with the user's approval at each stage (storyboard, keyframes, motion, sound, final). Use when the user asks for a video, reel, short, TikTok or promo in a named style (e.g. kinetic-editorial), wants to turn a script + voice-over into a video, or asks which video styles there are.
+description: Makes a short promo or explainer video (MP4) in one of the approved Remotion styles of the video-skill library, from a script and a voice-over, with the user's approval at each stage (storyboard, keyframes, motion, sound, final). Use when the user asks for a video, reel, short, TikTok or promo in a named style (e.g. kinetic-editorial, teal-noir), wants to turn a script + voice-over into a video, or asks which video styles there are.
 argument-hint: "[style] [vertical|horizontal]"
 ---
 
@@ -64,7 +64,7 @@ No approval gate here. Show the word list only if something looks off.
 ## Stage 3 ✋: storyboard + scene specs
 Follow [storyboard.md](storyboard.md):
 1. Write `videos/<slug>/storyboard.md`: the scene table and the `## Scene specs` block in the style's §15 grammar, filled from the style's §5b rules.
-2. Run the style's spec tool. For kinetic-editorial: `node styles/kinetic-editorial/tools/specs.mjs videos/<slug>`.
+2. Run the style's spec tool: `node styles/<style>/tools/specs.mjs videos/<slug>`.
 3. Fix every error it reports.
 
 Show the user the table and say how many scenes there are and how long the film runs. Stop for approval.

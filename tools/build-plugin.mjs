@@ -5,8 +5,8 @@
 //   src/ tools/ configs    → engine/
 //   styles/<approved>/     → styles/   (style.md status "approved…" AND tools/check-style.mjs passes;
 //                                      references/ left out)
-//   example video          → examples/dental-kinetic/ (renders left out; VO copied in as vo.mp3)
-//   brands the example uses→ brands/
+//   example videos         → examples/<name>/ (one approved pilot per style; renders left out; VO as vo.mp3)
+//   brands the examples use→ brands/
 // Usage: node tools/build-plugin.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -15,7 +15,10 @@ import {checkStyle} from './check-style.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const out = path.join(root, 'plugins', 'video-skill');
-const EXAMPLE = {name: 'dental-kinetic', from: 'videos/2026-12-08-dental-booking-kinetic', vo: 'Voice Over.mp3', brands: ['dental-n']};
+const EXAMPLES = [
+	{name: 'dental-kinetic', from: 'videos/2026-12-08-dental-booking-kinetic', vo: 'Voice Over.mp3', brands: ['dental-n']},
+	{name: 'clinic-teal', from: 'videos/2026-12-09-clinic-cinematic-site', brands: ['dental-clinic']},
+];
 const ENGINE = ['src/index.ts', 'src/Root.tsx', 'src/contract.ts', 'src/assets.d.ts', 'package.json', 'package-lock.json', 'remotion.config.ts', 'tsconfig.json', 'STYLE-SCHEMA.md'];
 const TOOLS = ['align.py', 'refine_onsets.py', 'captions.py', 'sfx_peaks.py', 'master.py', 'contact-sheet.py', 'timing.sh', 'render-keyframes.mjs', 'register.mjs', 'check-style.mjs', 'new-video.mjs'];
 
@@ -44,15 +47,18 @@ for (const f of TOOLS) cp(path.join('tools', f), path.join('engine', 'tools', f)
 for (const s of shipped) { const n = s.split(' ')[0]; cp(`styles/${n}`, `styles/${n}`, (r) => !r.startsWith('references')); }
 cp('STYLE-SCHEMA.md', 'STYLE-SCHEMA.md');
 
-// 3. worked example (renders and generated stills stay out)
-const ex = path.join('examples', EXAMPLE.name);
-cp(EXAMPLE.from, ex, (r) => !/^(drafts|keyframes|final|archive)/.test(r) && !r.endsWith('.mp4'));
-fs.copyFileSync(path.join(root, EXAMPLE.vo), path.join(out, ex, 'vo.mp3'));
-const filmPath = path.join(out, ex, 'film.ts');
-const film = fs.readFileSync(filmPath, 'utf8').replace(`import vo from '../../${EXAMPLE.vo}';`, "import vo from './vo.mp3';");
-if (!film.includes("import vo from './vo.mp3';")) { console.error('example: VO import not rewritten'); process.exit(1); }
-fs.writeFileSync(filmPath, film);
-for (const b of EXAMPLE.brands) cp(`brands/${b}`, `brands/${b}`);
+// 3. worked examples (renders, generated stills and backups stay out)
+for (const EXAMPLE of EXAMPLES) {
+	const ex = path.join('examples', EXAMPLE.name);
+	cp(EXAMPLE.from, ex, (r) => !/^(drafts|keyframes|final|archive)/.test(r) && !r.endsWith('.mp4') && !r.endsWith('.bak'));
+	const filmPath = path.join(out, ex, 'film.ts');
+	if (EXAMPLE.vo) {
+		fs.copyFileSync(path.join(root, EXAMPLE.vo), path.join(out, ex, 'vo.mp3'));
+		fs.writeFileSync(filmPath, fs.readFileSync(filmPath, 'utf8').replace(`import vo from '../../${EXAMPLE.vo}';`, "import vo from './vo.mp3';"));
+	}
+	if (!fs.readFileSync(filmPath, 'utf8').includes("import vo from './vo.mp3';")) { console.error(`example ${EXAMPLE.name}: VO import is not ./vo.mp3`); process.exit(1); }
+	for (const b of EXAMPLE.brands) cp(`brands/${b}`, `brands/${b}`);
+}
 
 // 4. readme
 const version = JSON.parse(fs.readFileSync(path.join(out, '.claude-plugin', 'plugin.json'), 'utf8')).version;
@@ -66,7 +72,7 @@ Install (private repo: the Mac needs GitHub access, \`gh auth login\` then \`gh 
 Built by \`tools/build-plugin.mjs\` from the repo; do not edit here.
 
 - Styles: ${shipped.join(', ')}
-- Example: \`examples/${EXAMPLE.name}\` (approved pilot: storyboard with scene specs, film, timing, sound kit)
+- Examples: ${EXAMPLES.map((e) => '`examples/' + e.name + '`').join(', ')} (one approved pilot per style: storyboard with scene specs, film, timing, sound kit)
 - Style structure: \`STYLE-SCHEMA.md\`
 - Needs on the Mac: Node 20+, ffmpeg, whisper-cli + ggml-large-v3-turbo-q5_0 model, python3; Soundza MCP for sound; Icons8 MCP optional.
 `);

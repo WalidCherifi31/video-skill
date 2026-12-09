@@ -3,7 +3,7 @@
 > Read this first in every new session, then `tracking/LOG.md` (history) and `DECISIONS.md` (agreed rules).
 > Update this file at the end of every work step: **Now**, **Next**, **Waiting on the user**.
 
-_Last updated: 2026-12-09_
+_Last updated: 2026-12-10_
 
 ## Project in one line
 A reusable Remotion video system: pick a **style** and an orientation, give a **script and a voice-over**, and get an MP4 that follows the style. Right now we are running the **pilot** of the first style, `styles/pictogram-motion/`, on the dental-booking video `videos/2026-12-08-dental-booking/`. The Skill itself is built only after the pilot is approved.
@@ -39,9 +39,47 @@ User asked to copy the style of a reference video (17.9 s, English VO) and save 
 - **Second test approved** by the user (2026-12-08). Style → 0.7.0. All creation checks passed.
 - The pictogram-motion arc-caption changes are still waiting on the user's list of changes.
 
-## Now: kinetic-editorial refactor, step 2 = SFX level −65 % (2026-12-09, style 0.8.0, plugin 0.1.2)
+## Now: teal-noir APPROVED, in the plugin (2026-12-10, style 0.8.0, plugin 0.2.0)
+- User: "Approve second test" → `styles/teal-noir/style.md` **0.8.0, approved** (text direction rtl).
+- Skill phase for teal-noir: plugin **video-skill 0.2.0** built: styles kinetic-editorial 0.8.0 + teal-noir 0.8.0; examples `dental-kinetic` + `clinic-teal` (the teal pilot, so its sound kit ships); brands dental-n + dental-clinic. Skill text made style-neutral (spec tool, sound kit and sound book per style); new `styles/teal-noir/tools/scene-frames.mjs`. Marketplace validation passes; an unpacked copy typechecks and renders the teal example pixel-identical to the pilot.
+- **Not committed or pushed** (repo `WalidCherifi31/video-skill`).
+
+## Earlier: teal-noir second test (2026-12-09, style 0.7.0-draft; re-run done)
+- Sound draft v02 **approved** (user). Pilot film done (keyframes, motion, sound).
+- Second test = clean **rebuild** from the same clinic script + VO (user's choice; DECISIONS.md). Folder: `videos/2026-12-09-clinic-cinematic-site-rebuild/`.
+- Gaps written in (style **0.7.0-draft**): §15 spec grammar + `tools/specs.mjs` + `components/specs.ts` + `templates/film.ts`; §5b/§7/§9 rules; §11 sound brief. Pilot now built from its spec block (0 differences, 13 stills pixel-identical). Run 2 (rules alone): 12 field differences (satellite places, 2 named exceptions, 2 action floors), SFX identical in level and onsets, 4/13 stills pixel-identical.
+- Run 1: `drafts/rebuild-540p.mp4`, `keyframes/compare-pilot-run1.png`, `REBUILD-REPORT.md`. Structure, motion, timing identical; 16/19 action times; differences in per-scene design (italic colour, merged boxes, light role, satellites, brackets, entrances, offsets) and SFX gains. 13 gaps; main one: no §15 storyboard template / scene-spec blocks, no `templates/film.ts`.
+
+## Earlier: teal-noir pilot, sound draft v02 (2026-12-09, style 0.6.0-draft)
+- User on sound draft v01: "remove the music and reduce the sfx volume". teal-noir is now **SFX only**; `SFX_LEVEL` 0.5 → 0.25 (−6 dB).
+- **Sound draft v02**: `videos/2026-12-09-clinic-cinematic-site/drafts/sound-v02-540p.mp4` (−14.0 LUFS / −1.5 dBTP). SFX ≈ 14 dB under the VO; 50 cues on their hits.
+
+## Earlier: teal-noir pilot, motion draft v01 (2026-12-09, style 0.4.0-draft)
+- Horizontal H1 / H5 **approved** (user): all style-creation keyframes done.
+- Built: 8 more code objects (`objects/more.tsx`, registry `objects/registry.ts`), 7 transitions + end dive (`TT` in `TealFilm.tsx`), camera push-in. textWhip not built (not used in the pilot).
+- **Motion draft v01**: `videos/2026-12-09-clinic-cinematic-site/drafts/motion-v01-540p.mp4` (42.0 s, VO only, −14.0 LUFS / −1.5 dBTP). Checks: `drafts/motion-v01-strips-1/-2.png` (13 transitions), `drafts/motion-v01-sync-1/-2.png` (16 actions, all on their word).
+
+## Earlier: teal-noir pilot, horizontal keyframes H1 / H5 (2026-12-09, style 0.3.1-draft)
+- Vertical K1–K5 **approved** (user). Horizontal layout built; `keyframes/v01/H1.png`, `H5.png`, `horizontal-sheet.png`. Vertical stills unchanged.
+
+## Earlier: teal-noir pilot, vertical keyframes v01 (2026-12-09, style 0.3.0-draft)
+- Storyboard v1 **approved** (user). Engine built (`styles/teal-noir/index.tsx`, `TealFilm.tsx`, `Ground.tsx`, `Type.tsx`, `objects/`); faces Cairo (+ `@fontsource/cairo` devDependency) and Amiri Bold Italic; brand kit `brands/dental-clinic/Logo.tsx` (tooth mark drawn in code). `check-style` passes; typecheck clean; registry now has 3 styles.
+- Pilot `film.ts`: all 13 headlines, ghost words, transition kinds; objects for K1–K5 only. Composition `ClinicCinematic-vertical` (+ horizontal registered, not designed yet).
+- **Keyframes v01** rendered: `videos/2026-12-09-clinic-cinematic-site/keyframes/v01/` K1–K5 + `contact-sheet.png`. Scenes cut (transitions come in the motion phase).
+
+## Earlier: teal-noir pilot, storyboard v1 (2026-12-09, style 0.2.0-draft)
+- User settled open choices 1–4: headline + full word-synced caption line; objects code first, one Icons8 3D set toned gray + teal only for gaps; ghost word = scene's key word; music bed + SFX (style.md 0.2.0-draft).
+- Pilot video `videos/2026-12-09-clinic-cinematic-site/` (made by hand: the style has no engine or template yet): `Script.md`, `vo.mp3` (Kuwaiti Arabic, 41.0 s), `VIDEO.md`, timing done (`timing/captions.json`, 75 words, 0.10–40.50 s; phrase starts match the pauses; 12 sub-0.11 s onset gaps inside phrases, as in the dental pilot: action words checked in the motion phase).
+- **Storyboard v1** written: `storyboard.md`, 13 scenes in 4 chapters, K1–K5 marked (01, 05, 06, 09, 12). Brand: demo clinic «دنتل كلينك», logo to draw in code into `brands/dental-clinic/`.
+
+## Earlier: new style `teal-noir` started from a reference (2026-12-09, style 0.1.0-draft)
+User asked to analyse a new reference video and add its style. Reference: 58.5 s, 720×1280, 30 fps, English VO + music bed (−14.3 LUFS). Studied: one frame a second, full-size stills, 0.1 s strips around 9 transitions, colours sampled, grid measured, VO transcribed for pace only (≈ 2.3 words/s, ≈ 4.5 s per scene).
+- Look: dark charcoal ground lit top-left (`#40464C` → `#1D1F21`), fine grid, 45° light streaks; one teal accent (`#43CBC5`, glow `#65DDD5`); white heavy caps + teal italic serif caps, teal highlight boxes; monochrome / glass / halftone hero objects whose key part glows teal; teal corner brackets, small UI bits, a giant ghost word; graphic transitions (teal shape wipe, block mosaic, giant-text whip, zoom-through, fly-through, scatter, end dive) and a camera.
+- `styles/teal-noir/style.md` (0.1.0-draft, all schema sections) + `references/` (frame sheets only, not the video). No components yet: no `index.tsx`, so the registry skips the folder and `check-style` reports only that.
+
+## Earlier: kinetic-editorial refactor, step 2 = SFX level −65 % (2026-12-09, style 0.8.0, plugin 0.1.2)
 - Rule: `SFX_LEVEL = 0.35` in `components/sfx.ts` multiplies every SFX cue (≈ −9.1 dB) on top of the video's gains (§11). Skill `sound.md` level check follows the style's target (≈ +0.1 LU over the VO alone).
-- Pilot measured: VO −22.2 LUFS, VO + SFX −22.1, SFX alone −35.2. Plugin rebuilt (0.1.2); not committed or pushed yet.
+- Pilot measured: VO −22.2 LUFS, VO + SFX −22.1, SFX alone −35.2. Plugin rebuilt (0.1.2); committed 31e4389 and pushed to `main` (2026-12-09).
 
 ## Earlier: kinetic-editorial refactor, step 1 = text direction (2026-12-09, style 0.7.2, plugin 0.1.1)
 User asked to refactor the production `kinetic-editorial` style; first issue: RTL / LTR anchoring.
@@ -63,7 +101,8 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - After approval: render + master full draft v04; then write the remaining rebuild gaps into style.md; then the Skill build.
 
 ## Waiting on the user
-- **kinetic-editorial 0.8.0 SFX −65 %**: listen to a draft with the quieter SFX (quiet roles like `count.tick` or a ring under speech may now be hard to hear); then commit + push plugin 0.1.2.
+- **teal-noir in the plugin**: say whether to commit and push plugin 0.2.0 to `WalidCherifi31/video-skill` (users then update with `/plugin update`).
+- **kinetic-editorial 0.8.0 SFX −65 %**: listen to a draft with the quieter SFX (quiet roles like `count.tick` or a ring under speech may now be hard to hear). Plugin 0.1.2 is pushed.
 - **kinetic-editorial 0.7.2 direction fix**: approve the new Arabic anchoring (every scene with a head / foot moved to the right margin) and the LTR check stills; then `text_directions` gets `ltr` (the fix itself is already pushed). Next refactor items: the user's list.
 - Decision: in a start-aligned scene, the light star (top of the reading side) sits on the first word of the head (seen in the LTR check L03 / LH03; true in either direction, the pilot avoids it because S20 is centred). Option: a rule that stars only go in centred scenes.
 - Noted, not fixed: the `script` (Aref Ruqaa) and `naskh` (Amiri upright) faces have no Latin files, so an English glyph swap or naskh word falls back to another face.
@@ -75,6 +114,7 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - Disk: freed (50 GB). `node_modules` had been removed with the cleanup; reinstalled with `npm ci` from the lockfile (2026-12-08).
 
 ## Where things are
+- New style draft: `styles/teal-noir/style.md` (+ `references/`)
 - System rules: `DECISIONS.md` · Style: `styles/pictogram-motion/style.md` (version and changelog inside)
 - Video: `videos/2026-12-08-dental-booking/` (`film.ts`, `storyboard.md`, `timing/`, `keyframes/`, `drafts/`, `sfx/`)
 - Tools: `tools/align.py`, `tools/refine_onsets.py`, `tools/captions.py`, `tools/sfx_peaks.py`, `tools/render-keyframes.mjs`, `tools/master.py`

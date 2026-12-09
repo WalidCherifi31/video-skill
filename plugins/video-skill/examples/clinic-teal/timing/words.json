@@ -1,0 +1,552 @@
+{
+ "words": [
+  {
+   "word": "تَخَيَّلْ",
+   "line": 1,
+   "start": 0.1,
+   "end": 0.41,
+   "matched": true
+  },
+  {
+   "word": "أَوَّلْ",
+   "line": 1,
+   "start": 0.41,
+   "end": 0.75,
+   "matched": true
+  },
+  {
+   "word": "مَا",
+   "line": 1,
+   "start": 0.75,
+   "end": 0.93,
+   "matched": true
+  },
+  {
+   "word": "الْمَرِيضْ",
+   "line": 1,
+   "start": 0.93,
+   "end": 1.61,
+   "matched": true
+  },
+  {
+   "word": "يِفْتَحْ",
+   "line": 1,
+   "start": 1.61,
+   "end": 1.95,
+   "matched": true
+  },
+  {
+   "word": "مَوْقِعْ",
+   "line": 1,
+   "start": 1.95,
+   "end": 2.36,
+   "matched": true
+  },
+  {
+   "word": "عِيَادْتَكْ،",
+   "line": 1,
+   "start": 2.36,
+   "end": 3.08,
+   "matched": true
+  },
+  {
+   "word": "يْحِسّْ",
+   "line": 1,
+   "start": 3.08,
+   "end": 3.44,
+   "matched": true
+  },
+  {
+   "word": "إِنَّهْ",
+   "line": 1,
+   "start": 3.44,
+   "end": 3.83,
+   "matched": true
+  },
+  {
+   "word": "قَاعِدْ",
+   "line": 1,
+   "start": 3.83,
+   "end": 4.28,
+   "matched": true
+  },
+  {
+   "word": "يْشُوفْ",
+   "line": 1,
+   "start": 4.28,
+   "end": 4.76,
+   "matched": true
+  },
+  {
+   "word": "إِعْلَانْ",
+   "line": 1,
+   "start": 4.76,
+   "end": 5.38,
+   "matched": true
+  },
+  {
+   "word": "سِينِمَائِي.",
+   "line": 1,
+   "start": 5.38,
+   "end": 6.22,
+   "matched": true
+  },
+  {
+   "word": "أَغْلَبْ",
+   "line": 3,
+   "start": 6.22,
+   "end": 6.67,
+   "matched": true
+  },
+  {
+   "word": "مَوَاقِعْ",
+   "line": 3,
+   "start": 6.67,
+   "end": 7.23,
+   "matched": true
+  },
+  {
+   "word": "الْعِيَادَاتْ",
+   "line": 3,
+   "start": 7.23,
+   "end": 8.14,
+   "matched": true
+  },
+  {
+   "word": "شَكِلْهَا",
+   "line": 3,
+   "start": 8.14,
+   "end": 8.71,
+   "matched": true
+  },
+  {
+   "word": "وَاحِدْ:",
+   "line": 3,
+   "start": 8.71,
+   "end": 9.22,
+   "matched": true
+  },
+  {
+   "word": "صُورَةْ",
+   "line": 3,
+   "start": 9.22,
+   "end": 9.74,
+   "matched": true
+  },
+  {
+   "word": "ثَابْتَةْ",
+   "line": 3,
+   "start": 9.74,
+   "end": 10.39,
+   "matched": true
+  },
+  {
+   "word": "وَكَلَامْ",
+   "line": 3,
+   "start": 10.39,
+   "end": 11.1,
+   "matched": true
+  },
+  {
+   "word": "وَايِدْ،",
+   "line": 3,
+   "start": 11.1,
+   "end": 11.64,
+   "matched": true
+  },
+  {
+   "word": "وَالْمَرِيضْ",
+   "line": 3,
+   "start": 11.64,
+   "end": 12.51,
+   "matched": true
+  },
+  {
+   "word": "يْسَكِّرْ",
+   "line": 3,
+   "start": 12.51,
+   "end": 13.0,
+   "matched": true
+  },
+  {
+   "word": "الصَّفْحَةْ",
+   "line": 3,
+   "start": 13.0,
+   "end": 13.74,
+   "matched": true
+  },
+  {
+   "word": "قَبْلْ",
+   "line": 3,
+   "start": 13.74,
+   "end": 14.1,
+   "matched": true
+  },
+  {
+   "word": "لَا",
+   "line": 3,
+   "start": 14.1,
+   "end": 14.36,
+   "matched": true
+  },
+  {
+   "word": "يُوصَلْ",
+   "line": 3,
+   "start": 14.36,
+   "end": 14.85,
+   "matched": true
+  },
+  {
+   "word": "لِزِرّْ",
+   "line": 3,
+   "start": 14.85,
+   "end": 15.21,
+   "matched": true
+  },
+  {
+   "word": "الْحَجِزْ.",
+   "line": 3,
+   "start": 15.21,
+   "end": 15.98,
+   "matched": true
+  },
+  {
+   "word": "فِي",
+   "line": 5,
+   "start": 15.98,
+   "end": 16.28,
+   "matched": true
+  },
+  {
+   "word": "دِنْتَلْ",
+   "line": 5,
+   "start": 16.28,
+   "end": 17.03,
+   "matched": true
+  },
+  {
+   "word": "كِلِينِكْ،",
+   "line": 5,
+   "start": 17.03,
+   "end": 17.86,
+   "matched": true
+  },
+  {
+   "word": "الْوَاجْهَةْ",
+   "line": 5,
+   "start": 17.86,
+   "end": 18.54,
+   "matched": true
+  },
+  {
+   "word": "تِتْحَرَّكْ",
+   "line": 5,
+   "start": 18.54,
+   "end": 19.05,
+   "matched": true
+  },
+  {
+   "word": "مَعَ",
+   "line": 5,
+   "start": 19.05,
+   "end": 19.54,
+   "matched": true
+  },
+  {
+   "word": "السِّكْرُولْ.",
+   "line": 5,
+   "start": 19.54,
+   "end": 20.12,
+   "matched": true
+  },
+  {
+   "word": "كِلّْ",
+   "line": 5,
+   "start": 20.12,
+   "end": 20.41,
+   "matched": true
+  },
+  {
+   "word": "مَا",
+   "line": 5,
+   "start": 20.41,
+   "end": 20.68,
+   "matched": true
+  },
+  {
+   "word": "يْنَزِّلْ،",
+   "line": 5,
+   "start": 20.68,
+   "end": 21.24,
+   "matched": true
+  },
+  {
+   "word": "تِتْغَيَّرْ",
+   "line": 5,
+   "start": 21.24,
+   "end": 22.0,
+   "matched": true
+  },
+  {
+   "word": "الصُّورَةْ",
+   "line": 5,
+   "start": 22.0,
+   "end": 22.78,
+   "matched": true
+  },
+  {
+   "word": "لَقْطَةْ",
+   "line": 5,
+   "start": 22.78,
+   "end": 23.33,
+   "matched": true
+  },
+  {
+   "word": "وَرَا",
+   "line": 5,
+   "start": 23.33,
+   "end": 23.76,
+   "matched": true
+  },
+  {
+   "word": "لَقْطَةْ،",
+   "line": 5,
+   "start": 23.76,
+   "end": 24.38,
+   "matched": true
+  },
+  {
+   "word": "وَيِطْلَعْ",
+   "line": 5,
+   "start": 24.38,
+   "end": 24.89,
+   "matched": true
+  },
+  {
+   "word": "عُنْوَانَكْ",
+   "line": 5,
+   "start": 24.89,
+   "end": 25.51,
+   "matched": true
+  },
+  {
+   "word": "وَأَرْقَامْ",
+   "line": 5,
+   "start": 25.51,
+   "end": 26.24,
+   "matched": true
+  },
+  {
+   "word": "عِيَادْتَكْ",
+   "line": 5,
+   "start": 26.24,
+   "end": 26.9,
+   "matched": true
+  },
+  {
+   "word": "وَزِرّْ",
+   "line": 5,
+   "start": 26.9,
+   "end": 27.22,
+   "matched": true
+  },
+  {
+   "word": "الْحَجِزْ",
+   "line": 5,
+   "start": 27.22,
+   "end": 27.94,
+   "matched": true
+  },
+  {
+   "word": "بِالْوَقْتْ",
+   "line": 5,
+   "start": 27.94,
+   "end": 28.47,
+   "matched": true
+  },
+  {
+   "word": "الصَّحّْ.",
+   "line": 5,
+   "start": 28.47,
+   "end": 28.98,
+   "matched": true
+  },
+  {
+   "word": "فَخَامَةْ",
+   "line": 5,
+   "start": 29.1,
+   "end": 29.63,
+   "matched": true
+  },
+  {
+   "word": "تِخَلِّي",
+   "line": 5,
+   "start": 29.63,
+   "end": 30.15,
+   "matched": true
+  },
+  {
+   "word": "الْمَرِيضْ",
+   "line": 5,
+   "start": 30.15,
+   "end": 30.93,
+   "matched": true
+  },
+  {
+   "word": "يِثِقْ",
+   "line": 5,
+   "start": 30.93,
+   "end": 31.32,
+   "matched": true
+  },
+  {
+   "word": "فِيكْ",
+   "line": 5,
+   "start": 31.32,
+   "end": 31.7,
+   "matched": true
+  },
+  {
+   "word": "قَبْلْ",
+   "line": 5,
+   "start": 31.7,
+   "end": 32.2,
+   "matched": true
+  },
+  {
+   "word": "لَا",
+   "line": 5,
+   "start": 32.2,
+   "end": 32.49,
+   "matched": true
+  },
+  {
+   "word": "يْشُوفَكْ.",
+   "line": 5,
+   "start": 32.49,
+   "end": 33.06,
+   "matched": true
+  },
+  {
+   "word": "تَبِي",
+   "line": 7,
+   "start": 33.06,
+   "end": 33.42,
+   "matched": true
+  },
+  {
+   "word": "عِيَادْتَكْ",
+   "line": 7,
+   "start": 33.42,
+   "end": 34.14,
+   "matched": true
+  },
+  {
+   "word": "تِطْلَعْ",
+   "line": 7,
+   "start": 34.14,
+   "end": 34.62,
+   "matched": true
+  },
+  {
+   "word": "چِذِي؟",
+   "line": 7,
+   "start": 34.62,
+   "end": 35.58,
+   "matched": true
+  },
+  {
+   "word": "عَلِّقْ",
+   "line": 7,
+   "start": 35.58,
+   "end": 35.88,
+   "matched": true
+  },
+  {
+   "word": "بِكِلْمَةْ",
+   "line": 7,
+   "start": 35.88,
+   "end": 36.38,
+   "matched": true
+  },
+  {
+   "word": "«سِينِمَا»،",
+   "line": 7,
+   "start": 36.38,
+   "end": 37.0,
+   "matched": true
+  },
+  {
+   "word": "أَوْ",
+   "line": 7,
+   "start": 37.0,
+   "end": 37.2,
+   "matched": true
+  },
+  {
+   "word": "دِزّْ",
+   "line": 7,
+   "start": 37.2,
+   "end": 37.65,
+   "matched": true
+  },
+  {
+   "word": "هَالْفِيدْيُو",
+   "line": 7,
+   "start": 37.65,
+   "end": 38.3,
+   "matched": true
+  },
+  {
+   "word": "لِدَكْتُورْ",
+   "line": 7,
+   "start": 38.3,
+   "end": 39.14,
+   "matched": true
+  },
+  {
+   "word": "تَعَرْفَهْ",
+   "line": 7,
+   "start": 39.14,
+   "end": 39.51,
+   "matched": true
+  },
+  {
+   "word": "عِنْدَهْ",
+   "line": 7,
+   "start": 39.51,
+   "end": 39.92,
+   "matched": true
+  },
+  {
+   "word": "عِيَادَةْ.",
+   "line": 7,
+   "start": 39.92,
+   "end": 40.52,
+   "matched": true
+  }
+ ],
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.1,
+   "end": 6.22
+  },
+  {
+   "line": 3,
+   "start": 6.22,
+   "end": 15.98
+  },
+  {
+   "line": 5,
+   "start": 15.98,
+   "end": 33.06
+  },
+  {
+   "line": 7,
+   "start": 33.06,
+   "end": 40.52
+  }
+ ],
+ "match_rate": 1.0
+}
