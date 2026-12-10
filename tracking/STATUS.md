@@ -3,7 +3,7 @@
 > Read this first in every new session, then `tracking/LOG.md` (history) and `DECISIONS.md` (agreed rules).
 > Update this file at the end of every work step: **Now**, **Next**, **Waiting on the user**.
 
-_Last updated: 2026-12-10_
+_Last updated: 2026-12-11 (lowpoly-diorama 0.8.0 approved; plugin 0.3.0 built)_
 
 ## Project in one line
 A reusable Remotion video system: pick a **style** and an orientation, give a **script and a voice-over**, and get an MP4 that follows the style. Right now we are running the **pilot** of the first style, `styles/pictogram-motion/`, on the dental-booking video `videos/2026-12-08-dental-booking/`. The Skill itself is built only after the pilot is approved.
@@ -39,7 +39,14 @@ User asked to copy the style of a reference video (17.9 s, English VO) and save 
 - **Second test approved** by the user (2026-12-08). Style → 0.7.0. All creation checks passed.
 - The pictogram-motion arc-caption changes are still waiting on the user's list of changes.
 
-## Now: teal-noir APPROVED, in the plugin (2026-12-10, style 0.8.0, plugin 0.2.0)
+## Now: style `lowpoly-diorama` 0.8.0 **approved** (2026-12-11); plugin 0.3.0 built locally
+User sent an Instagram reel as the reference. Downloaded and analysed (44.8 s, vertical, Algerian Arabic VO + music bed): a **low-poly 3D diorama** (night street, lit shops, blocky people), one continuous story camera, word-built captions with meaning colours (yellow = default key word, coral = loss / problem, green = gain), notification cards, 2×2 split screen, radius dome, page-flip counter, glass shatter, white end card.
+- `styles/lowpoly-diorama/style.md` 0.1.0-draft + `references/` (frame sheets only) + spike components. Reel study copy: `videos/_refs/lowpoly-diorama/` (git-ignored). 3D proven: three.js via `@remotion/three` renders with `--gl=angle` (`videos/_checks/lowpoly-spike/keyframes/pair.png`). Caption face: Cairo 800.
+- New project dependencies: `three`, `@react-three/fiber`, `@remotion/three`, `@types/three` (the plugin must ship them before this style is approved).
+- Pilot = **new script for one of the user's own brands** (user's choice; the reel's script, VO and branding are not copied).
+- **Pilot** `videos/2026-12-10-clinic-night-message/` (Dental Clinic, Kuwaiti VO 57.05 s). Storyboard v1 **approved** (as proposed). Vertical keyframes K1–K5 and horizontal H1 / H5 **approved**. **Motion draft v01 approved**. Sound = SFX only (user). **Sound draft v01 approved** (SFX only). **Finals approved** (`final/`, vertical + horizontal 1080p). Pilot film done. Rebuild run 1 (11 gaps) → style **0.7.0** (scene specs, presets, template) → **rebuild run 2 approved** (second test, user 2026-12-11) → style **0.8.0 approved**; pilot `film.ts` loads its scene specs; shipped in plugin 0.3.0 (built, not pushed).
+
+## Earlier: teal-noir APPROVED, in the plugin (2026-12-10, style 0.8.0, plugin 0.2.0)
 - User: "Approve second test" → `styles/teal-noir/style.md` **0.8.0, approved** (text direction rtl).
 - Skill phase for teal-noir: plugin **video-skill 0.2.0** built: styles kinetic-editorial 0.8.0 + teal-noir 0.8.0; examples `dental-kinetic` + `clinic-teal` (the teal pilot, so its sound kit ships); brands dental-n + dental-clinic. Skill text made style-neutral (spec tool, sound kit and sound book per style); new `styles/teal-noir/tools/scene-frames.mjs`. Marketplace validation passes; an unpacked copy typechecks and renders the teal example pixel-identical to the pilot.
 - Committed `3cd012c` and pushed to `main` of `WalidCherifi31/video-skill` (user: "commit and push"). Users get it with `/plugin update`.
@@ -97,10 +104,12 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - Stills: `videos/2026-12-08-dental-booking/keyframes/v04/` (`sheet-v.png`, `sheet-h.png`). Test clip (0–22 s, mastered): `drafts/v04-arc-test.mp4`. Sync check at 8 onsets: `drafts/v04-arc-sync-check.png`.
 
 ## Next
+- Plugin 0.3.0 release: commit + push to the private repo (on the user's go-ahead), then `/plugin marketplace update video-skill` + `/plugin update video-skill@video-skill` and `setup-workspace.sh … --update` on the user's workspace.
 - Skill (phase 10) **built** (SKILL-PLAN.md → "Built"): generic engine (contract + generated registry; 30/30 stills identical), STYLE-SCHEMA.md + check, specs → scenes tool, make-video skill, plugin build + marketplace (validated), end-to-end test from a fresh workspace (3-scene video to a mastered 1080p final). Git: pushed to the private repo https://github.com/WalidCherifi31/video-skill (2026-12-09). A plugin release = bump `skill/plugin.json` version, `node tools/build-plugin.mjs`, commit, push.
 - After approval: render + master full draft v04; then write the remaining rebuild gaps into style.md; then the Skill build.
 
 ## Waiting on the user
+- **Plugin 0.3.0:** say whether to commit and push (adds `lowpoly-diorama` + its example).
 - Nothing for teal-noir: approved and shipped.
 - **kinetic-editorial 0.8.0 SFX −65 %**: listen to a draft with the quieter SFX (quiet roles like `count.tick` or a ring under speech may now be hard to hear). Plugin 0.1.2 is pushed.
 - **kinetic-editorial 0.7.2 direction fix**: approve the new Arabic anchoring (every scene with a head / foot moved to the right margin) and the LTR check stills; then `text_directions` gets `ltr` (the fix itself is already pushed). Next refactor items: the user's list.
@@ -114,7 +123,7 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - Disk: freed (50 GB). `node_modules` had been removed with the cleanup; reinstalled with `npm ci` from the lockfile (2026-12-08).
 
 ## Where things are
-- New style draft: `styles/teal-noir/style.md` (+ `references/`)
+- New style draft: `styles/lowpoly-diorama/style.md` (+ `references/`); 3D spike `videos/_checks/lowpoly-spike/`
 - System rules: `DECISIONS.md` · Style: `styles/pictogram-motion/style.md` (version and changelog inside)
 - Video: `videos/2026-12-08-dental-booking/` (`film.ts`, `storyboard.md`, `timing/`, `keyframes/`, `drafts/`, `sfx/`)
 - Tools: `tools/align.py`, `tools/refine_onsets.py`, `tools/captions.py`, `tools/sfx_peaks.py`, `tools/render-keyframes.mjs`, `tools/master.py`

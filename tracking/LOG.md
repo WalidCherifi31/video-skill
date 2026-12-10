@@ -2,6 +2,82 @@
 
 Each entry: date · what changed · where · outcome / approval.
 
+## 2026-12-11: lowpoly-diorama 0.8.0 approved; plugin video-skill 0.3.0 (built, not pushed)
+- User: "Approve second test". Style `lowpoly-diorama` **0.8.0 approved** (front matter `render_gl: angle`; `tools/scene-frames.mjs` added).
+- Pilot `film.ts` now loads its scene specs (`fromSpecs`); the hand-written `shots.tsx` kept as `shots.tsx.bak`. K1–K5, H1, H5 identical to the hand-written film; with `GL=angle` (how v01 was rendered) K1 and K5 are identical to the approved `keyframes/v01`. Check composition `videos/_checks/lowpoly-pilot-specs/` removed (its job done).
+- Plugin 0.3.0 (`skill/plugin.json`): `tools/build-plugin.mjs` ships the style (3 approved styles now) and the example `clinic-lowpoly`; skill `render.md` (3D: `--gl=angle`, `GL=angle` stills) and `storyboard.md` (3D shots vs 2D scenes) updated. Built `plugins/video-skill/` 18.6 MB. Fresh-workspace test (`setup-workspace.sh` → `npm ci` → typecheck → check-style → `specs.mjs` on `_example-clinic-lowpoly` → `GL=angle` stills): passed; K1 and K5 identical to the approved `keyframes/v01`. Not committed or pushed.
+
+## 2026-12-11: lowpoly-diorama 0.7.0 + rebuild run 2
+- User: "continue where you stop" (after the run 1 report's proposed fixes) = go-ahead for the fixes.
+- Style 0.7.0-draft: scene specs as the contract (`tools/specs.mjs`, `components/specs.tsx` `fromSpecs`, §15 JSON grammar), `templates/film.ts` (`tools/new-video.mjs` works), §10 camera presets, §12 anchors, §5b / §7 / §8 / §9 / §11 rules. Pilot table updated to the approved film; pilot spec block written.
+- Check A (`videos/_checks/lowpoly-pilot-specs/`): pilot specs → 48/48 frames pixel-identical (every shot, every transition midpoint, 3 horizontal), all keys and 48 cues equal.
+- Run 2 from fresh specs: transitions + env 17/17, keys 21 exact + 12 near of 38, cues 42/48, SFX stem −34.5 LUFS, draft `drafts/rebuild-run2-540p.mp4` (−14.1 / −1.5). 7 small rule gaps corrected after the run → style **0.7.1-draft** (no run 3). Waiting on the user.
+
+## 2026-12-10: lowpoly-diorama rebuild run 1 (second test)
+- User chose a clean rebuild (DECISIONS.md). Folder `videos/2026-12-10-clinic-night-message-rebuild/`; `tools/new-video.mjs` refused (no `templates/film.ts`).
+- Built from the table + `style.md` only (rules R1–R16, S1–S2). Timing, spelling, colours (51/51), shot starts identical; transitions 16/17, env 15/17, camera keys 3 exact + 6 near of 38; cues 34/48 identical; SFX stem −34.8 vs −34.5 LUFS; draft `drafts/rebuild-540p.mp4`.
+- `REBUILD-REPORT.md`: 11 gaps (no template, no scene specs, no camera presets / anchors, table drift from the motion phase, calendar direction, chips, sound per action). Fixes proposed; waiting on the user. Result is an optimistic bound (same session wrote the pilot).
+
+## 2026-12-10: lowpoly-diorama finals approved
+- User: "Approve finals". Pilot film done (storyboard → keyframes → motion → sound → final). Second test next.
+
+## 2026-12-10: lowpoly-diorama finals 1080p (style 0.6.0-draft)
+- Horizontal split screen: notification cards keep their panel (`place` in `LowpolyFilm`, `Card.x`); 24 horizontal stills checked, no new caption clashes; vertical K2 / K5 pixel-identical.
+- Finals `videos/2026-12-10-clinic-night-message/final/clinic-night-message-vertical-1080p.mp4` and `-horizontal-1080p.mp4`, mastered −14.1 LUFS / −1.5 dBTP. Waiting on the user.
+
+## 2026-12-10: lowpoly-diorama sound draft v01 approved
+- User: "Approve sound". Final 1080p (vertical + horizontal) next.
+
+## 2026-12-10: lowpoly-diorama sound draft v01 (style 0.5.0-draft)
+- User chose **SFX only** (no music bed). `styles/lowpoly-diorama/components/sfx.ts`: roles + hit times (transitions from `Shot.in`, card pops, end glow, story actions from `film.cues`), `SFX_LEVEL` 0.25; engine plays cues by peak. Import cycle with the engine fixed (lazy `hitOf`).
+- Pilot: `sfx/` with 18 Soundza sounds (new: glass breaking, page flip 2, phone short buzz, clock tick 01; reused from the kinetic / rebuild / teal kits: whooshes, chat blip, bell, pops, click, ding, card snap, shimmer; AI-tagged: chat blip, bell, three whooshes), manifest + licence. 49 cues; levels balanced from the stem (taps / ticks / pages up, chat blip down, gift-box swoosh dropped under the 13→14 dissolve); stem −34.5 LUFS vs VO −22.0; all cues within ± 50 ms of their hit.
+- Draft `videos/2026-12-10-clinic-night-message/drafts/sound-v01-540p.mp4` (mastered −14.1 LUFS / −1.5 dBTP). Waiting on the user.
+
+## 2026-12-10: lowpoly-diorama motion draft v01 approved
+- User: "Approve motion". Sound draft next (music bed vs SFX only to choose).
+
+## 2026-12-10: lowpoly-diorama motion draft v01 (style 0.4.0-draft)
+- Engine: transitions per shot (`fly` 0.3 + 0.4 s, `dissolve` 0.4 s, `split` 0.4 s, `white` 0.15 s), split-screen panels, idle camera drift after the last key, cards that travel and shrink into a phone. New `components/props.tsx` (badge, chat bubble, door tag, clinic website screen, desk calendar, gift box, price sign, shards); clinic sign turns over to «Dental Clinic»; `HandPhone` shows any screen.
+- Pilot `shots.tsx`: all 16 shots built, each action on its word, checked against the timing file (tag on «مسكرة», badge on «ينطر», reply on «يرد», tap on «ثبتته», reminder on «تذكير», sits on «على», sign flips on «Clinic», booking on «يحجز», clock spins on «٢٤», calendar lands on «واحد», ٧٥٠ rises on «٧٥٠», ١٥٠٠ shatters on «١٥٠٠», 31 December on «ديسمبر»).
+- Checked with frame strips (39 + 18 + 8 + 5 + 4 + 4 stills and a 1 fps strip of the full draft); 13 framing fixes (caption band vs signs / clocks / bubbles / lamp, too-close desk shots, overlapping price signs, walk speed). «Dental» / «Clinic» re-timed from the loudness envelope (aligner had «Dental» 0.23 s early); the other actions sit on words after a pause or a normal gap. Rules added to style.md §8, §10, §13.
+- Draft `videos/2026-12-10-clinic-night-message/drafts/motion-v01-540p.mp4` (vertical, VO only, mastered −14.1 LUFS / −1.5 dBTP) + `motion-v01-strip.png`. Waiting on the user.
+
+## 2026-12-10: lowpoly-diorama horizontal keyframes approved
+- User: "Approve H1 and H5". All style-creation keyframes done; motion phase next.
+
+## 2026-12-10: lowpoly-diorama horizontal keyframes H1 / H5 (style 0.3.0-draft)
+- Horizontal layout in `LowpolyFilm` / `overlay` / `EndCard`: 0.8 × type on the short side, wider caption band, cards by height share, camera fov × 0.85, two-column end card. `ClinicNight-horizontal` registered. H1 (both clinics at night, ours in the centre, the glowing desk) and H5 (end card: text right, phone left) in `keyframes/v01/` + `horizontal-sheet.png`. Vertical K1–K5 re-rendered pixel-identical. Waiting on the user.
+
+## 2026-12-10: lowpoly-diorama vertical keyframes v01 approved
+- User: "Approve keyframes" (K1–K5). Next: horizontal H1 / H5.
+
+## 2026-12-10: lowpoly-diorama engine + vertical keyframes v01 (style 0.2.0-draft)
+- Built the film engine and kit (`styles/lowpoly-diorama/components/`: fonts, canvas textures, World kit with poses, sets, captions + cards, end card, `LowpolyFilm`). Pilot `shots.tsx` (+ `film.ts` entry): all 16 shots on the word track; 01, 02, 08, 10, 16 in full, the rest placeholders.
+- Keyframes `videos/2026-12-10-clinic-night-message/keyframes/v01/`: K1 (night, our clinic «عيادتك», the phone glowing on the empty desk, clock at 11), K2 (Sara on her bed, hand on cheek, message card), K3 (chat close-up: reply, «١٠:٠٠ الصبح», أثبته / وقت ثاني), K4 (morning, Sara in the dental chair, dentist), K5 (white end card, phone glowing). Three framing passes at half scale (K1 too close and dark, K4 blocked by the dentist then the desk monitor, lamp burning the face, dark hand in K3). `contact-sheet.png`.
+- `tools/render-keyframes.mjs`: optional `GL` and `SCALE` env (other styles unchanged). Captions restore the shadda the timing tool drops.
+- Waiting on the user: approve K1–K5 (then horizontal H1 / H5).
+
+## 2026-12-10: lowpoly-diorama storyboard v1 approved
+- User: "Approve as proposed": clinic sign «عيادتك» (unnamed), end card with the «دز مسج» button only (no number / URL), a morning look added to the style, prices in د.ك. Next: film engine + vertical keyframes K1–K5 (01, 02, 08, 10, 16).
+
+## 2026-12-10: lowpoly-diorama pilot: script, VO, timing, storyboard v1
+- User: the pilot is for **Dental Clinic** (white-label clinic website + WhatsApp assistant); sent the Kuwaiti Arabic VO (57.05 s) and the story script ("١١ بالليل، تلفون عيادتك نوّر…").
+- `videos/2026-12-10-clinic-night-message/` (made by hand, no style template yet): `Script.md`, `vo.mp3`, `VIDEO.md`, `timing/captions.json` (93 words, 0.00–56.55 s; phrase starts match the pauses).
+- `storyboard.md` v1: 16 shots in 4 chapters (the lost night · the same night with Dental Clinic · the product · end card), 5 sets (street night/morning with our clinic «عيادتك» next to another clinic, our clinic inside, Sara's home, phone close-up, white end card), Sara and the dentist as fixed characters, caption colours per word. K1–K5 proposed (01, 02, 08, 10, 16). Open: clinic sign wording, end-card contact, a morning look (new to the style), prices in د.ك. Waiting on the user.
+
+## 2026-12-10: new style `lowpoly-diorama` started from an Instagram reel (0.1.0-draft)
+- User asked to download a reference reel, analyse it, build a style that adopts it and "generate the same one". Downloaded with yt-dlp; study copy in `videos/_refs/lowpoly-diorama/` (git-ignored, not in the style or the plugin): a third-party brand ad, 44.8 s, 1080×1920, 30 fps, Algerian Arabic VO + continuous music bed, −14.1 LUFS / LRA 3.8.
+- Asked: the reel's script, VO and branding are someone else's (DECISIONS.md: reference = style only). **User chose: a new script for one of their own brands** (brand and story still to name).
+- Analysis: frames 1 fps, full-size heroes, 2 fps camera path 0–20 s (one continuous shot to 18.8 s), 0.1 s strips at the 8 detected cuts, caption crops at 1-frame steps, colour of every coloured word listed (rule: yellow = default key word, coral = loss / problem, green = gain; 2 exceptions; an opener-colour behaviour), colours sampled (yellow `#F2CC48`, coral `#FA7656`, green `#3CD678`, cream cards, end-card accent `#F05A00`), Whisper for pace (≈ 2.7 words/s).
+- 3D engine spike: added `three` 0.187, `@react-three/fiber` 9.8.2, `@remotion/three` 4.0.549 (+ `@types/three`). Low-poly street, two shops, walker, dolly-in renders with `--gl=angle` (`videos/_checks/lowpoly-spike/keyframes/pair.png`). Font comparison in Remotion → Cairo 800.
+- `styles/lowpoly-diorama/`: `style.md` 0.1.0-draft (all 15 sections; colour meaning rule; §14 open choices), `index.tsx`, `components/World.tsx`, `Spike.tsx`, `FontTest.tsx`, `references/` (9 frame sheets, no video). `check-style` passes; typecheck clean.
+- Regression check: lockfile only adds packages (none changed). teal-noir K1 (frame 99) renders pixel-identical with and without the new style in the registry. (The 2026-12-09 v01 K-stills differ from today's render because of the later motion-phase changes, not the new packages.)
+
+## 2026-12-10: teal-noir missing after the update: fixed
+- User: after `/plugin update` (and a remove + reinstall) teal-noir was not there. Cause, two layers: (1) Claude's local clone of the video-skill marketplace was still at 55bd090 (refreshed 2026-12-09 10:30), so update and reinstall both installed 0.1.1 from it; (2) the workspace `~/Desktop/Skill test` keeps its own copy of the styles (0.1.1, kinetic only).
+- Fix: `claude plugin marketplace update video-skill` → `claude plugin update video-skill@video-skill` (0.1.1 → 0.2.0); `setup-workspace.sh … --update` on the workspace (plugin 0.2.0, kinetic-editorial 0.8.0 + teal-noir 0.8.0, `_example-clinic-teal` added, videos untouched). Checked: check-style lists teal-noir approved, typecheck clean, teal example S06 pixel-identical to the pilot. Claude Code needs a restart to load the new skill.
+- Plugin README (from `tools/build-plugin.mjs`) now gives the two-step update.
+
 ## 2026-12-10: teal-noir 0.8.0 approved; plugin video-skill 0.2.0
 - User: "Approve second test". teal-noir → 0.8.0, status approved, text_directions [rtl]; §14 items 5–6 settled from the pilot (Arabic faces; headline on the reading side).
 - Skill phase: `tools/build-plugin.mjs` ships one example per style (`clinic-teal` = the teal pilot with its sfx kit, backups left out); `skill/make-video` SKILL.md + sound.md made style-neutral; `styles/teal-noir/tools/scene-frames.mjs`; plugin 0.2.0 built (12.5 MB), marketplace validation passes. Unpacked-plugin check: typecheck clean, teal example stills S01/S06/S12 pixel-identical to the pilot. DECISIONS.md "Styles offered" and "Repo contents" updated. User: "commit and push": committed `3cd012c`, pushed to `main`.

@@ -1,0 +1,25 @@
+Sounds from Soundza — https://soundza.com
+=========================================
+Licensed under the Soundza Standard License: https://soundza.com/license
+Free for commercial and personal use. No attribution required. If this project is shared publicly, a link to soundza.com is appreciated, e.g. 'Sound effects: soundza.com'.
+Do not redistribute the files on their own or in a sample pack, resell them, or train AI on them.
+
+Sounds:
+- soundza-bright-thump-ui-tap.wav — "Bright Thump UI Tap" — https://soundza.com/sound/bright-thump-ui-tap
+- soundza-bubble-pop-ui-tap.wav — "Bubble Pop UI Tap" — https://soundza.com/sound/bubble-pop-ui-tap
+- soundza-card-dealing-13.wav — "Card Dealing 13" — https://soundza.com/sound/card-dealing-13
+- soundza-cartoon-pop.wav — "Cartoon Pop" — https://soundza.com/sound/cartoon-pop-1
+- soundza-clock-tick-01.wav — "clock tick 01" — https://soundza.com/sound/clock-tick-01
+- soundza-fast-swish-whoosh-1.wav — "Fast Swish Whoosh 1" — https://soundza.com/sound/fast-swish-whoosh-1
+- soundza-glass-breaking.wav — "Glass Breaking" — https://soundza.com/sound/glass-breaking
+- soundza-glassy-shimmer.wav — "Glassy Shimmer" — https://soundza.com/sound/glassy-shimmer
+- soundza-metal-ding-4.wav — "Metal Ding 4" — https://soundza.com/sound/metal-ding-4
+- soundza-page-flip-2.wav — "Page Flip 2" — https://soundza.com/sound/page-flip-2
+- soundza-phone-short-buzz.wav — "Phone Short Buzz" — https://soundza.com/sound/phone-short-buzz
+- soundza-pop-4.wav — "Pop 4" — https://soundza.com/sound/pop-4
+- soundza-soft-air-whoosh-2.wav — "Soft Air Whoosh 2" — https://soundza.com/sound/soft-air-whoosh-2
+- soundza-soft-bell-notification-1.wav — "Soft Bell Notification 1" — https://soundza.com/sound/soft-bell-notification-1
+- soundza-soft-low-whoosh-transition-smooth.wav — "Soft Low Whoosh Transition Smooth" — https://soundza.com/sound/soft-low-whoosh-transition-smooth
+- soundza-soft-short-phone-chat-message.wav — "Soft Short Phone Chat Message" — https://soundza.com/sound/soft-short-phone-chat-message
+- soundza-soft-ui-button-click.wav — "Soft UI Button Click" — https://soundza.com/sound/soft-ui-button-click-1
+- soundza-space-swoosh.wav — "Space Swoosh" — https://soundza.com/sound/space-swoosh

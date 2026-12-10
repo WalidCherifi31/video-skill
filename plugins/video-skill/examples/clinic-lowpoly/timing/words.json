@@ -1,0 +1,738 @@
+{
+ "words": [
+  {
+   "word": "١١",
+   "line": 1,
+   "start": 0.0,
+   "end": 0.55,
+   "matched": false
+  },
+  {
+   "word": "بالليل،",
+   "line": 1,
+   "start": 0.55,
+   "end": 1.2,
+   "matched": true
+  },
+  {
+   "word": "تلفون",
+   "line": 1,
+   "start": 1.2,
+   "end": 1.88,
+   "matched": true
+  },
+  {
+   "word": "عيادتك",
+   "line": 1,
+   "start": 1.88,
+   "end": 2.53,
+   "matched": true
+  },
+  {
+   "word": "نوّر.",
+   "line": 1,
+   "start": 2.53,
+   "end": 3.06,
+   "matched": true
+  },
+  {
+   "word": "ومحد",
+   "line": 1,
+   "start": 3.06,
+   "end": 3.62,
+   "matched": true
+  },
+  {
+   "word": "شافه.",
+   "line": 1,
+   "start": 3.62,
+   "end": 4.34,
+   "matched": true
+  },
+  {
+   "word": "مسج",
+   "line": 2,
+   "start": 4.34,
+   "end": 4.92,
+   "matched": true
+  },
+  {
+   "word": "من",
+   "line": 2,
+   "start": 4.92,
+   "end": 5.31,
+   "matched": true
+  },
+  {
+   "word": "سارة:",
+   "line": 2,
+   "start": 5.31,
+   "end": 6.12,
+   "matched": true
+  },
+  {
+   "word": "\"ضرسي",
+   "line": 2,
+   "start": 6.12,
+   "end": 6.77,
+   "matched": true
+  },
+  {
+   "word": "يعورني،",
+   "line": 2,
+   "start": 6.77,
+   "end": 7.78,
+   "matched": true
+  },
+  {
+   "word": "أبي",
+   "line": 2,
+   "start": 7.78,
+   "end": 8.08,
+   "matched": true
+  },
+  {
+   "word": "موعد",
+   "line": 2,
+   "start": 8.08,
+   "end": 8.53,
+   "matched": true
+  },
+  {
+   "word": "باچر.\"",
+   "line": 2,
+   "start": 8.53,
+   "end": 9.12,
+   "matched": true
+  },
+  {
+   "word": "العيادة",
+   "line": 3,
+   "start": 9.12,
+   "end": 10.06,
+   "matched": true
+  },
+  {
+   "word": "مسكرة.",
+   "line": 3,
+   "start": 10.06,
+   "end": 10.86,
+   "matched": true
+  },
+  {
+   "word": "المسج",
+   "line": 3,
+   "start": 10.86,
+   "end": 11.53,
+   "matched": true
+  },
+  {
+   "word": "ينطر.",
+   "line": 3,
+   "start": 11.53,
+   "end": 12.16,
+   "matched": true
+  },
+  {
+   "word": "الصبح؟",
+   "line": 4,
+   "start": 12.16,
+   "end": 12.89,
+   "matched": true
+  },
+  {
+   "word": "سارة",
+   "line": 4,
+   "start": 12.89,
+   "end": 13.36,
+   "matched": true
+  },
+  {
+   "word": "قاعدة",
+   "line": 4,
+   "start": 13.36,
+   "end": 14.04,
+   "matched": true
+  },
+  {
+   "word": "بعيادة",
+   "line": 4,
+   "start": 14.04,
+   "end": 14.69,
+   "matched": true
+  },
+  {
+   "word": "ثانية.",
+   "line": 4,
+   "start": 14.69,
+   "end": 15.59,
+   "matched": true
+  },
+  {
+   "word": "مو",
+   "line": 5,
+   "start": 15.59,
+   "end": 15.74,
+   "matched": true
+  },
+  {
+   "word": "لأن",
+   "line": 5,
+   "start": 15.74,
+   "end": 16.1,
+   "matched": true
+  },
+  {
+   "word": "شغلك",
+   "line": 5,
+   "start": 16.1,
+   "end": 16.45,
+   "matched": true
+  },
+  {
+   "word": "مو",
+   "line": 5,
+   "start": 16.45,
+   "end": 16.94,
+   "matched": true
+  },
+  {
+   "word": "زين.",
+   "line": 5,
+   "start": 16.94,
+   "end": 17.22,
+   "matched": true
+  },
+  {
+   "word": "لأن",
+   "line": 5,
+   "start": 17.22,
+   "end": 17.77,
+   "matched": true
+  },
+  {
+   "word": "محد",
+   "line": 5,
+   "start": 17.77,
+   "end": 18.27,
+   "matched": true
+  },
+  {
+   "word": "رد.",
+   "line": 5,
+   "start": 18.27,
+   "end": 19.1,
+   "matched": true
+  },
+  {
+   "word": "نفس",
+   "line": 6,
+   "start": 19.1,
+   "end": 19.46,
+   "matched": true
+  },
+  {
+   "word": "الليلة.",
+   "line": 6,
+   "start": 19.46,
+   "end": 20.58,
+   "matched": true
+  },
+  {
+   "word": "نفس",
+   "line": 6,
+   "start": 20.58,
+   "end": 20.86,
+   "matched": true
+  },
+  {
+   "word": "المسج.",
+   "line": 6,
+   "start": 20.86,
+   "end": 21.58,
+   "matched": true
+  },
+  {
+   "word": "بس",
+   "line": 7,
+   "start": 21.58,
+   "end": 21.83,
+   "matched": true
+  },
+  {
+   "word": "هالمرة،",
+   "line": 7,
+   "start": 21.83,
+   "end": 22.59,
+   "matched": true
+  },
+  {
+   "word": "الواتساب",
+   "line": 7,
+   "start": 22.59,
+   "end": 23.58,
+   "matched": true
+  },
+  {
+   "word": "يرد",
+   "line": 7,
+   "start": 23.58,
+   "end": 23.99,
+   "matched": true
+  },
+  {
+   "word": "بروحه.",
+   "line": 7,
+   "start": 23.99,
+   "end": 24.68,
+   "matched": true
+  },
+  {
+   "word": "\"هلا",
+   "line": 8,
+   "start": 24.68,
+   "end": 25.07,
+   "matched": true
+  },
+  {
+   "word": "سارة،",
+   "line": 8,
+   "start": 25.07,
+   "end": 25.71,
+   "matched": true
+  },
+  {
+   "word": "عندنا",
+   "line": 8,
+   "start": 25.71,
+   "end": 26.37,
+   "matched": true
+  },
+  {
+   "word": "١٠",
+   "line": 8,
+   "start": 26.37,
+   "end": 26.76,
+   "matched": false
+  },
+  {
+   "word": "الصبح،",
+   "line": 8,
+   "start": 26.76,
+   "end": 27.6,
+   "matched": true
+  },
+  {
+   "word": "أثبته",
+   "line": 8,
+   "start": 27.6,
+   "end": 28.36,
+   "matched": true
+  },
+  {
+   "word": "لچ؟\"",
+   "line": 8,
+   "start": 28.36,
+   "end": 29.32,
+   "matched": true
+  },
+  {
+   "word": "ثبتته.",
+   "line": 9,
+   "start": 29.45,
+   "end": 30.12,
+   "matched": true
+  },
+  {
+   "word": "وقبل",
+   "line": 9,
+   "start": 30.12,
+   "end": 30.93,
+   "matched": true
+  },
+  {
+   "word": "الموعد،",
+   "line": 9,
+   "start": 30.93,
+   "end": 31.35,
+   "matched": true
+  },
+  {
+   "word": "وصلها",
+   "line": 9,
+   "start": 31.35,
+   "end": 31.97,
+   "matched": true
+  },
+  {
+   "word": "تذكير.",
+   "line": 9,
+   "start": 31.97,
+   "end": 32.64,
+   "matched": true
+  },
+  {
+   "word": "والصبح؟",
+   "line": 10,
+   "start": 32.64,
+   "end": 33.57,
+   "matched": true
+  },
+  {
+   "word": "سارة",
+   "line": 10,
+   "start": 33.57,
+   "end": 34.3,
+   "matched": true
+  },
+  {
+   "word": "على",
+   "line": 10,
+   "start": 34.3,
+   "end": 34.65,
+   "matched": true
+  },
+  {
+   "word": "كرسيك.",
+   "line": 10,
+   "start": 34.65,
+   "end": 35.48,
+   "matched": true
+  },
+  {
+   "word": "هذا",
+   "line": 11,
+   "start": 35.48,
+   "end": 35.87,
+   "matched": true
+  },
+  {
+   "word": "Dental",
+   "line": 11,
+   "start": 35.87,
+   "end": 36.614999999999995,
+   "matched": false
+  },
+  {
+   "word": "Clinic.",
+   "line": 11,
+   "start": 36.614999999999995,
+   "end": 37.36,
+   "matched": false
+  },
+  {
+   "word": "موقع",
+   "line": 12,
+   "start": 37.36,
+   "end": 37.89,
+   "matched": true
+  },
+  {
+   "word": "باسم",
+   "line": 12,
+   "start": 37.89,
+   "end": 38.3,
+   "matched": true
+  },
+  {
+   "word": "عيادتك،",
+   "line": 12,
+   "start": 38.3,
+   "end": 39.12,
+   "matched": true
+  },
+  {
+   "word": "والمريض",
+   "line": 12,
+   "start": 39.12,
+   "end": 39.97,
+   "matched": true
+  },
+  {
+   "word": "يحجز",
+   "line": 12,
+   "start": 39.97,
+   "end": 40.44,
+   "matched": true
+  },
+  {
+   "word": "بروحه.",
+   "line": 12,
+   "start": 40.44,
+   "end": 41.12,
+   "matched": true
+  },
+  {
+   "word": "ومساعد",
+   "line": 13,
+   "start": 41.12,
+   "end": 41.78,
+   "matched": true
+  },
+  {
+   "word": "ذكي",
+   "line": 13,
+   "start": 41.78,
+   "end": 42.11,
+   "matched": true
+  },
+  {
+   "word": "يرد",
+   "line": 13,
+   "start": 42.11,
+   "end": 42.73,
+   "matched": true
+  },
+  {
+   "word": "على",
+   "line": 13,
+   "start": 42.73,
+   "end": 42.78,
+   "matched": true
+  },
+  {
+   "word": "الواتساب",
+   "line": 13,
+   "start": 42.78,
+   "end": 43.69,
+   "matched": true
+  },
+  {
+   "word": "٢٤",
+   "line": 13,
+   "start": 43.69,
+   "end": 44.55,
+   "matched": false
+  },
+  {
+   "word": "ساعة.",
+   "line": 13,
+   "start": 44.55,
+   "end": 45.0,
+   "matched": true
+  },
+  {
+   "word": "نسلمك",
+   "line": 14,
+   "start": 45.0,
+   "end": 45.74,
+   "matched": true
+  },
+  {
+   "word": "اياه",
+   "line": 14,
+   "start": 45.74,
+   "end": 46.22,
+   "matched": true
+  },
+  {
+   "word": "بيوم",
+   "line": 14,
+   "start": 46.22,
+   "end": 46.72,
+   "matched": true
+  },
+  {
+   "word": "واحد",
+   "line": 14,
+   "start": 46.72,
+   "end": 47.26,
+   "matched": true
+  },
+  {
+   "word": "بس.",
+   "line": 14,
+   "start": 47.26,
+   "end": 47.64,
+   "matched": true
+  },
+  {
+   "word": "٧٥٠",
+   "line": 15,
+   "start": 47.64,
+   "end": 48.63,
+   "matched": false
+  },
+  {
+   "word": "دينار",
+   "line": 15,
+   "start": 48.63,
+   "end": 49.25,
+   "matched": true
+  },
+  {
+   "word": "بدال",
+   "line": 15,
+   "start": 49.25,
+   "end": 49.63,
+   "matched": true
+  },
+  {
+   "word": "١٥٠٠،",
+   "line": 15,
+   "start": 49.63,
+   "end": 51.15,
+   "matched": false
+  },
+  {
+   "word": "لين",
+   "line": 15,
+   "start": 51.15,
+   "end": 51.61,
+   "matched": true
+  },
+  {
+   "word": "آخر",
+   "line": 15,
+   "start": 51.61,
+   "end": 51.9,
+   "matched": true
+  },
+  {
+   "word": "ديسمبر.",
+   "line": 15,
+   "start": 51.9,
+   "end": 53.06,
+   "matched": true
+  },
+  {
+   "word": "دز",
+   "line": 16,
+   "start": 53.06,
+   "end": 53.54,
+   "matched": true
+  },
+  {
+   "word": "لي",
+   "line": 16,
+   "start": 53.54,
+   "end": 53.54,
+   "matched": false
+  },
+  {
+   "word": "مسج،",
+   "line": 16,
+   "start": 53.54,
+   "end": 53.9,
+   "matched": true
+  },
+  {
+   "word": "قبل",
+   "line": 16,
+   "start": 53.9,
+   "end": 54.25,
+   "matched": true
+  },
+  {
+   "word": "لا",
+   "line": 16,
+   "start": 54.25,
+   "end": 54.62,
+   "matched": true
+  },
+  {
+   "word": "ينوّر",
+   "line": 16,
+   "start": 54.62,
+   "end": 54.98,
+   "matched": true
+  },
+  {
+   "word": "تلفونك",
+   "line": 16,
+   "start": 54.98,
+   "end": 55.82,
+   "matched": true
+  },
+  {
+   "word": "الليلة.",
+   "line": 16,
+   "start": 55.82,
+   "end": 56.64,
+   "matched": true
+  }
+ ],
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.34
+  },
+  {
+   "line": 2,
+   "start": 4.34,
+   "end": 9.12
+  },
+  {
+   "line": 3,
+   "start": 9.12,
+   "end": 12.16
+  },
+  {
+   "line": 4,
+   "start": 12.16,
+   "end": 15.59
+  },
+  {
+   "line": 5,
+   "start": 15.59,
+   "end": 19.1
+  },
+  {
+   "line": 6,
+   "start": 19.1,
+   "end": 21.58
+  },
+  {
+   "line": 7,
+   "start": 21.58,
+   "end": 24.68
+  },
+  {
+   "line": 8,
+   "start": 24.68,
+   "end": 29.32
+  },
+  {
+   "line": 9,
+   "start": 29.45,
+   "end": 32.64
+  },
+  {
+   "line": 10,
+   "start": 32.64,
+   "end": 35.48
+  },
+  {
+   "line": 11,
+   "start": 35.48,
+   "end": 37.36
+  },
+  {
+   "line": 12,
+   "start": 37.36,
+   "end": 41.12
+  },
+  {
+   "line": 13,
+   "start": 41.12,
+   "end": 45.0
+  },
+  {
+   "line": 14,
+   "start": 45.0,
+   "end": 47.64
+  },
+  {
+   "line": 15,
+   "start": 47.64,
+   "end": 53.06
+  },
+  {
+   "line": 16,
+   "start": 53.06,
+   "end": 56.64
+  }
+ ],
+ "match_rate": 0.914
+}

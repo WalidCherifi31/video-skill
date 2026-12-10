@@ -25,3 +25,4 @@
 - 2026-12-09: storyboard v1 approved; engine built; keyframes v01 K1–K5 rendered (`keyframes/v01/`).
 - 2026-12-09: folder made by hand (the style has no template or engine yet); script + VO from the user.
 - 2026-12-09: style 0.7.0-draft: `storyboard.md` gets its `## Scene specs` block; `film.ts` now loads `scenes.gen.json` (`fromSpecs`). 0 field differences from the hand-written scenes (kept in `film-handwritten.ts.bak`); 13 stills pixel-identical.
+- 2026-12-10: style approved (0.8.0, user). This pilot ships in plugin 0.2.0 as `examples/clinic-teal`.

@@ -1,0 +1,160 @@
+{
+ "soundza-space-swoosh.wav": {
+  "soundza_id": "cmuk5ek9jqh057c125al5qd95",
+  "title": "Space Swoosh",
+  "page": "https://soundza.com/sound/space-swoosh",
+  "duration": 0.875,
+  "peak": 0.3,
+  "ai_generated": false,
+  "from_kit": "2026-12-08-dental-booking"
+ },
+ "soundza-soft-low-whoosh-transition-smooth.wav": {
+  "soundza_id": "cmw9eftie00hl08jpkx3nb5lc",
+  "title": "Soft Low Whoosh Transition Smooth",
+  "page": "https://soundza.com/sound/soft-low-whoosh-transition-smooth",
+  "ai_generated": true,
+  "duration": 0.852,
+  "peak": 0.43,
+  "from_kit": "2026-12-08-dental-booking"
+ },
+ "soundza-fast-swish-whoosh-1.wav": {
+  "soundza_id": "zv3iuui4yiw6b6imkoh3gbuk",
+  "title": "Fast Swish Whoosh 1",
+  "page": "https://soundza.com/sound/fast-swish-whoosh-1",
+  "ai_generated": true,
+  "from_kit": "2026-12-08-dental-booking-kinetic",
+  "duration": 0.865,
+  "peak": 0.14
+ },
+ "soundza-soft-air-whoosh-2.wav": {
+  "soundza_id": "eqb98wb66ybywcow5d0fl1ap",
+  "title": "Soft Air Whoosh 2",
+  "page": "https://soundza.com/sound/soft-air-whoosh-2",
+  "ai_generated": true,
+  "duration": 0.87,
+  "peak": 0.32,
+  "from_kit": "2026-12-08-dental-booking"
+ },
+ "soundza-soft-short-phone-chat-message.wav": {
+  "soundza_id": "cmw9eeqtu00hd08jpaij8la7y",
+  "title": "Soft Short Phone Chat Message",
+  "page": "https://soundza.com/sound/soft-short-phone-chat-message",
+  "ai_generated": true,
+  "duration": 0.148,
+  "peak": 0.02,
+  "from_kit": "2026-12-08-dental-booking"
+ },
+ "soundza-soft-bell-notification-1.wav": {
+  "soundza_id": "f71c7x16jy17fvpr9wywokb9",
+  "title": "Soft Bell Notification 1",
+  "page": "https://soundza.com/sound/soft-bell-notification-1",
+  "ai_generated": true,
+  "duration": 1.5,
+  "peak": 0.06,
+  "from_kit": "2026-12-08-dental-booking"
+ },
+ "soundza-bright-thump-ui-tap.wav": {
+  "soundza_id": "cmwe7dvt28f1emzokwf2xv9xr",
+  "title": "Bright Thump UI Tap",
+  "page": "https://soundza.com/sound/bright-thump-ui-tap",
+  "duration": 0.155,
+  "peak": 0.01,
+  "ai_generated": false,
+  "from_kit": "2026-12-08-dental-booking"
+ },
+ "soundza-pop-4.wav": {
+  "soundza_id": "cmwy6f11500gc07le6ortl5zx",
+  "title": "Pop 4",
+  "page": "https://soundza.com/sound/pop-4",
+  "ai_generated": false,
+  "from_kit": "2026-12-08-dental-booking-kinetic",
+  "duration": 0.087,
+  "peak": 0.0
+ },
+ "soundza-cartoon-pop.wav": {
+  "soundza_id": "cmwe77t28eohm1e5jnzfahnnp",
+  "title": "Cartoon Pop",
+  "page": "https://soundza.com/sound/cartoon-pop-1",
+  "ai_generated": false,
+  "from_kit": "2026-12-08-dental-booking-kinetic",
+  "duration": 0.128,
+  "peak": 0.02
+ },
+ "soundza-bubble-pop-ui-tap.wav": {
+  "soundza_id": "cmvcmbf6rxr815bt4tf7g6xlm",
+  "title": "Bubble Pop UI Tap",
+  "page": "https://soundza.com/sound/bubble-pop-ui-tap",
+  "ai_generated": false,
+  "duration": 0.242,
+  "peak": 0.04,
+  "from_kit": "2026-12-08-dental-booking"
+ },
+ "soundza-soft-ui-button-click.wav": {
+  "soundza_id": "cmvr2n6vtbbef3p0p5sjviwbz",
+  "title": "Soft UI Button Click",
+  "page": "https://soundza.com/sound/soft-ui-button-click-1",
+  "duration": 0.698,
+  "peak": 0.2,
+  "ai_generated": false,
+  "from_kit": "2026-12-08-dental-booking"
+ },
+ "soundza-metal-ding-4.wav": {
+  "soundza_id": "cmwy75exp00qk07levho3o703",
+  "title": "Metal Ding 4",
+  "page": "https://soundza.com/sound/metal-ding-4",
+  "ai_generated": false,
+  "duration": 0.642,
+  "peak": 0.05,
+  "from_kit": "2026-12-08-dental-booking"
+ },
+ "soundza-card-dealing-13.wav": {
+  "soundza_id": "cmv5t3dbz000m06ju4dtodvby",
+  "title": "Card Dealing 13",
+  "page": "https://soundza.com/sound/card-dealing-13",
+  "ai_generated": false,
+  "duration": 0.769,
+  "peak": 0.52,
+  "from_kit": "2026-12-09-clinic-cinematic-site-rebuild"
+ },
+ "soundza-glassy-shimmer.wav": {
+  "soundza_id": "cmvjos3fco5bcyu1nqlfot4sz",
+  "title": "Glassy Shimmer",
+  "page": "https://soundza.com/sound/glassy-shimmer",
+  "duration": 1.641,
+  "peak": 0.07,
+  "ai_generated": false,
+  "from_kit": "2026-12-08-dental-booking"
+ },
+ "soundza-glass-breaking.wav": {
+  "soundza_id": "cmsf4reqo001b04juhzolh5t6",
+  "title": "Glass Breaking",
+  "page": "https://soundza.com/sound/glass-breaking",
+  "ai_generated": false,
+  "duration": 0.645,
+  "peak": 0.0
+ },
+ "soundza-page-flip-2.wav": {
+  "soundza_id": "cupynq6fjgd3r7nzkwkyo19h",
+  "title": "Page Flip 2",
+  "page": "https://soundza.com/sound/page-flip-2",
+  "ai_generated": false,
+  "duration": 0.408,
+  "peak": 0.03
+ },
+ "soundza-phone-short-buzz.wav": {
+  "soundza_id": "cmukd00r59t9qmgpkyud3b6a0",
+  "title": "Phone Short Buzz",
+  "page": "https://soundza.com/sound/phone-short-buzz",
+  "ai_generated": false,
+  "duration": 0.445,
+  "peak": 0.04
+ },
+ "soundza-clock-tick-01.wav": {
+  "soundza_id": "cmwn4317a002107jvni3mqc9q",
+  "title": "clock tick 01",
+  "page": "https://soundza.com/sound/clock-tick-01",
+  "ai_generated": false,
+  "duration": 0.501,
+  "peak": 0.0
+ }
+}

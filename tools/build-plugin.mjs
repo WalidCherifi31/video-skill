@@ -18,6 +18,7 @@ const out = path.join(root, 'plugins', 'video-skill');
 const EXAMPLES = [
 	{name: 'dental-kinetic', from: 'videos/2026-12-08-dental-booking-kinetic', vo: 'Voice Over.mp3', brands: ['dental-n']},
 	{name: 'clinic-teal', from: 'videos/2026-12-09-clinic-cinematic-site', brands: ['dental-clinic']},
+	{name: 'clinic-lowpoly', from: 'videos/2026-12-10-clinic-night-message', brands: ['dental-clinic']},
 ];
 const ENGINE = ['src/index.ts', 'src/Root.tsx', 'src/contract.ts', 'src/assets.d.ts', 'package.json', 'package-lock.json', 'remotion.config.ts', 'tsconfig.json', 'STYLE-SCHEMA.md'];
 const TOOLS = ['align.py', 'refine_onsets.py', 'captions.py', 'sfx_peaks.py', 'master.py', 'contact-sheet.py', 'timing.sh', 'render-keyframes.mjs', 'register.mjs', 'check-style.mjs', 'new-video.mjs'];
@@ -69,6 +70,14 @@ Make short videos in approved Remotion styles from a script and a voice-over: \`
 Install (private repo: the Mac needs GitHub access, \`gh auth login\` then \`gh auth setup-git\`):
 
     /plugin install video-skill --marketplace WalidCherifi31/video-skill
+
+Update (both steps: \`/plugin update\` alone reuses Claude's local copy of the marketplace, which it does not refresh by itself):
+
+    /plugin marketplace update video-skill
+    /plugin update video-skill@video-skill
+
+Then restart Claude Code. The next \`/video-skill:make-video\` offers to refresh your video workspace (engine + styles; your videos are not touched). New styles appear only after that refresh.
+
 Built by \`tools/build-plugin.mjs\` from the repo; do not edit here.
 
 - Styles: ${shipped.join(', ')}

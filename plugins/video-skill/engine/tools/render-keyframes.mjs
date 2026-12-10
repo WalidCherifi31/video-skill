@@ -1,6 +1,7 @@
 // Render keyframe stills for a composition from one bundle.
 // Usage: node tools/render-keyframes.mjs <compositionId> <outDir> <name:frame> [name:frame ...]
-// Optional env PROPS='{"grid":"dots"}' overrides composition props.
+// Optional env PROPS='{"grid":"dots"}' overrides composition props; GL=angle sets the Chromium GL backend
+// (3D styles, e.g. lowpoly-diorama); SCALE=0.5 renders smaller stills.
 import path from 'node:path';
 import fs from 'node:fs';
 import {bundle} from '@remotion/bundler';
@@ -20,6 +21,10 @@ const composition = await selectComposition({serveUrl, id: compId, inputProps});
 for (const pair of pairs) {
 	const [name, frame] = pair.split(':');
 	const output = path.join(outDir, `${name}.png`);
-	await renderStill({serveUrl, composition, inputProps, frame: Number(frame), output, imageFormat: 'png'});
+	await renderStill({
+		serveUrl, composition, inputProps, frame: Number(frame), output, imageFormat: 'png',
+		scale: process.env.SCALE ? Number(process.env.SCALE) : 1,
+		chromiumOptions: process.env.GL ? {gl: process.env.GL} : {},
+	});
 	console.log(`${name} @${frame} → ${output}`);
 }

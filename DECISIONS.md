@@ -46,10 +46,14 @@ Remotion-based system: pick a **style** + orientation, give a **script + voice-o
 
 - **2026-12-09, user's choice:** the second test of `teal-noir` is also a clean **rebuild** from the same clinic script and VO (same rules as the kinetic rebuild: new folder; not copied from the pilot: `film.ts`, `timing/`; no edits to `styles/teal-noir/components/`; inputs: `Script.md`, `vo.mp3`, the approved storyboard table, the brand, `style.md`). Gaps go to a `REBUILD-REPORT.md` and are fixed in the style.
 
+- **2026-12-10:** fourth style `lowpoly-diorama` started from a user reference reel (Instagram; analysis → `style.md` 0.1.0-draft); same creation process. First **3D** style: three.js through `@remotion/three` (allowed by Per-video pipeline #7), objects built from code primitives only.
+- **2026-12-10, user's choice:** the reel is a third-party brand's ad, so its pilot is **not** a remake: a new script for one of the user's own brands, in the same story shape.
+- **2026-12-10, user's choice:** the second test of `lowpoly-diorama` is also a clean **rebuild** from the same Dental Clinic script and VO (same rules as the teal rebuild: new folder `videos/2026-12-10-clinic-night-message-rebuild/`; not copied from the pilot: `shots.tsx`, `film.ts`, `timing/`, `sfx/index.ts`; sound files, manifest and licence may be copied; no edits to `styles/lowpoly-diorama/components/`; inputs: `Script.md`, `vo.mp3`, the approved storyboard table, the brand, `style.md`). Gaps go to `REBUILD-REPORT.md` and are fixed in the style. The pilot was written in the same session, so the result is an optimistic bound.
+
 ## Skill phase (decided 2026-12-08, user)
 - **Form:** a Claude Code **plugin** in a **private GitHub repo** that is also its marketplace (install with `/plugin marketplace add` + `/plugin install`).
 - **Libraries:** styles and brand kits live in **this project** (the repo). The plugin is built from it.
-- **Styles offered:** **approved only** (today `kinetic-editorial`, and `teal-noir` since 2026-12-10, plugin 0.2.0); `pictogram-motion` joins when approved.
+- **Styles offered:** **approved only** (today `kinetic-editorial`, `teal-noir` since 2026-12-10 (plugin 0.2.0), and `lowpoly-diorama` since 2026-12-11 (plugin 0.3.0, the first 3D style: the plugin's engine ships `three`, `@react-three/fiber`, `@remotion/three`; renders need `--gl=angle`)); `pictogram-motion` joins when approved.
 - **Scope of version 1:** **make a video** (style + orientation + script + VO → approved MP4). New styles are made by hand following the style schema.
-- **Repo contents from videos/:** one approved pilot per style as a worked example (kinetic: dental-booking-kinetic; teal-noir: clinic-cinematic-site, added 2026-12-10, so the style's sound kit ships with it); renders and other test folders left out.
+- **Repo contents from videos/:** one approved pilot per style as a worked example (kinetic: dental-booking-kinetic; teal-noir: clinic-cinematic-site, added 2026-12-10, so the style's sound kit ships with it; lowpoly-diorama: clinic-night-message, added 2026-12-11, its `film.ts` loading the scene specs); renders and other test folders left out.
 - Plan for approval: `SKILL-PLAN.md` (mandatory style.md sections, workspace, engine contract, workflow).

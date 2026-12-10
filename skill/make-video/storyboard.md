@@ -10,6 +10,8 @@ Read first:
 - The first scene starts at word 0.
 - Group scenes into chapters as the style says (kinetic-editorial: hook / problem / offer / price + call to action). The ground changes only between chapters, and that change is a cut (§8).
 
+**3D styles (lowpoly-diorama):** the unit is a **shot** in a 3D set, not a scene on a ground. Instead of a hero object and type roles, a shot has a set (street / home), a camera from the style's presets (§10), a cast (people, walk paths), props and cards, each acting on a word. The table columns and the JSON spec grammar are in the style's §15; copy the worked example's block (`videos/_example-clinic-lowpoly/storyboard.md`) as the model. Sections 2–3 below describe the 2D styles; for 3D read them together with §15. Colours are `coral`, `green`, `white` or a hex value (no `tokens.ts`); word references are `"w38"`, `"w38+0.45"`, `"w38.end"`.
+
 ## 2. The table
 Columns, from §15 of the style:
 - #
