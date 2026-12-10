@@ -2,10 +2,10 @@
 
 Each entry: date · what changed · where · outcome / approval.
 
-## 2026-12-11: lowpoly-diorama 0.8.0 approved; plugin video-skill 0.3.0 (built, not pushed)
+## 2026-12-11: lowpoly-diorama 0.8.0 approved; plugin video-skill 0.3.0 (pushed: commit 2a0d1a6)
 - User: "Approve second test". Style `lowpoly-diorama` **0.8.0 approved** (front matter `render_gl: angle`; `tools/scene-frames.mjs` added).
 - Pilot `film.ts` now loads its scene specs (`fromSpecs`); the hand-written `shots.tsx` kept as `shots.tsx.bak`. K1–K5, H1, H5 identical to the hand-written film; with `GL=angle` (how v01 was rendered) K1 and K5 are identical to the approved `keyframes/v01`. Check composition `videos/_checks/lowpoly-pilot-specs/` removed (its job done).
-- Plugin 0.3.0 (`skill/plugin.json`): `tools/build-plugin.mjs` ships the style (3 approved styles now) and the example `clinic-lowpoly`; skill `render.md` (3D: `--gl=angle`, `GL=angle` stills) and `storyboard.md` (3D shots vs 2D scenes) updated. Built `plugins/video-skill/` 18.6 MB. Fresh-workspace test (`setup-workspace.sh` → `npm ci` → typecheck → check-style → `specs.mjs` on `_example-clinic-lowpoly` → `GL=angle` stills): passed; K1 and K5 identical to the approved `keyframes/v01`. Not committed or pushed.
+- Plugin 0.3.0 (`skill/plugin.json`): `tools/build-plugin.mjs` ships the style (3 approved styles now) and the example `clinic-lowpoly`; skill `render.md` (3D: `--gl=angle`, `GL=angle` stills) and `storyboard.md` (3D shots vs 2D scenes) updated. Built `plugins/video-skill/` 18.6 MB. Fresh-workspace test (`setup-workspace.sh` → `npm ci` → typecheck → check-style → `specs.mjs` on `_example-clinic-lowpoly` → `GL=angle` stills): passed; K1 and K5 identical to the approved `keyframes/v01`. User: "Commit and push" → commit 2a0d1a6 on main, pushed to WalidCherifi31/video-skill.
 
 ## 2026-12-11: lowpoly-diorama 0.7.0 + rebuild run 2
 - User: "continue where you stop" (after the run 1 report's proposed fixes) = go-ahead for the fixes.
