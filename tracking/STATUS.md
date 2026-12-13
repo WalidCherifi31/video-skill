@@ -3,7 +3,7 @@
 > Read this first in every new session, then `tracking/LOG.md` (history) and `DECISIONS.md` (agreed rules).
 > Update this file at the end of every work step: **Now**, **Next**, **Waiting on the user**.
 
-_Last updated: 2026-12-13 (`cozy-toon` 0.6.0 approved, no second test; plugin video-skill 0.5.0 built and committed, not pushed)_
+_Last updated: 2026-12-13 (`cozy-toon` 0.6.0 approved, no second test; plugin video-skill 0.5.0 pushed)_
 
 ## Project in one line
 A reusable Remotion video system: pick a **style** and an orientation, give a **script and a voice-over**, and get an MP4 that follows the style. Right now we are running the **pilot** of the first style, `styles/pictogram-motion/`, on the dental-booking video `videos/2026-12-08-dental-booking/`. The Skill itself is built only after the pilot is approved.
@@ -39,8 +39,8 @@ User asked to copy the style of a reference video (17.9 s, English VO) and save 
 - **Second test approved** by the user (2026-12-08). Style → 0.7.0. All creation checks passed.
 - The pictogram-motion arc-caption changes are still waiting on the user's list of changes.
 
-## Now: style `cozy-toon` 0.6.0 **approved** (2026-12-13, no second test: user's choice); plugin video-skill 0.5.0 committed (15039d5), not pushed
-- Plugin 0.5.0 ships `cozy-toon` (templates, `tools/shot-frames.mjs`) and the example `examples/clinic-toon` (the pilot «راتب شهر واحد»); make-video guide covers cozy-toon. Built with `node tools/build-plugin.mjs`; committed locally, **not pushed** (waiting on the user).
+## Now: style `cozy-toon` 0.6.0 **approved** (2026-12-13, no second test: user's choice); plugin video-skill 0.5.0 committed (15039d5) and pushed
+- Plugin 0.5.0 ships `cozy-toon` (templates, `tools/shot-frames.mjs`) and the example `examples/clinic-toon` (the pilot «راتب شهر واحد»); make-video guide covers cozy-toon. Built with `node tools/build-plugin.mjs`; committed and **pushed** to `WalidCherifi31/video-skill` (2026-12-13).
 User sent `Video 01.mp4` (20.0 s, 720×1280, 24 fps) and asked for a new style. Analysed: frames every 0.5 s and 0.25 s, every frame round the 4 shot changes, colours sampled, sizes measured, audio level + spectrogram.
 - Look: one ball-headed cartoon character (stick limbs, charcoal outfit) in a warm beige room (sofa, table, bookshelf, wall clock, light beam). A mood arc told by the face and floating symbols: calm → pile-up (alert / chat bubbles orbiting the head, sweat, vibration) → shock → turn (phone down, stands, sleeves up, clock spins) → action (✓ / trophy bubbles) → care (drinks water) → proud. Transitions: one dissolve, one run-through, two hard cuts.
 - **No voice-over** in the reference (Whisper output was invented; spectrogram shows SFX + a quiet tonal bed). Captions (§5) are designed, not measured.
@@ -127,14 +127,14 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - Stills: `videos/2026-12-08-dental-booking/keyframes/v04/` (`sheet-v.png`, `sheet-h.png`). Test clip (0–22 s, mastered): `drafts/v04-arc-test.mp4`. Sync check at 8 onsets: `drafts/v04-arc-sync-check.png`.
 
 ## Next
-- `cozy-toon`: push plugin 0.5.0 when the user says so, then update the installed plugin (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`, restart Claude Code). The first production video in cozy-toon is the real second test.
+- `cozy-toon`: update the installed plugin to 0.5.0 (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`, restart Claude Code). The first production video in cozy-toon is the real second test.
 - `story-telling`: update the installed plugin (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`).
 - Plugin 0.3.0 installed and the workspace `~/Desktop/Skill test` refreshed (2026-12-11). Next: the first real production video in `lowpoly-diorama` (the check a rebuild can't give: a new story).
 - Skill (phase 10) **built** (SKILL-PLAN.md → "Built"): generic engine (contract + generated registry; 30/30 stills identical), STYLE-SCHEMA.md + check, specs → scenes tool, make-video skill, plugin build + marketplace (validated), end-to-end test from a fresh workspace (3-scene video to a mastered 1080p final). Git: pushed to the private repo https://github.com/WalidCherifi31/video-skill (2026-12-09). A plugin release = bump `skill/plugin.json` version, `node tools/build-plugin.mjs`, commit, push.
 - After approval: render + master full draft v04; then write the remaining rebuild gaps into style.md; then the Skill build.
 
 ## Waiting on the user
-- **`cozy-toon`:** say whether to push plugin 0.5.0 to the private repo.
+- **`cozy-toon`:** update the installed plugin to 0.5.0 (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`, restart Claude Code); the first production video is the real test.
 - **`story-telling`:** update the installed plugin to 0.4.0 (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`, restart Claude Code). Other open choices: style.md §14.
 - **Plugin 0.3.0:** restart Claude Code once so the updated make-video skill loads.
 - Nothing for teal-noir: approved and shipped.
