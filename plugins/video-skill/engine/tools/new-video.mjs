@@ -2,7 +2,7 @@
 // Usage: node tools/new-video.mjs --slug <slug> --style <name> --script <file> --vo <file>
 //          --format vertical|horizontal --dir rtl|ltr [--title "…"] [--brand <brand folder>]
 // Creates videos/<YYYY-MM-DD>-<slug>/ with Script.md, vo.<ext>, VIDEO.md (inputs, style + version,
-// stage log), film.ts from the style's templates/film.ts, and empty timing/ keyframes/ drafts/ final/.
+// stage log), film.ts (+ any other file) from the style's templates/, and empty timing/ keyframes/ drafts/ final/.
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -33,6 +33,13 @@ const film = fs.readFileSync(tpl, 'utf8')
 	.replaceAll('__TITLE__', args.title || args.slug).replaceAll('__SLUG__', slug).replaceAll('__VO_FILE__', voFile)
 	.replaceAll('__ID__', id).replaceAll('__DIR__', args.dir).replaceAll('__FORMAT__', args.format).replaceAll('__BRAND__', args.brand || '<brand>');
 fs.writeFileSync(path.join(dir, 'film.ts'), film);
+// other starting files of the style (e.g. story-telling's shots.tsx), same placeholders
+for (const f of fs.readdirSync(path.dirname(tpl))) {
+	if (f === 'film.ts') continue;
+	const txt = fs.readFileSync(path.join(path.dirname(tpl), f), 'utf8')
+		.replaceAll('__TITLE__', args.title || args.slug).replaceAll('__SLUG__', slug).replaceAll('__ID__', id);
+	fs.writeFileSync(path.join(dir, f), txt);
+}
 fs.writeFileSync(path.join(dir, 'VIDEO.md'), `# ${args.title || args.slug}
 
 | | |

@@ -2,6 +2,59 @@
 
 Each entry: date · what changed · where · outcome / approval.
 
+## 2026-12-13: story-telling 0.3.0 approved without a second test; plugin video-skill 0.4.0 built
+- User: "don't make a second test finish the style as it is". Decision in DECISIONS.md (what stays unproven: a rebuild from the rules, a second script).
+- Style `story-telling` **0.3.0 approved**: `templates/film.ts` + `templates/shots.tsx` (`tools/new-video.mjs` now copies every template file), `tools/shot-frames.mjs` (stills per shot), §15 "How a video is built" (no spec tool: the storyboard table is the contract, `shots.tsx` by hand), §14 settled. Template smoke test: scaffold → typecheck → still, then removed.
+- Plugin 0.4.0 (`skill/plugin.json`): ships story-telling and the example `clinic-story` (the pilot without its v1 storyboard and review sheets); make-video `SKILL.md`, `storyboard.md`, `sound.md`, `render.md` cover story-telling. Built `plugins/video-skill/` 26.9 MB. Fresh-workspace test (`setup-workspace.sh` → `npm ci` → typecheck → check-style → `GL=angle` stills of `_example-clinic-story`): passed, 2 of 2 stills pixel-identical to this project's. Not committed, not pushed.
+
+## 2026-12-13: story-telling pilot: finals approved
+- **Finals approved** (user: "Approve finals"), vertical + horizontal 1080p. Pilot film done; second test next. Nothing committed.
+
+## 2026-12-13: story-telling pilot: sound draft approved
+- **Sound draft v02 approved** (user: "Approve sound"). 
+- Finals rendered at 1080p, vertical + horizontal (`videos/2026-12-12-empty-chair/final/`), −14.0 LUFS / −1.5 dBTP. Horizontal shots without their own framing are now boxed (style 0.2.7-draft, §2). Waiting on approval. Nothing committed.
+
+## 2026-12-13: story-telling pilot: motion draft approved
+- **Motion draft v01 approved** (user: "Approve motion"). 
+- Sound draft v02 (effects only, no music): `videos/2026-12-12-empty-chair/drafts/sound-v02-540p.mp4`. Style sound rules in `styles/story-telling/components/sfx.ts`; style → 0.2.6-draft. Waiting on approval. Nothing committed.
+
+## 2026-12-12: story-telling pilot: horizontal keyframes approved
+- **Horizontal keyframes h02 approved** (user: "Approve horizontal"). 
+- Motion draft v01: the other 19 shots drawn, whole film in vertical 540p with the voice, no effects: `videos/2026-12-12-empty-chair/drafts/motion-v01-540p.mp4`. Waiting on approval. Style → 0.2.5-draft; `timing-fine.py` moves a word onto its sound. Nothing committed.
+
+## 2026-12-12: story-telling pilot: vertical keyframes approved, horizontal keyframes h02
+- **Vertical keyframes v06 approved** (user: "Approve keyframes"). Horizontal layout added to the engine; shots 01 and 27 rendered (start + end): `videos/2026-12-12-empty-chair/keyframes/h02/contact-sheet.png`. Waiting on approval.
+- Fixed on the way: grass showing through the ground floors (vertical frames re-rendered as `keyframes/v07/`). Style → 0.2.4-draft. Nothing committed.
+
+## 2026-12-12: story-telling pilot: storyboard v2 approved, vertical keyframes v06
+- **Storyboard v2 approved** (user: "Approve storyboard"). Scenes rebuilt without pipes, coins or machine: people close to the lens, phones, pay envelopes, website, comment box. Style → 0.2.3-draft.
+- Keyframes v06: 8 shots (01, 07, 11, 17, 19, 21, 25, 27), start + end each, `videos/2026-12-12-empty-chair/keyframes/v06/review-sheet.png`. Waiting on approval. Nothing committed.
+
+## 2026-12-12: story-telling pilot: storyboard v2, voice first
+- User chose **"Drop them all"** (no pipes, coins or machine). All 27 shots rewritten in `videos/2026-12-12-empty-chair/storyboard-v2.md`; every cue and label word checked against its shot's line. 8 keyframes proposed instead of 5. Style → 0.2.2-draft (§5b voice first), DECISIONS.md entry. Nothing rendered or committed. Waiting on approval.
+
+## 2026-12-12: story-telling pilot: keyframes v04 sent back
+- User: "the keyframes are not adjusted based on the voice over that i provided to you" (+ "a whole frame's idea"). Checked: all 27 shots' audio, transcribed separately, matches the script lines, so timing stands. The gap is the pictures: metaphors (coins, pipes, machine) lead instead of the thing said.
+- Proposal, nothing rendered: `videos/2026-12-12-empty-chair/storyboard-v2.md` + `voice-vs-picture.png`. Waiting on the user's direction (A: keep the sliced street, voice first; B: drop pipes, coins and machine).
+
+## 2026-12-12: story-telling pilot: storyboard approved, vertical keyframes K1–K5
+- **Storyboard v1 approved** (user: "Approve as proposed"), with the script's question → answer → twist → offer shape accepted into style rule §5b (DECISIONS.md), caption pairs, Dental Clinic as the brand, the falling sets and the teal machine.
+- Built the film engine (`StoryFilm.tsx`) and story props (`props.tsx`, `tex.ts`); style → 0.2.1-draft. Keyframes `videos/2026-12-12-empty-chair/keyframes/v04/` (K1–K5 + `contact-sheet.png`). Look test re-rendered: still looks the same. Waiting on approval. Nothing committed.
+
+## 2026-12-12: story-telling pilot «The empty chair»: timing + storyboard v1
+- User sent the pilot's script and Kuwaiti VO (91.45 s): the patient who did not show up talks to the dentist; offer = clinic website + a WhatsApp reminder that answers. Folder `videos/2026-12-12-empty-chair/` (git-ignored like the other videos).
+- New style tool `styles/story-telling/tools/timing-fine.py` (Whisper DTW + the VO's pauses); existing timing tools unchanged. Words shown < 0.15 s: 40 → 10 of 163. Not yet checked by ear; word sync is verified with sync strips in the motion phase.
+- Storyboard v1: 27 shots, world plan (messages run underground; the sets fall at the twist), K1–K5 = 01, 07, 17, 19, 27. Style → 0.1.1-draft. Waiting on approval.
+
+## 2026-12-12: new style `story-telling` started from an Instagram reel (0.1.0-draft)
+- User asked to download a reel, analyse it and create a style named `story-telling`. Downloaded with yt-dlp; study copy in `videos/_refs/story-telling/` (git-ignored): 57.2 s, 576×1024, 30 fps, Arabic VO, −14.2 LUFS.
+- Analysis: 16 shots; all 15 cuts land on the connective that opens the clause (لكن / فـ / و), 13 within 0.12 s of Whisper's onset → the problem → fix chain is the style's core (§5b). The cut falls in the pause, ≈ 0.1–0.25 s before the voice. Cuts are a straight cut + white flash (≈ 27 %, 4 frames; 13 of 15), not dissolves. One caption word at a time, 1.11 → 1 in 5 frames. Face = Cairo. No music bed; a whoosh at ≈ −41 dB on flash cuts only. The picture is outlined cartoon 3D seen through a cut in the ground.
+- Built: `styles/story-telling/` (`style.md`, `index.tsx`, `components/` World, overlay, fonts, Spike, FontTest, `references/` 12 frame sheets). Look test with our own neutral scene: `videos/_checks/story-telling-spike/look-test-540p.mp4`, stills in `keyframes/`. `check-style` and typecheck pass. The other styles' files were not touched. Nothing committed.
+- **Look test approved** (user: "Yes, approve look"). Waiting on the user: the pilot's brand and script.
+
+## 2026-12-11: plugin 0.3.0 installed
+- User: "Update them". `claude plugin marketplace update video-skill` → `claude plugin update video-skill@video-skill` (0.2.0 → 0.3.0); `setup-workspace.sh … --update` on `~/Desktop/Skill test` (lowpoly-diorama 0.8.0 + `_example-clinic-lowpoly` added, 3D packages installed, the user's videos untouched). Checked: check-style approved, typecheck clean, example K1 pixel-identical to the approved still. Claude Code needs a restart to load the new skill.
+
 ## 2026-12-11: lowpoly-diorama 0.8.0 approved; plugin video-skill 0.3.0 (pushed: commit 2a0d1a6)
 - User: "Approve second test". Style `lowpoly-diorama` **0.8.0 approved** (front matter `render_gl: angle`; `tools/scene-frames.mjs` added).
 - Pilot `film.ts` now loads its scene specs (`fromSpecs`); the hand-written `shots.tsx` kept as `shots.tsx.bak`. K1–K5, H1, H5 identical to the hand-written film; with `GL=angle` (how v01 was rendered) K1 and K5 are identical to the approved `keyframes/v01`. Check composition `videos/_checks/lowpoly-pilot-specs/` removed (its job done).

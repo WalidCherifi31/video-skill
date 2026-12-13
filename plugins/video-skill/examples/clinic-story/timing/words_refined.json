@@ -1,0 +1,1563 @@
+{
+ "words": [
+  {
+   "word": "دكتور،",
+   "line": 1,
+   "start": 0.1,
+   "end": 0.51,
+   "matched": true
+  },
+  {
+   "word": "أنا",
+   "line": 1,
+   "start": 1.002,
+   "end": 0.553,
+   "matched": true,
+   "start_whisper": 0.51
+  },
+  {
+   "word": "المريض",
+   "line": 1,
+   "start": 1.002,
+   "end": 1.22,
+   "matched": true,
+   "start_whisper": 1.0
+  },
+  {
+   "word": "اللي",
+   "line": 1,
+   "start": 1.22,
+   "end": 1.53,
+   "matched": true
+  },
+  {
+   "word": "كنت",
+   "line": 1,
+   "start": 1.53,
+   "end": 1.78,
+   "matched": true
+  },
+  {
+   "word": "ناطره",
+   "line": 1,
+   "start": 1.78,
+   "end": 2.18,
+   "matched": true
+  },
+  {
+   "word": "اليوم.",
+   "line": 1,
+   "start": 2.18,
+   "end": 2.591,
+   "matched": true
+  },
+  {
+   "word": "لا",
+   "line": 2,
+   "start": 2.6,
+   "end": 2.591,
+   "matched": true
+  },
+  {
+   "word": "ييت،",
+   "line": 2,
+   "start": 3.203,
+   "end": 3.6,
+   "matched": true,
+   "start_whisper": 2.96
+  },
+  {
+   "word": "ولا",
+   "line": 2,
+   "start": 3.6,
+   "end": 3.779,
+   "matched": true
+  },
+  {
+   "word": "خبّرتك.",
+   "line": 2,
+   "start": 4.107,
+   "end": 4.927,
+   "matched": true,
+   "start_whisper": 4.04
+  },
+  {
+   "word": "وبقولك",
+   "line": 3,
+   "start": 5.398,
+   "end": 5.47,
+   "matched": true,
+   "start_whisper": 4.98
+  },
+  {
+   "word": "ليش.",
+   "line": 3,
+   "start": 5.98,
+   "end": 6.282,
+   "matched": true
+  },
+  {
+   "word": "ما",
+   "line": 4,
+   "start": 6.32,
+   "end": 6.282,
+   "matched": true
+  },
+  {
+   "word": "نسيت.",
+   "line": 4,
+   "start": 6.947,
+   "end": 7.56,
+   "matched": true,
+   "start_whisper": 6.73
+  },
+  {
+   "word": "طلع",
+   "line": 5,
+   "start": 8.114,
+   "end": 7.59,
+   "matched": true,
+   "start_whisper": 7.56
+  },
+  {
+   "word": "لي",
+   "line": 5,
+   "start": 8.114,
+   "end": 8.37,
+   "matched": true,
+   "start_whisper": 8.07
+  },
+  {
+   "word": "شغل،",
+   "line": 5,
+   "start": 8.37,
+   "end": 8.82,
+   "matched": true
+  },
+  {
+   "word": "ورفعت",
+   "line": 5,
+   "start": 9.221,
+   "end": 9.37,
+   "matched": true,
+   "start_whisper": 8.88
+  },
+  {
+   "word": "التلفون",
+   "line": 5,
+   "start": 9.37,
+   "end": 10.19,
+   "matched": true
+  },
+  {
+   "word": "أعتذر…",
+   "line": 5,
+   "start": 10.19,
+   "end": 10.694,
+   "matched": true
+  },
+  {
+   "word": "ونزلته.",
+   "line": 5,
+   "start": 11.131,
+   "end": 11.738,
+   "matched": true,
+   "start_whisper": 10.74
+  },
+  {
+   "word": "قلت:",
+   "line": 6,
+   "start": 12.34,
+   "end": 12.38,
+   "matched": true,
+   "start_whisper": 11.86
+  },
+  {
+   "word": "عقب",
+   "line": 6,
+   "start": 12.38,
+   "end": 12.94,
+   "matched": true
+  },
+  {
+   "word": "شوي.",
+   "line": 6,
+   "start": 12.94,
+   "end": 13.54,
+   "matched": true
+  },
+  {
+   "word": "دقّيتوا",
+   "line": 7,
+   "start": 14.183,
+   "end": 14.54,
+   "matched": true,
+   "start_whisper": 13.54
+  },
+  {
+   "word": "عليّ…",
+   "line": 7,
+   "start": 14.54,
+   "end": 14.82,
+   "matched": true
+  },
+  {
+   "word": "وما",
+   "line": 7,
+   "start": 14.82,
+   "end": 15.32,
+   "matched": true
+  },
+  {
+   "word": "ردّيت.",
+   "line": 7,
+   "start": 15.32,
+   "end": 15.952,
+   "matched": true
+  },
+  {
+   "word": "وإنت",
+   "line": 8,
+   "start": 16.426,
+   "end": 16.46,
+   "matched": true,
+   "start_whisper": 15.98
+  },
+  {
+   "word": "واقف",
+   "line": 8,
+   "start": 16.46,
+   "end": 16.98,
+   "matched": true
+  },
+  {
+   "word": "عند",
+   "line": 8,
+   "start": 16.98,
+   "end": 17.3,
+   "matched": true
+  },
+  {
+   "word": "الكرسي،",
+   "line": 8,
+   "start": 17.3,
+   "end": 17.691,
+   "matched": true
+  },
+  {
+   "word": "تقول:",
+   "line": 8,
+   "start": 18.158,
+   "end": 18.51,
+   "matched": true,
+   "start_whisper": 18.06
+  },
+  {
+   "word": "الناس",
+   "line": 8,
+   "start": 18.51,
+   "end": 18.682,
+   "matched": true
+  },
+  {
+   "word": "ما",
+   "line": 8,
+   "start": 19.096,
+   "end": 19.3,
+   "matched": true,
+   "start_whisper": 19.07
+  },
+  {
+   "word": "تحترم",
+   "line": 8,
+   "start": 19.3,
+   "end": 19.85,
+   "matched": true
+  },
+  {
+   "word": "المواعيد.",
+   "line": 8,
+   "start": 19.85,
+   "end": 20.801,
+   "matched": true
+  },
+  {
+   "word": "ساعة",
+   "line": 9,
+   "start": 21.39,
+   "end": 20.801,
+   "matched": true,
+   "start_whisper": 20.82
+  },
+  {
+   "word": "راحت",
+   "line": 9,
+   "start": 21.39,
+   "end": 21.96,
+   "matched": true,
+   "start_whisper": 21.38
+  },
+  {
+   "word": "عليك،",
+   "line": 9,
+   "start": 21.96,
+   "end": 22.469,
+   "matched": true
+  },
+  {
+   "word": "والرواتب",
+   "line": 9,
+   "start": 22.883,
+   "end": 23.57,
+   "matched": true,
+   "start_whisper": 22.58
+  },
+  {
+   "word": "ماشية.",
+   "line": 9,
+   "start": 23.57,
+   "end": 23.983,
+   "matched": true
+  },
+  {
+   "word": "بس",
+   "line": 10,
+   "start": 24.02,
+   "end": 23.983,
+   "matched": true
+  },
+  {
+   "word": "قبلها",
+   "line": 10,
+   "start": 24.687,
+   "end": 25.02,
+   "matched": true,
+   "start_whisper": 24.35
+  },
+  {
+   "word": "بأسبوع،",
+   "line": 10,
+   "start": 25.02,
+   "end": 25.82,
+   "matched": true
+  },
+  {
+   "word": "كان",
+   "line": 10,
+   "start": 26.247,
+   "end": 25.838,
+   "matched": true,
+   "start_whisper": 25.82
+  },
+  {
+   "word": "عندي",
+   "line": 10,
+   "start": 26.247,
+   "end": 26.31,
+   "matched": true,
+   "start_whisper": 26.11
+  },
+  {
+   "word": "موعد",
+   "line": 10,
+   "start": 26.31,
+   "end": 26.86,
+   "matched": true
+  },
+  {
+   "word": "بعيادة",
+   "line": 10,
+   "start": 26.86,
+   "end": 27.42,
+   "matched": true
+  },
+  {
+   "word": "ثانية…",
+   "line": 10,
+   "start": 27.42,
+   "end": 27.98,
+   "matched": true
+  },
+  {
+   "word": "وخبّرتهم",
+   "line": 10,
+   "start": 28.476,
+   "end": 28.98,
+   "matched": true,
+   "start_whisper": 28.08
+  },
+  {
+   "word": "إني",
+   "line": 10,
+   "start": 28.98,
+   "end": 29.31,
+   "matched": true
+  },
+  {
+   "word": "مو",
+   "line": 10,
+   "start": 29.31,
+   "end": 29.57,
+   "matched": true
+  },
+  {
+   "word": "ياي.",
+   "line": 10,
+   "start": 29.57,
+   "end": 29.994,
+   "matched": true
+  },
+  {
+   "word": "تدري",
+   "line": 11,
+   "start": 30.06,
+   "end": 29.994,
+   "matched": true
+  },
+  {
+   "word": "ليش",
+   "line": 11,
+   "start": 30.778,
+   "end": 31.06,
+   "matched": true,
+   "start_whisper": 30.62
+  },
+  {
+   "word": "خبّرتهم،",
+   "line": 11,
+   "start": 31.06,
+   "end": 32.02,
+   "matched": true
+  },
+  {
+   "word": "وإنت",
+   "line": 11,
+   "start": 32.02,
+   "end": 32.49,
+   "matched": true
+  },
+  {
+   "word": "لأ؟",
+   "line": 11,
+   "start": 32.49,
+   "end": 32.685,
+   "matched": true
+  },
+  {
+   "word": "مو",
+   "line": 12,
+   "start": 32.76,
+   "end": 32.685,
+   "matched": true
+  },
+  {
+   "word": "قلة",
+   "line": 12,
+   "start": 33.321,
+   "end": 33.43,
+   "matched": true,
+   "start_whisper": 33.09
+  },
+  {
+   "word": "احترام.",
+   "line": 12,
+   "start": 33.43,
+   "end": 34.339,
+   "matched": true
+  },
+  {
+   "word": "استحيت",
+   "line": 13,
+   "start": 34.908,
+   "end": 34.339,
+   "matched": true,
+   "start_whisper": 34.36
+  },
+  {
+   "word": "أكلّم",
+   "line": 13,
+   "start": 34.908,
+   "end": 35.61,
+   "matched": true,
+   "start_whisper": 34.89
+  },
+  {
+   "word": "أحد",
+   "line": 13,
+   "start": 35.61,
+   "end": 35.99,
+   "matched": true
+  },
+  {
+   "word": "وأعتذر.",
+   "line": 13,
+   "start": 35.99,
+   "end": 36.764,
+   "matched": true
+  },
+  {
+   "word": "والعيادة",
+   "line": 14,
+   "start": 37.332,
+   "end": 37.82,
+   "matched": true,
+   "start_whisper": 36.82
+  },
+  {
+   "word": "الثانية؟",
+   "line": 14,
+   "start": 37.82,
+   "end": 38.34,
+   "matched": true
+  },
+  {
+   "word": "ما",
+   "line": 14,
+   "start": 38.799,
+   "end": 38.346,
+   "matched": true,
+   "start_whisper": 38.34
+  },
+  {
+   "word": "احتجت",
+   "line": 14,
+   "start": 38.799,
+   "end": 39.32,
+   "matched": true,
+   "start_whisper": 38.67
+  },
+  {
+   "word": "أكلّم",
+   "line": 14,
+   "start": 39.32,
+   "end": 39.7,
+   "matched": true
+  },
+  {
+   "word": "أحد.",
+   "line": 14,
+   "start": 39.7,
+   "end": 40.14,
+   "matched": true
+  },
+  {
+   "word": "طرّشوا",
+   "line": 15,
+   "start": 40.721,
+   "end": 40.148,
+   "matched": true,
+   "start_whisper": 40.14
+  },
+  {
+   "word": "لي",
+   "line": 15,
+   "start": 40.721,
+   "end": 40.148,
+   "matched": false,
+   "start_whisper": 40.69
+  },
+  {
+   "word": "تذكير",
+   "line": 15,
+   "start": 40.721,
+   "end": 41.35,
+   "matched": true,
+   "start_whisper": 40.69
+  },
+  {
+   "word": "بالواتساب.",
+   "line": 15,
+   "start": 41.35,
+   "end": 42.44,
+   "matched": true
+  },
+  {
+   "word": "أدري،",
+   "line": 16,
+   "start": 43.077,
+   "end": 43.44,
+   "matched": true,
+   "start_whisper": 42.44
+  },
+  {
+   "word": "كلكم",
+   "line": 16,
+   "start": 43.83,
+   "end": 44.22,
+   "matched": true,
+   "start_whisper": 43.44
+  },
+  {
+   "word": "تطرّشون.",
+   "line": 16,
+   "start": 44.22,
+   "end": 44.863,
+   "matched": true
+  },
+  {
+   "word": "بس",
+   "line": 17,
+   "start": 44.88,
+   "end": 44.863,
+   "matched": true
+  },
+  {
+   "word": "تذكيركم",
+   "line": 17,
+   "start": 45.535,
+   "end": 46.05,
+   "matched": true,
+   "start_whisper": 45.21
+  },
+  {
+   "word": "يذكّر",
+   "line": 17,
+   "start": 46.05,
+   "end": 46.88,
+   "matched": true
+  },
+  {
+   "word": "وبس…",
+   "line": 17,
+   "start": 46.88,
+   "end": 47.2,
+   "matched": true
+  },
+  {
+   "word": "وهذا",
+   "line": 17,
+   "start": 47.747,
+   "end": 47.23,
+   "matched": true,
+   "start_whisper": 47.2
+  },
+  {
+   "word": "أقدر",
+   "line": 17,
+   "start": 47.747,
+   "end": 48.2,
+   "matched": true,
+   "start_whisper": 47.68
+  },
+  {
+   "word": "أردّ",
+   "line": 17,
+   "start": 48.2,
+   "end": 48.52,
+   "matched": true
+  },
+  {
+   "word": "عليه.",
+   "line": 17,
+   "start": 48.52,
+   "end": 49.005,
+   "matched": true
+  },
+  {
+   "word": "طلبت",
+   "line": 18,
+   "start": 49.645,
+   "end": 49.005,
+   "matched": true,
+   "start_whisper": 49.02
+  },
+  {
+   "word": "وقت",
+   "line": 18,
+   "start": 49.645,
+   "end": 50.07,
+   "matched": true,
+   "start_whisper": 49.62
+  },
+  {
+   "word": "ثاني،",
+   "line": 18,
+   "start": 50.07,
+   "end": 50.687,
+   "matched": true
+  },
+  {
+   "word": "وردّ",
+   "line": 18,
+   "start": 51.07,
+   "end": 51.09,
+   "matched": true,
+   "start_whisper": 50.7
+  },
+  {
+   "word": "عليّ",
+   "line": 18,
+   "start": 51.09,
+   "end": 51.62,
+   "matched": true
+  },
+  {
+   "word": "بروحه،",
+   "line": 18,
+   "start": 51.62,
+   "end": 52.111,
+   "matched": true
+  },
+  {
+   "word": "وتغيّر",
+   "line": 18,
+   "start": 52.582,
+   "end": 53.15,
+   "matched": true,
+   "start_whisper": 52.18
+  },
+  {
+   "word": "الموعد.",
+   "line": 18,
+   "start": 53.15,
+   "end": 53.54,
+   "matched": true
+  },
+  {
+   "word": "أما",
+   "line": 19,
+   "start": 53.54,
+   "end": 53.546,
+   "matched": true
+  },
+  {
+   "word": "عندك",
+   "line": 19,
+   "start": 54.153,
+   "end": 54.61,
+   "matched": true,
+   "start_whisper": 54.0
+  },
+  {
+   "word": "إنت…",
+   "line": 19,
+   "start": 54.61,
+   "end": 55.1,
+   "matched": true
+  },
+  {
+   "word": "خلّيت",
+   "line": 19,
+   "start": 55.571,
+   "end": 55.59,
+   "matched": true,
+   "start_whisper": 55.1
+  },
+  {
+   "word": "الكرسي",
+   "line": 19,
+   "start": 55.59,
+   "end": 56.23,
+   "matched": true
+  },
+  {
+   "word": "فاضي.",
+   "line": 19,
+   "start": 56.23,
+   "end": 56.811,
+   "matched": true
+  },
+  {
+   "word": "وترى",
+   "line": 20,
+   "start": 57.382,
+   "end": 56.811,
+   "matched": true,
+   "start_whisper": 56.98
+  },
+  {
+   "word": "أنا",
+   "line": 20,
+   "start": 57.382,
+   "end": 57.78,
+   "matched": true,
+   "start_whisper": 57.33
+  },
+  {
+   "word": "مو",
+   "line": 20,
+   "start": 57.78,
+   "end": 57.89,
+   "matched": true
+  },
+  {
+   "word": "مريض",
+   "line": 20,
+   "start": 57.89,
+   "end": 58.38,
+   "matched": true
+  },
+  {
+   "word": "صج،",
+   "line": 20,
+   "start": 58.38,
+   "end": 58.76,
+   "matched": true
+  },
+  {
+   "word": "وماكو",
+   "line": 20,
+   "start": 59.162,
+   "end": 59.29,
+   "matched": true,
+   "start_whisper": 58.76
+  },
+  {
+   "word": "عيادة",
+   "line": 20,
+   "start": 59.29,
+   "end": 59.8,
+   "matched": true
+  },
+  {
+   "word": "ثانية.",
+   "line": 20,
+   "start": 59.8,
+   "end": 60.359,
+   "matched": true
+  },
+  {
+   "word": "بس",
+   "line": 21,
+   "start": 60.4,
+   "end": 60.359,
+   "matched": true
+  },
+  {
+   "word": "كرسيك",
+   "line": 21,
+   "start": 60.901,
+   "end": 61.66,
+   "matched": true,
+   "start_whisper": 60.75
+  },
+  {
+   "word": "الفاضي",
+   "line": 21,
+   "start": 61.66,
+   "end": 62.15,
+   "matched": true
+  },
+  {
+   "word": "صج…",
+   "line": 21,
+   "start": 62.15,
+   "end": 62.532,
+   "matched": true
+  },
+  {
+   "word": "والتذكير",
+   "line": 21,
+   "start": 62.957,
+   "end": 63.54,
+   "matched": true,
+   "start_whisper": 62.54
+  },
+  {
+   "word": "اللي",
+   "line": 21,
+   "start": 63.54,
+   "end": 63.76,
+   "matched": true
+  },
+  {
+   "word": "يردّ،",
+   "line": 21,
+   "start": 63.76,
+   "end": 64.1,
+   "matched": true
+  },
+  {
+   "word": "صج.",
+   "line": 21,
+   "start": 64.1,
+   "end": 64.768,
+   "matched": true
+  },
+  {
+   "word": "تبي",
+   "line": 22,
+   "start": 64.78,
+   "end": 64.768,
+   "matched": true
+  },
+  {
+   "word": "هالتذكير؟",
+   "line": 22,
+   "start": 65.432,
+   "end": 66.34,
+   "matched": true,
+   "start_whisper": 65.23
+  },
+  {
+   "word": "تاخذه",
+   "line": 23,
+   "start": 66.825,
+   "end": 66.84,
+   "matched": true,
+   "start_whisper": 66.34
+  },
+  {
+   "word": "مع",
+   "line": 23,
+   "start": 66.84,
+   "end": 67.34,
+   "matched": true
+  },
+  {
+   "word": "موقع",
+   "line": 23,
+   "start": 67.34,
+   "end": 67.76,
+   "matched": true
+  },
+  {
+   "word": "باسم",
+   "line": 23,
+   "start": 67.76,
+   "end": 68.12,
+   "matched": true
+  },
+  {
+   "word": "عيادتك،",
+   "line": 23,
+   "start": 68.12,
+   "end": 68.755,
+   "matched": true
+  },
+  {
+   "word": "مرضاك",
+   "line": 23,
+   "start": 69.173,
+   "end": 69.38,
+   "matched": true,
+   "start_whisper": 68.78
+  },
+  {
+   "word": "يحجزون",
+   "line": 23,
+   "start": 69.38,
+   "end": 70.12,
+   "matched": true
+  },
+  {
+   "word": "منه.",
+   "line": 23,
+   "start": 70.12,
+   "end": 70.499,
+   "matched": true
+  },
+  {
+   "word": "تدفع،",
+   "line": 24,
+   "start": 71.03,
+   "end": 71.517,
+   "matched": true,
+   "start_whisper": 70.58
+  },
+  {
+   "word": "وخلال",
+   "line": 24,
+   "start": 71.842,
+   "end": 72.15,
+   "matched": true,
+   "start_whisper": 71.58
+  },
+  {
+   "word": "يوم",
+   "line": 24,
+   "start": 72.15,
+   "end": 72.56,
+   "matched": true
+  },
+  {
+   "word": "موقعك",
+   "line": 24,
+   "start": 72.56,
+   "end": 73.12,
+   "matched": true
+  },
+  {
+   "word": "شغّال.",
+   "line": 24,
+   "start": 73.12,
+   "end": 73.6,
+   "matched": true
+  },
+  {
+   "word": "واللي",
+   "line": 25,
+   "start": 74.103,
+   "end": 74.2,
+   "matched": true,
+   "start_whisper": 73.6
+  },
+  {
+   "word": "يستحي",
+   "line": 25,
+   "start": 74.2,
+   "end": 74.81,
+   "matched": true
+  },
+  {
+   "word": "يدق؟",
+   "line": 25,
+   "start": 74.81,
+   "end": 75.22,
+   "matched": true
+  },
+  {
+   "word": "يأجّل",
+   "line": 25,
+   "start": 75.626,
+   "end": 75.229,
+   "matched": true,
+   "start_whisper": 75.22
+  },
+  {
+   "word": "برسالة",
+   "line": 25,
+   "start": 75.626,
+   "end": 76.23,
+   "matched": true,
+   "start_whisper": 75.62
+  },
+  {
+   "word": "قبل",
+   "line": 25,
+   "start": 76.23,
+   "end": 76.54,
+   "matched": true
+  },
+  {
+   "word": "الموعد…",
+   "line": 25,
+   "start": 76.54,
+   "end": 77.28,
+   "matched": true
+  },
+  {
+   "word": "بدال",
+   "line": 25,
+   "start": 77.707,
+   "end": 77.75,
+   "matched": true,
+   "start_whisper": 77.38
+  },
+  {
+   "word": "ما",
+   "line": 25,
+   "start": 77.75,
+   "end": 77.95,
+   "matched": true
+  },
+  {
+   "word": "موظفتك",
+   "line": 25,
+   "start": 77.95,
+   "end": 78.66,
+   "matched": true
+  },
+  {
+   "word": "تلاحقه،",
+   "line": 25,
+   "start": 78.66,
+   "end": 79.41,
+   "matched": true
+  },
+  {
+   "word": "وإنت",
+   "line": 25,
+   "start": 79.756,
+   "end": 79.97,
+   "matched": true,
+   "start_whisper": 79.44
+  },
+  {
+   "word": "تنطره.",
+   "line": 25,
+   "start": 79.97,
+   "end": 80.516,
+   "matched": true
+  },
+  {
+   "word": "عندك",
+   "line": 26,
+   "start": 80.62,
+   "end": 80.516,
+   "matched": true
+  },
+  {
+   "word": "عيادة",
+   "line": 26,
+   "start": 81.332,
+   "end": 81.82,
+   "matched": true,
+   "start_whisper": 81.15
+  },
+  {
+   "word": "أسنان؟",
+   "line": 26,
+   "start": 81.82,
+   "end": 82.54,
+   "matched": true
+  },
+  {
+   "word": "اكتب",
+   "line": 27,
+   "start": 83.119,
+   "end": 82.554,
+   "matched": true,
+   "start_whisper": 82.54
+  },
+  {
+   "word": "«موعد»",
+   "line": 27,
+   "start": 83.119,
+   "end": 83.54,
+   "matched": true,
+   "start_whisper": 82.98
+  },
+  {
+   "word": "بالتعليقات،",
+   "line": 27,
+   "start": 83.54,
+   "end": 84.66,
+   "matched": true
+  },
+  {
+   "word": "وأطرّش",
+   "line": 27,
+   "start": 85.084,
+   "end": 85.33,
+   "matched": true,
+   "start_whisper": 84.66
+  },
+  {
+   "word": "لك",
+   "line": 27,
+   "start": 85.33,
+   "end": 85.66,
+   "matched": true
+  },
+  {
+   "word": "التفاصيل",
+   "line": 27,
+   "start": 85.66,
+   "end": 86.44,
+   "matched": true
+  },
+  {
+   "word": "وموقع",
+   "line": 27,
+   "start": 86.44,
+   "end": 87.11,
+   "matched": true
+  },
+  {
+   "word": "تجريبي.",
+   "line": 27,
+   "start": 87.11,
+   "end": 87.74,
+   "matched": true
+  },
+  {
+   "word": "وتعرف",
+   "line": 28,
+   "start": 87.74,
+   "end": 87.742,
+   "matched": true
+  },
+  {
+   "word": "صاحب",
+   "line": 28,
+   "start": 88.381,
+   "end": 88.94,
+   "matched": true,
+   "start_whisper": 88.23
+  },
+  {
+   "word": "عيادة؟",
+   "line": 28,
+   "start": 88.94,
+   "end": 89.649,
+   "matched": true
+  },
+  {
+   "word": "دز",
+   "line": 28,
+   "start": 89.66,
+   "end": 90.08,
+   "matched": true
+  },
+  {
+   "word": "له",
+   "line": 28,
+   "start": 90.08,
+   "end": 89.649,
+   "matched": false
+  },
+  {
+   "word": "الفيديو.",
+   "line": 28,
+   "start": 90.257,
+   "end": 91.1,
+   "matched": true,
+   "start_whisper": 90.08
+  }
+ ],
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.1,
+   "end": 2.6
+  },
+  {
+   "line": 2,
+   "start": 2.6,
+   "end": 4.98
+  },
+  {
+   "line": 3,
+   "start": 4.98,
+   "end": 6.32
+  },
+  {
+   "line": 4,
+   "start": 6.32,
+   "end": 7.56
+  },
+  {
+   "line": 5,
+   "start": 7.56,
+   "end": 11.86
+  },
+  {
+   "line": 6,
+   "start": 11.86,
+   "end": 13.54
+  },
+  {
+   "line": 7,
+   "start": 13.54,
+   "end": 15.98
+  },
+  {
+   "line": 8,
+   "start": 15.98,
+   "end": 20.82
+  },
+  {
+   "line": 9,
+   "start": 20.82,
+   "end": 24.02
+  },
+  {
+   "line": 10,
+   "start": 24.02,
+   "end": 30.06
+  },
+  {
+   "line": 11,
+   "start": 30.06,
+   "end": 32.76
+  },
+  {
+   "line": 12,
+   "start": 32.76,
+   "end": 34.36
+  },
+  {
+   "line": 13,
+   "start": 34.36,
+   "end": 36.82
+  },
+  {
+   "line": 14,
+   "start": 36.82,
+   "end": 40.14
+  },
+  {
+   "line": 15,
+   "start": 40.14,
+   "end": 42.44
+  },
+  {
+   "line": 16,
+   "start": 42.44,
+   "end": 44.88
+  },
+  {
+   "line": 17,
+   "start": 44.88,
+   "end": 49.02
+  },
+  {
+   "line": 18,
+   "start": 49.02,
+   "end": 53.54
+  },
+  {
+   "line": 19,
+   "start": 53.54,
+   "end": 56.88
+  },
+  {
+   "line": 20,
+   "start": 56.98,
+   "end": 60.4
+  },
+  {
+   "line": 21,
+   "start": 60.4,
+   "end": 64.78
+  },
+  {
+   "line": 22,
+   "start": 64.78,
+   "end": 66.34
+  },
+  {
+   "line": 23,
+   "start": 66.34,
+   "end": 70.58
+  },
+  {
+   "line": 24,
+   "start": 70.58,
+   "end": 73.6
+  },
+  {
+   "line": 25,
+   "start": 73.6,
+   "end": 80.62
+  },
+  {
+   "line": 26,
+   "start": 80.62,
+   "end": 82.54
+  },
+  {
+   "line": 27,
+   "start": 82.54,
+   "end": 87.74
+  },
+  {
+   "line": 28,
+   "start": 87.74,
+   "end": 91.1
+  }
+ ],
+ "match_rate": 0.988,
+ "silences": [
+  [
+   0.55325,
+   1.002188
+  ],
+  [
+   2.590625,
+   3.20275
+  ],
+  [
+   3.779187,
+   4.106813
+  ],
+  [
+   4.927188,
+   5.398313
+  ],
+  [
+   6.281875,
+   6.947375
+  ],
+  [
+   7.59,
+   8.114437
+  ],
+  [
+   8.820125,
+   9.22075
+  ],
+  [
+   10.693938,
+   11.130562
+  ],
+  [
+   11.738125,
+   12.339562
+  ],
+  [
+   13.562812,
+   14.183375
+  ],
+  [
+   15.952,
+   16.425687
+  ],
+  [
+   17.690938,
+   18.158375
+  ],
+  [
+   18.682,
+   19.095813
+  ],
+  [
+   20.801437,
+   21.390125
+  ],
+  [
+   22.469062,
+   22.882687
+  ],
+  [
+   23.983062,
+   24.68725
+  ],
+  [
+   25.837813,
+   26.246938
+  ],
+  [
+   27.995,
+   28.475625
+  ],
+  [
+   29.994438,
+   30.77825
+  ],
+  [
+   32.685125,
+   33.3205
+  ],
+  [
+   34.339375,
+   34.907625
+  ],
+  [
+   36.763688,
+   37.332437
+  ],
+  [
+   38.345625,
+   38.799062
+  ],
+  [
+   40.147688,
+   40.72125
+  ],
+  [
+   42.440812,
+   43.077063
+  ],
+  [
+   43.4835,
+   43.829625
+  ],
+  [
+   44.862875,
+   45.53525
+  ],
+  [
+   47.2305,
+   47.746938
+  ],
+  [
+   49.004688,
+   49.64525
+  ],
+  [
+   50.686563,
+   51.069563
+  ],
+  [
+   52.111063,
+   52.581938
+  ],
+  [
+   53.545563,
+   54.1525
+  ],
+  [
+   55.149938,
+   55.571375
+  ],
+  [
+   56.811062,
+   57.3815
+  ],
+  [
+   58.769375,
+   59.162063
+  ],
+  [
+   60.359313,
+   60.901438
+  ],
+  [
+   62.5325,
+   62.957375
+  ],
+  [
+   64.76775,
+   65.431938
+  ],
+  [
+   66.353688,
+   66.824813
+  ],
+  [
+   68.755,
+   69.172687
+  ],
+  [
+   70.499125,
+   71.029938
+  ],
+  [
+   71.516813,
+   71.842062
+  ],
+  [
+   73.600562,
+   74.10325
+  ],
+  [
+   75.228688,
+   75.626438
+  ],
+  [
+   77.303313,
+   77.707
+  ],
+  [
+   79.41,
+   79.756125
+  ],
+  [
+   80.5165,
+   81.331937
+  ],
+  [
+   82.553813,
+   83.119187
+  ],
+  [
+   84.668375,
+   85.083813
+  ],
+  [
+   87.74225,
+   88.380688
+  ],
+  [
+   89.648938,
+   90.256563
+  ],
+  [
+   91.069938,
+   91.454688
+  ]
+ ],
+ "onsets_moved": 64
+}

@@ -11,12 +11,13 @@ The video owns its sound files (DECISIONS.md); the style owns no sounds.
 ## 1. Start from a sound kit
 Each style has a worked example with a full, approved kit in `videos/_example-<name>/sfx/`: Soundza files, `manifest.json` with peaks, `index.ts` with gains, `SOUNDZA-LICENSE.txt`.
 - kinetic-editorial: `_example-dental-kinetic` (19 files; `index.ts` exports the gains `S`, the sound book is the `sound` object in its `film.ts`);
-- teal-noir: `_example-clinic-teal` (23 files; `index.ts` exports the whole sound book `SOUND`, gains as in style.md §11).
+- teal-noir: `_example-clinic-teal` (23 files; `index.ts` exports the whole sound book `SOUND`, gains as in style.md §11);
+- story-telling: `_example-clinic-story` (22 files; `index.ts` exports `SOUND`, typed `SoundBook`; the film's own sounds (flash, label, ✓ / ✗, ? !) are in its `GRAMMAR` block and are placed by the style; the story sounds are the `ACTIONS` list in the example's `shots.tsx`, `[role, word, seconds after]`).
 
 **Default:**
 1. Copy the example's `sfx/` folder of your style to `videos/<slug>/sfx/`.
 2. Fix the import path in `index.ts`: `../../../styles/…` stays the same depth.
-3. Wire the sound book: kinetic-editorial, copy the `sound` object from the example's `film.ts`; teal-noir, `import {SOUND} from './sfx'` and set `const sound = SOUND` (the template has both lines).
+3. Wire the sound book: kinetic-editorial, copy the `sound` object from the example's `film.ts`; teal-noir, `import {SOUND} from './sfx'` and set `const sound = SOUND` (the template has both lines); story-telling, `import {SOUND} from './sfx'` and `sound: SOUND` in `film` (both lines are in the template), then fill `ACTIONS` in `shots.tsx`, one entry where each picture acts. Its sound stems are the variants `sfx` and `vo`.
 
 Then replace only the sounds whose role doesn't fit this video, or that the user wants changed. Tell the user you started from the approved kit.
 

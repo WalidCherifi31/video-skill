@@ -3,7 +3,7 @@
 > Read this first in every new session, then `tracking/LOG.md` (history) and `DECISIONS.md` (agreed rules).
 > Update this file at the end of every work step: **Now**, **Next**, **Waiting on the user**.
 
-_Last updated: 2026-12-11 (lowpoly-diorama 0.8.0 approved; plugin 0.3.0 pushed)_
+_Last updated: 2026-12-13 (story-telling 0.3.0 approved without a second test; plugin 0.4.0 built, not committed)_
 
 ## Project in one line
 A reusable Remotion video system: pick a **style** and an orientation, give a **script and a voice-over**, and get an MP4 that follows the style. Right now we are running the **pilot** of the first style, `styles/pictogram-motion/`, on the dental-booking video `videos/2026-12-08-dental-booking/`. The Skill itself is built only after the pilot is approved.
@@ -39,7 +39,13 @@ User asked to copy the style of a reference video (17.9 s, English VO) and save 
 - **Second test approved** by the user (2026-12-08). Style → 0.7.0. All creation checks passed.
 - The pictogram-motion arc-caption changes are still waiting on the user's list of changes.
 
-## Now: style `lowpoly-diorama` 0.8.0 **approved** (2026-12-11); plugin 0.3.0 pushed (2a0d1a6)
+## Now: style `story-telling` 0.3.0 **approved** (2026-12-13, no second test: user's choice); plugin video-skill 0.4.0 built, not committed
+- **Pilot** `videos/2026-12-12-empty-chair/` (user's script + Kuwaiti VO, 91.45 s): timing done (`styles/story-telling/tools/timing-fine.py`), `storyboard.md` v1 **approved**, 27 shots. Vertical keyframes v04 rendered (`keyframes/v04/contact-sheet.png`; K1–K5 = 01, 07, 17, 19, 27): **sent back** (pictures do not follow the voice). User chose "Drop them all" → `storyboard-v2.md` **approved**. Keyframes v06: 8 shots, start + end (`keyframes/v06/review-sheet.png`), **approved**. Horizontal 01 / 27: `keyframes/h02/`, **approved**. Motion draft v01: `drafts/motion-v01-540p.mp4`, **approved** (2026-12-13). Sound draft v02: `drafts/sound-v02-540p.mp4`, **approved** (2026-12-13). Finals: `final/empty-chair-vertical-1080p.mp4` + `-horizontal-1080p.mp4`, **approved** (2026-12-13). Pilot film done.
+From a user reference reel (study copy `videos/_refs/story-telling/`, git-ignored). A sliced-open cartoon world (outlined 3D, street above, rooms below), told as a chain of problems and fixes: one clause = one shot, cut on «لكن / فـ / و»; one caption word at a time (Cairo 900), yellow label pills, ✓ / ✗ verdicts, drawn arrows, flash cuts, no music.
+- `styles/story-telling/style.md` + `references/` + look-test components. Look test: `videos/_checks/story-telling-spike/look-test-540p.mp4` (4 s, silent, our own neutral scene).
+- Film engine built (`components/StoryFilm.tsx`); eight shots built in full, the other 19 have only a camera. Horizontal layout written for 01 and 27. Not committed.
+
+## Earlier: style `lowpoly-diorama` 0.8.0 **approved** (2026-12-11); plugin 0.3.0 pushed (2a0d1a6)
 User sent an Instagram reel as the reference. Downloaded and analysed (44.8 s, vertical, Algerian Arabic VO + music bed): a **low-poly 3D diorama** (night street, lit shops, blocky people), one continuous story camera, word-built captions with meaning colours (yellow = default key word, coral = loss / problem, green = gain), notification cards, 2×2 split screen, radius dome, page-flip counter, glass shatter, white end card.
 - `styles/lowpoly-diorama/style.md` 0.1.0-draft + `references/` (frame sheets only) + spike components. Reel study copy: `videos/_refs/lowpoly-diorama/` (git-ignored). 3D proven: three.js via `@remotion/three` renders with `--gl=angle` (`videos/_checks/lowpoly-spike/keyframes/pair.png`). Caption face: Cairo 800.
 - New project dependencies: `three`, `@react-three/fiber`, `@remotion/three`, `@types/three` (the plugin must ship them before this style is approved).
@@ -104,12 +110,14 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - Stills: `videos/2026-12-08-dental-booking/keyframes/v04/` (`sheet-v.png`, `sheet-h.png`). Test clip (0–22 s, mastered): `drafts/v04-arc-test.mp4`. Sync check at 8 onsets: `drafts/v04-arc-sync-check.png`.
 
 ## Next
-- Plugin 0.3.0 is on GitHub: update the installed plugin (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`, restart) and refresh the video workspace (`setup-workspace.sh … --update`).
+- `story-telling`: commit + push plugin 0.4.0 (on the user's go-ahead), then update the installed plugin (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`).
+- Plugin 0.3.0 installed and the workspace `~/Desktop/Skill test` refreshed (2026-12-11). Next: the first real production video in `lowpoly-diorama` (the check a rebuild can't give: a new story).
 - Skill (phase 10) **built** (SKILL-PLAN.md → "Built"): generic engine (contract + generated registry; 30/30 stills identical), STYLE-SCHEMA.md + check, specs → scenes tool, make-video skill, plugin build + marketplace (validated), end-to-end test from a fresh workspace (3-scene video to a mastered 1080p final). Git: pushed to the private repo https://github.com/WalidCherifi31/video-skill (2026-12-09). A plugin release = bump `skill/plugin.json` version, `node tools/build-plugin.mjs`, commit, push.
 - After approval: render + master full draft v04; then write the remaining rebuild gaps into style.md; then the Skill build.
 
 ## Waiting on the user
-- **Plugin 0.3.0:** update the installed plugin and workspace when convenient (or ask me to).
+- **`story-telling`:** go-ahead to commit and push story-telling 0.3.0 + plugin 0.4.0. Other open choices: style.md §14.
+- **Plugin 0.3.0:** restart Claude Code once so the updated make-video skill loads.
 - Nothing for teal-noir: approved and shipped.
 - **kinetic-editorial 0.8.0 SFX −65 %**: listen to a draft with the quieter SFX (quiet roles like `count.tick` or a ring under speech may now be hard to hear). Plugin 0.1.2 is pushed.
 - **kinetic-editorial 0.7.2 direction fix**: approve the new Arabic anchoring (every scene with a head / foot moved to the right margin) and the LTR check stills; then `text_directions` gets `ltr` (the fix itself is already pushed). Next refactor items: the user's list.
@@ -123,6 +131,7 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - Disk: freed (50 GB). `node_modules` had been removed with the cleanup; reinstalled with `npm ci` from the lockfile (2026-12-08).
 
 ## Where things are
+- New style draft: `styles/story-telling/style.md` (+ `references/`); look test `videos/_checks/story-telling-spike/`
 - New style draft: `styles/lowpoly-diorama/style.md` (+ `references/`); 3D spike `videos/_checks/lowpoly-spike/`
 - System rules: `DECISIONS.md` · Style: `styles/pictogram-motion/style.md` (version and changelog inside)
 - Video: `videos/2026-12-08-dental-booking/` (`film.ts`, `storyboard.md`, `timing/`, `keyframes/`, `drafts/`, `sfx/`)

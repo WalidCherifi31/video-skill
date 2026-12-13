@@ -2,7 +2,7 @@
 
 All commands run from the workspace. Every render tool registers the videos first (`tools/register.mjs`). A composition id is `<FilmId>-<format>`; `node tools/new-video.mjs` printed it, and `VIDEO.md` lists it.
 
-**3D styles** (front matter `render_gl: angle`, e.g. lowpoly-diorama): add `--gl=angle` to every `npx remotion render`, and run stills as `GL=angle node tools/render-keyframes.mjs …`. A 3D frame renders slower (≈ 1–2 s a frame at 1080p).
+**3D styles** (front matter `render_gl: angle`: lowpoly-diorama, story-telling): add `--gl=angle` to every `npx remotion render`, and run stills as `GL=angle node tools/render-keyframes.mjs …`. A 3D frame renders slower (≈ 1–2 s a frame at 1080p).
 
 ## Stills (stage 4)
 ```
@@ -10,6 +10,7 @@ L=$(node styles/<style>/tools/scene-frames.mjs videos/<slug>)      # "S01:66 S02
 node tools/render-keyframes.mjs <Composition> videos/<slug>/keyframes $L
 python3 tools/contact-sheet.py videos/<slug>/keyframes/contact-sheet.png 6 videos/<slug>/keyframes/S*.png
 ```
+`story-telling`: `L=$(node styles/story-telling/tools/shot-frames.mjs videos/<slug>)` gives each shot's start and end (`01a:6 01b:89 …`); render them with `GL=angle`, and look at both ends of every shot: the start shows what the first word names, the end what the last action leaves. In zsh, pass the list as `${=L}`.
 In zsh, write the list as `${=L}`.
 
 To re-render only some scenes, pass just those `name:frame` pairs.

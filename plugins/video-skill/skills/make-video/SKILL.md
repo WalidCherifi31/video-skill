@@ -1,6 +1,6 @@
 ---
 name: make-video
-description: Makes a short promo or explainer video (MP4) in one of the approved Remotion styles of the video-skill library, from a script and a voice-over, with the user's approval at each stage (storyboard, keyframes, motion, sound, final). Use when the user asks for a video, reel, short, TikTok or promo in a named style (e.g. kinetic-editorial, teal-noir), wants to turn a script + voice-over into a video, or asks which video styles there are.
+description: Makes a short promo or explainer video (MP4) in one of the approved Remotion styles of the video-skill library, from a script and a voice-over, with the user's approval at each stage (storyboard, keyframes, motion, sound, final). Use when the user asks for a video, reel, short, TikTok or promo in a named style (e.g. kinetic-editorial, teal-noir, lowpoly-diorama, story-telling), wants to turn a script + voice-over into a video, or asks which video styles there are.
 argument-hint: "[style] [vertical|horizontal]"
 ---
 
@@ -19,6 +19,7 @@ Read the detail files when you reach their stage: [storyboard.md](storyboard.md)
 - **Approval gates.** After each stage, show the result (send the files) and stop. Ask for approval in one short question. A "yes" approves only that stage.
 - **The style decides, not you.** Read the style's `style.md` in full before the storyboard. Its rules (layout, type, colour, objects, motion, sound) are not negotiable. When it is silent, choose the simplest option and say so.
 - **The storyboard's scene specs are the contract.** The film is generated from them (`tools/specs.mjs`), never typed by hand. Every correction goes into the specs and is regenerated.
+- **Exception: `story-telling` has no spec tool.** Its approved storyboard table is the contract and the pictures are written by hand in `videos/<slug>/shots.tsx`, modelled on `videos/_example-clinic-story/shots.tsx` (style.md §15 "How a video is built"). Every correction goes into the table first, then into `shots.tsx`.
 - **No AI-generated images.** Objects come from the style's code library. Icons8 is allowed only where the style allows it (style.md §6). If the style needs an asset that can't be built, ask the user for it.
 - **Text = the script.** On-screen words are the script's words, timed to the voice-over. Never rewrite the user's script; if something looks wrong in it, ask.
 - **Keep `videos/<slug>/VIDEO.md` current:** tick each stage and add a dated log line for every approval or change.
@@ -55,6 +56,7 @@ It prints the folder (`videos/<date>-<slug>`) and the composition id. Everything
 
 ## Stage 2: timing
 `bash tools/timing.sh videos/<slug> <lang>` (`ar`, `en`, …). It prints every word with its index and onset.
+- `story-telling` (one caption word at a time) also needs the fine pass: `python3 styles/story-telling/tools/timing-fine.py videos/<slug> <lang>` (style.md §9).
 - Check the word count against the script.
 - Check that the last onset sits near the end of the VO.
 - If a word is clearly misplaced, say so; don't hide it.
@@ -66,6 +68,8 @@ Follow [storyboard.md](storyboard.md):
 1. Write `videos/<slug>/storyboard.md`: the scene table and the `## Scene specs` block in the style's §15 grammar, filled from the style's §5b rules.
 2. Run the style's spec tool: `node styles/<style>/tools/specs.mjs videos/<slug>`.
 3. Fix every error it reports.
+
+`story-telling`: write the table and the world plan (style.md §15), every picture taken from its own line (§5b voice first); no spec block or tool. The shots are written in `shots.tsx` after approval, at the keyframe stage.
 
 Show the user the table and say how many scenes there are and how long the film runs. Stop for approval.
 

@@ -19,6 +19,7 @@ const EXAMPLES = [
 	{name: 'dental-kinetic', from: 'videos/2026-12-08-dental-booking-kinetic', vo: 'Voice Over.mp3', brands: ['dental-n']},
 	{name: 'clinic-teal', from: 'videos/2026-12-09-clinic-cinematic-site', brands: ['dental-clinic']},
 	{name: 'clinic-lowpoly', from: 'videos/2026-12-10-clinic-night-message', brands: ['dental-clinic']},
+	{name: 'clinic-story', from: 'videos/2026-12-12-empty-chair', brands: [], skip: ['storyboard.md', 'voice-vs-picture.html', 'voice-vs-picture.png', 'render-keys.sh', 'render-wide.sh']},
 ];
 const ENGINE = ['src/index.ts', 'src/Root.tsx', 'src/contract.ts', 'src/assets.d.ts', 'package.json', 'package-lock.json', 'remotion.config.ts', 'tsconfig.json', 'STYLE-SCHEMA.md'];
 const TOOLS = ['align.py', 'refine_onsets.py', 'captions.py', 'sfx_peaks.py', 'master.py', 'contact-sheet.py', 'timing.sh', 'render-keyframes.mjs', 'register.mjs', 'check-style.mjs', 'new-video.mjs'];
@@ -51,7 +52,7 @@ cp('STYLE-SCHEMA.md', 'STYLE-SCHEMA.md');
 // 3. worked examples (renders, generated stills and backups stay out)
 for (const EXAMPLE of EXAMPLES) {
 	const ex = path.join('examples', EXAMPLE.name);
-	cp(EXAMPLE.from, ex, (r) => !/^(drafts|keyframes|final|archive)/.test(r) && !r.endsWith('.mp4') && !r.endsWith('.bak'));
+	cp(EXAMPLE.from, ex, (r) => !/^(drafts|keyframes|final|archive)/.test(r) && !r.endsWith('.mp4') && !r.endsWith('.bak') && !(EXAMPLE.skip ?? []).includes(r));
 	const filmPath = path.join(out, ex, 'film.ts');
 	if (EXAMPLE.vo) {
 		fs.copyFileSync(path.join(root, EXAMPLE.vo), path.join(out, ex, 'vo.mp3'));
