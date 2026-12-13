@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Style | `story-telling` 0.2.7-draft (NOT approved: this video is its pilot) |
+| Style | `story-telling` 0.3.0 (approved 2026-12-13 on this pilot) |
 | Format | vertical first (5 vertical keyframes, then 2 horizontal) · rtl · 30 fps |
 | Brand | `brands/dental-clinic/` by default: the script names no brand, but its offer matches the last Dental Clinic video (see storyboard, question 2) |
 | Inputs | `Script.md` (user, 2026-12-12), `vo.mp3` (Kuwaiti Arabic, 91.45 s; copied from the user's Downloads) |
@@ -26,3 +26,4 @@
 - 2026-12-12: horizontal keyframes approved. The other 19 shots drawn, motion draft v01 (vertical, 540p, voice only, −14 LUFS). Word times: 3 short words (ثاني, صج twice) moved 0.05–0.11 s later, onto their sound. First render corrected before showing: website in 22 no longer on screen before its word, label on the other clinic in 12, dots in the empty speech bubble in 06, no action starts before its word. Horizontal layouts of the other 25 shots are not written yet.
 - 2026-12-13: motion approved. Sound draft v02: 22 sounds in `sfx/` (19 reused from approved kits, 3 new from Soundza: book drop, terminal beep, phone on wood; 5 of the reused are AI-made on Soundza). 52 story cues in `shots.tsx` `ACTIONS`, grammar cues found by the style. Effects about 12 LU under the voice; two levels fixed before showing: the rise thump played at 1.0 instead of 0.3, and the files landing in 03 (0.6 → 0.33) covered «شغل». Final −14.0 LUFS, −1.5 dBTP.
 - 2026-12-13: sound approved. Finals at 1080p, vertical + horizontal, both −14.0 LUFS / −1.5 dBTP, 91.47 s. Horizontal: 01 and 27 keep their own layouts (h02, approved); the other 25 shots are boxed (style §2), checked on a still per shot (`keyframes/h03/`). Caption fix on the way: boxed shots had lost their caption.
+- 2026-12-13: finals approved; no second test (user's choice). The style is approved on this pilot, which ships in plugin 0.4.0 as `examples/clinic-story`.

@@ -12,6 +12,8 @@ Read first:
 
 **story-telling** (3D, voice first): one row per spoken clause, the biggest thing in frame is what that clause says, on its word; labels use only words spoken in that shot; at most one ✓ / ✗ per shot. Table and world plan as in its style.md §15; no JSON spec block (no spec tool). Model: `videos/_example-clinic-story/storyboard-v2.md`.
 
+**cozy-toon** (2D cartoon, SVG): one row per beat; the hero is cast per video from the script and the voice (§6); every face change, action and symbol lands on the word that names it; symbols are generic (no real app logos). Model: `videos/_example-clinic-toon/storyboard.md`.
+
 **3D styles (lowpoly-diorama):** the unit is a **shot** in a 3D set, not a scene on a ground. Instead of a hero object and type roles, a shot has a set (street / home), a camera from the style's presets (§10), a cast (people, walk paths), props and cards, each acting on a word. The table columns and the JSON spec grammar are in the style's §15; copy the worked example's block (`videos/_example-clinic-lowpoly/storyboard.md`) as the model. Sections 2–3 below describe the 2D styles; for 3D read them together with §15. Colours are `coral`, `green`, `white` or a hex value (no `tokens.ts`); word references are `"w38"`, `"w38+0.45"`, `"w38.end"`.
 
 ## 2. The table

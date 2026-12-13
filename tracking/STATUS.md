@@ -3,7 +3,7 @@
 > Read this first in every new session, then `tracking/LOG.md` (history) and `DECISIONS.md` (agreed rules).
 > Update this file at the end of every work step: **Now**, **Next**, **Waiting on the user**.
 
-_Last updated: 2026-12-13 (story-telling 0.3.0 approved without a second test; plugin 0.4.0 committed 72e3234 and pushed)_
+_Last updated: 2026-12-13 (`cozy-toon` 0.6.0 approved, no second test; plugin video-skill 0.5.0 built and committed, not pushed)_
 
 ## Project in one line
 A reusable Remotion video system: pick a **style** and an orientation, give a **script and a voice-over**, and get an MP4 that follows the style. Right now we are running the **pilot** of the first style, `styles/pictogram-motion/`, on the dental-booking video `videos/2026-12-08-dental-booking/`. The Skill itself is built only after the pilot is approved.
@@ -39,7 +39,24 @@ User asked to copy the style of a reference video (17.9 s, English VO) and save 
 - **Second test approved** by the user (2026-12-08). Style → 0.7.0. All creation checks passed.
 - The pictogram-motion arc-caption changes are still waiting on the user's list of changes.
 
-## Now: style `story-telling` 0.3.0 **approved** (2026-12-13, no second test: user's choice); plugin video-skill 0.4.0 committed (72e3234) and pushed
+## Now: style `cozy-toon` 0.6.0 **approved** (2026-12-13, no second test: user's choice); plugin video-skill 0.5.0 committed, not pushed
+- Plugin 0.5.0 ships `cozy-toon` (templates, `tools/shot-frames.mjs`) and the example `examples/clinic-toon` (the pilot «راتب شهر واحد»); make-video guide covers cozy-toon. Built with `node tools/build-plugin.mjs`; committed locally, **not pushed** (waiting on the user).
+User sent `Video 01.mp4` (20.0 s, 720×1280, 24 fps) and asked for a new style. Analysed: frames every 0.5 s and 0.25 s, every frame round the 4 shot changes, colours sampled, sizes measured, audio level + spectrogram.
+- Look: one ball-headed cartoon character (stick limbs, charcoal outfit) in a warm beige room (sofa, table, bookshelf, wall clock, light beam). A mood arc told by the face and floating symbols: calm → pile-up (alert / chat bubbles orbiting the head, sweat, vibration) → shock → turn (phone down, stands, sleeves up, clock spins) → action (✓ / trophy bubbles) → care (drinks water) → proud. Transitions: one dissolve, one run-through, two hard cuts.
+- **No voice-over** in the reference (Whisper output was invented; spectrogram shows SFX + a quiet tonal bed). Captions (§5) are designed, not measured.
+- The reference art is **AI-generated** painterly 2D: the style is a code-drawn SVG reconstruction (DECISIONS #7); a look test must show the gap.
+- `styles/cozy-toon/style.md` (0.1.0-draft, all sections) + `references/` (frame sheets). Study copy `videos/_refs/cozy-toon/` (git-ignored). Not committed.
+- Sound settled (user): **voice-over + SFX, no music** (style 0.1.1-draft).
+- **Look test built** (code only, SVG): `videos/_checks/cozy-toon-spike/look-test-540p.mp4` (5 s, silent: calm → bubbles orbit + buzz + clock spin → shock → cut → proud with good symbols, sample Arabic phrase stickers), stills `keyframes/calm|pileup|shock|proud.png`, `keyframes/sheet.png`, side by side with the reference `keyframes/compare-reference.png`, `keyframes/clip-strip.png`. `check-style` passes; typecheck clean.
+- **Look approved** (user, 2026-12-13). Name kept `cozy-toon`. Captions = the **story-telling caption** (every word, one at a time, white Cairo 900 + ink outline; sticker dropped; look test re-rendered, `keyframes/captions.png`). The hero is **cast per video** from the script and the voice-over.
+- **Pilot** `videos/2026-12-13-one-month-salary/` (user's script + Kuwaiti female VO, 87.41 s): timing done (coarse + story-telling fine pass, 168 words; «٧٥٠» / «دينار» fixed by hand). `storyboard.md` v1: 19 shots, cast = off-screen female narrator, DR (clinic owner, hero), PT (patient), DR2 (employee doctor); two places (clinic, PT's home) joined by dissolves; K1–K5 = 01, 04, 09, 12, 15. Storyboard **approved as proposed** (no dishdasha, two places OK, no end card).
+- Film engine `ToonFilm.tsx`, `Person` + outfits, `ClinicRoom`, cards and new symbols built. `shots.tsx`: 01, 04, 09, 12, 15 in full, the rest place + camera + cast. **Keyframes v02** `keyframes/v02/sheet.png` (K1 01, K2 04, K3 09, K4a/b 12, K5 15): **approved**.
+- Horizontal layout (boxed, × 0.62, rooms widened); shot 19 built. `keyframes/h01/horizontal-sheet.png` (H1 = 01, H5 = 19): **approved**.
+- All 19 shots built; approved keyframes diffed unchanged (`keyframes/regress/`). **Motion draft v01** `drafts/motion-v01-540p.mp4` (vertical, 540p, voice only, no SFX): **approved**.
+- **Sound draft v01** `drafts/sound-v01-540p.mp4` (voice + 119 SFX, no music, −14 LUFS; SFX ≈ 13.5 dB under the voice): **approved**.
+- **Finals** `final/one-month-salary-vertical-1080p.mp4` + `-horizontal-1080p.mp4` (−14 LUFS): **approved**.
+
+## Earlier: style `story-telling` 0.3.0 **approved** (2026-12-13, no second test: user's choice); plugin video-skill 0.4.0 committed (72e3234) and pushed
 - **Pilot** `videos/2026-12-12-empty-chair/` (user's script + Kuwaiti VO, 91.45 s): timing done (`styles/story-telling/tools/timing-fine.py`), `storyboard.md` v1 **approved**, 27 shots. Vertical keyframes v04 rendered (`keyframes/v04/contact-sheet.png`; K1–K5 = 01, 07, 17, 19, 27): **sent back** (pictures do not follow the voice). User chose "Drop them all" → `storyboard-v2.md` **approved**. Keyframes v06: 8 shots, start + end (`keyframes/v06/review-sheet.png`), **approved**. Horizontal 01 / 27: `keyframes/h02/`, **approved**. Motion draft v01: `drafts/motion-v01-540p.mp4`, **approved** (2026-12-13). Sound draft v02: `drafts/sound-v02-540p.mp4`, **approved** (2026-12-13). Finals: `final/empty-chair-vertical-1080p.mp4` + `-horizontal-1080p.mp4`, **approved** (2026-12-13). Pilot film done.
 From a user reference reel (study copy `videos/_refs/story-telling/`, git-ignored). A sliced-open cartoon world (outlined 3D, street above, rooms below), told as a chain of problems and fixes: one clause = one shot, cut on «لكن / فـ / و»; one caption word at a time (Cairo 900), yellow label pills, ✓ / ✗ verdicts, drawn arrows, flash cuts, no music.
 - `styles/story-telling/style.md` + `references/` + look-test components. Look test: `videos/_checks/story-telling-spike/look-test-540p.mp4` (4 s, silent, our own neutral scene).
@@ -110,12 +127,14 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - Stills: `videos/2026-12-08-dental-booking/keyframes/v04/` (`sheet-v.png`, `sheet-h.png`). Test clip (0–22 s, mastered): `drafts/v04-arc-test.mp4`. Sync check at 8 onsets: `drafts/v04-arc-sync-check.png`.
 
 ## Next
+- `cozy-toon`: push plugin 0.5.0 when the user says so, then update the installed plugin (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`, restart Claude Code). The first production video in cozy-toon is the real second test.
 - `story-telling`: update the installed plugin (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`).
 - Plugin 0.3.0 installed and the workspace `~/Desktop/Skill test` refreshed (2026-12-11). Next: the first real production video in `lowpoly-diorama` (the check a rebuild can't give: a new story).
 - Skill (phase 10) **built** (SKILL-PLAN.md → "Built"): generic engine (contract + generated registry; 30/30 stills identical), STYLE-SCHEMA.md + check, specs → scenes tool, make-video skill, plugin build + marketplace (validated), end-to-end test from a fresh workspace (3-scene video to a mastered 1080p final). Git: pushed to the private repo https://github.com/WalidCherifi31/video-skill (2026-12-09). A plugin release = bump `skill/plugin.json` version, `node tools/build-plugin.mjs`, commit, push.
 - After approval: render + master full draft v04; then write the remaining rebuild gaps into style.md; then the Skill build.
 
 ## Waiting on the user
+- **`cozy-toon`:** say whether to push plugin 0.5.0 to the private repo.
 - **`story-telling`:** update the installed plugin to 0.4.0 (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`, restart Claude Code). Other open choices: style.md §14.
 - **Plugin 0.3.0:** restart Claude Code once so the updated make-video skill loads.
 - Nothing for teal-noir: approved and shipped.
@@ -131,6 +150,7 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - Disk: freed (50 GB). `node_modules` had been removed with the cleanup; reinstalled with `npm ci` from the lockfile (2026-12-08).
 
 ## Where things are
+- Approved style: `styles/cozy-toon/style.md` 0.6.0 (+ `references/`); pilot `videos/2026-12-13-one-month-salary/`; study copy `videos/_refs/cozy-toon/`
 - New style draft: `styles/story-telling/style.md` (+ `references/`); look test `videos/_checks/story-telling-spike/`
 - New style draft: `styles/lowpoly-diorama/style.md` (+ `references/`); 3D spike `videos/_checks/lowpoly-spike/`
 - System rules: `DECISIONS.md` · Style: `styles/pictogram-motion/style.md` (version and changelog inside)

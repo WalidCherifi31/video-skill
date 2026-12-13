@@ -2,6 +2,58 @@
 
 Each entry: date · what changed · where · outcome / approval.
 
+## 2026-12-13: cozy-toon 0.6.0 approved; plugin video-skill 0.5.0
+- User: "Skip, approve style" (no second-VO test, as for story-telling; DECISIONS.md).
+- Style 0.6.0 approved on its pilot «راتب شهر واحد»; `templates/film.ts` + `templates/shots.tsx` (checked by scaffolding a throwaway video and typechecking it), `tools/shot-frames.mjs`; §14 closed, §15 says how a video is built.
+- Plugin 0.5.0: ships cozy-toon and `examples/clinic-toon`; make-video SKILL, storyboard, sound and render guides cover cozy-toon. Committed, not pushed.
+
+## 2026-12-13: cozy-toon pilot: finals approved
+- User: "Approve finals". Style → 0.5.2-draft. Next: second-VO test or skip (user's choice). Nothing committed.
+
+## 2026-12-13: cozy-toon pilot: sound approved, finals
+- User: "Approve sound".
+- Finals rendered: vertical and horizontal 1080p, mastered −14.0 LUFS / −1.5 dBTP. Style → 0.5.1-draft. Waiting on approval. Nothing committed.
+
+## 2026-12-13: cozy-toon pilot: motion approved, sound draft v01
+- User: "Approve motion".
+- `styles/cozy-toon/components/sfx.ts` (style places pops, cards, ✓, strikes, poofs, dissolves by reading the drawing); video `sfx/` (20 Soundza sounds, 2 new) + `ACTIONS` (taps, typing, ticks, whooshes, zip, shimmer). 119 cues; SFX ≈ 13.5 dB under the voice; master −14 LUFS. Style → 0.5.0-draft. Waiting on approval. Nothing committed.
+
+## 2026-12-13: cozy-toon pilot: horizontal approved, motion draft v01
+- User: "Approve horizontal" (H1 / H5).
+- The other 13 shots built from the storyboard; elbow fix for close-held poses, pose `us`, `photo` icon redrawn (read as an app logo). Approved keyframes re-rendered and pixel-diffed: unchanged (K2 after restoring the sofa curve). Style → 0.4.0-draft.
+- Motion draft v01 rendered (540p, voice only). Waiting on approval. Nothing committed.
+
+## 2026-12-13: cozy-toon pilot: vertical keyframes approved, horizontal H1 / H5
+- User: "Approve keyframes" (K1–K5 v02).
+- Horizontal = boxed (`BOX` 0.62, as story-telling); clinic and home widened to both sides; shot 19 built. `keyframes/h01/` (H1 = 01, H5 = 19). Style → 0.3.1-draft. Waiting on approval. Nothing committed.
+
+## 2026-12-13: cozy-toon pilot: storyboard approved, keyframes K1–K5
+- User: "Approve as proposed" (storyboard v1: cast as written, two places with dissolves, no end card).
+- Built: `ToonFilm.tsx` (engine), `Person` + `OUTFITS` + IK poses, `ClinicRoom`, `cards.tsx`, new symbols; pilot `shots.tsx` + `film.ts`. Style → 0.3.0-draft (§8 place change = dissolve, §12, §13).
+- Keyframes v01 → 5 fixes → v02 (`videos/2026-12-13-one-month-salary/keyframes/v02/`). Waiting on approval. Nothing committed.
+
+## 2026-12-13: cozy-toon pilot «راتب شهر واحد»: timing + storyboard v1
+- User sent the pilot: their script (pasted) + VO (`kuwaiti-2-…mp3`, 87.41 s). Folder `videos/2026-12-13-one-month-salary/` (Script.md, vo.mp3, VIDEO.md).
+- Timing: `tools/timing.sh` + `styles/story-telling/tools/timing-fine.py`: 168 words; «٧٥٠» started in a pause → moved to 62.11 s, «دينار» to 63.03 s (measured on the voice). Voice ≈ 239 Hz (female).
+- `storyboard.md` v1: 19 shots cut on the clause pauses, cast + places + mood arc, K1–K5 = 01, 04, 09, 12, 15. Style → 0.2.1-draft (§9 fine timing, §14 pilot settled, two places open). Waiting on approval. Nothing committed.
+
+## 2026-12-13: cozy-toon look approved; name, captions, hero settled
+- User: "keep it cozy tone", captions "use it as storytelling, so all the captions should be showing", "the character should be adapting to the voiceover and the script", "approve the look".
+- Style → **0.2.0-draft**: §4/§5 the story-telling caption (`Caption.tsx`: `captionTrack`, `WordCaption`; sticker removed); §6/§7 hero cast per video, talking only when the VO is the hero; §14 settled 1, 2, 3, 5; §15 storyboard names the cast. DECISIONS.md updated.
+- Look test re-rendered with the new captions (`videos/_checks/cozy-toon-spike/look-test-540p.mp4`, `keyframes/captions.png`). Nothing committed.
+
+## 2026-12-13: cozy-toon look test built; sound settled
+- User: "for the sound will be sound effect plus the voice over lets build the look test". Sound = **VO + SFX, no music** (style 0.1.1-draft §11, §14).
+- Built in code: `styles/cozy-toon/index.tsx`, `components/` (palette, Hero rig with face parts, Room side + front, symbols, Sticker caption, Cairo fonts, LookTest). Look-test video `videos/_checks/cozy-toon-spike/` (`CozySpike-vertical`).
+- Two fixing passes against the reference: body proportions and straight-segment joints; bigger eyes, brows and mouth; dark phone back with the glow on the face.
+- Output: `look-test-540p.mp4` (5 s, silent), stills + `keyframes/sheet.png`, `keyframes/compare-reference.png`, `keyframes/clip-strip.png`. `check-style` passes. Waiting on approval. Nothing committed.
+
+## 2026-12-13: new style `cozy-toon` 0.1.0-draft from the user's reference video
+- User: "please create a new style based on this video attached" (`Video 01.mp4`, 20 s, no voice-over).
+- Analysis: frame sheets every 0.5 s / 0.25 s, all frames round the dissolve (9.8 s), run-through (15.4–15.75 s) and cuts (17.08, 18.42 s); palette sampled; head sizes measured; audio = SFX + quiet tonal bed, −15.2 LUFS, silences at the two cuts.
+- Wrote `styles/cozy-toon/style.md` 0.1.0-draft (all 15 sections) + `references/` (5 sheets). Study copy `videos/_refs/cozy-toon/` (git-ignored). DECISIONS.md: sixth style started; AI-painted reference rebuilt in code; captions designed since the reference has none.
+- Waiting on the user: name, captions, sound, look test. Nothing committed.
+
 ## 2026-12-13: story-telling 0.3.0 approved without a second test; plugin video-skill 0.4.0 built
 - User: "don't make a second test finish the style as it is". Decision in DECISIONS.md (what stays unproven: a rebuild from the rules, a second script).
 - Style `story-telling` **0.3.0 approved**: `templates/film.ts` + `templates/shots.tsx` (`tools/new-video.mjs` now copies every template file), `tools/shot-frames.mjs` (stills per shot), §15 "How a video is built" (no spec tool: the storyboard table is the contract, `shots.tsx` by hand), §14 settled. Template smoke test: scaffold → typecheck → still, then removed.

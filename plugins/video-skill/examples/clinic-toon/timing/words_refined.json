@@ -1,0 +1,1488 @@
+{
+ "words": [
+  {
+   "word": "دكتور،",
+   "line": 1,
+   "start": 0.11,
+   "end": 0.608,
+   "matched": true
+  },
+  {
+   "word": "عندك",
+   "line": 1,
+   "start": 1.102,
+   "end": 0.608,
+   "matched": true,
+   "start_whisper": 0.66
+  },
+  {
+   "word": "دكتور",
+   "line": 1,
+   "start": 1.102,
+   "end": 1.59,
+   "matched": true,
+   "start_whisper": 1.1
+  },
+  {
+   "word": "يشتغل",
+   "line": 1,
+   "start": 1.59,
+   "end": 1.99,
+   "matched": true
+  },
+  {
+   "word": "بعيادتك",
+   "line": 1,
+   "start": 1.99,
+   "end": 2.69,
+   "matched": true
+  },
+  {
+   "word": "وتدفع",
+   "line": 1,
+   "start": 2.69,
+   "end": 3.2,
+   "matched": true
+  },
+  {
+   "word": "له",
+   "line": 1,
+   "start": 3.2,
+   "end": 3.28,
+   "matched": true
+  },
+  {
+   "word": "راتب",
+   "line": 1,
+   "start": 3.28,
+   "end": 3.67,
+   "matched": true
+  },
+  {
+   "word": "كل",
+   "line": 1,
+   "start": 3.67,
+   "end": 3.85,
+   "matched": true
+  },
+  {
+   "word": "شهر…",
+   "line": 1,
+   "start": 3.85,
+   "end": 4.314,
+   "matched": true
+  },
+  {
+   "word": "صح؟",
+   "line": 1,
+   "start": 4.692,
+   "end": 5.0,
+   "matched": true,
+   "start_whisper": 4.67
+  },
+  {
+   "word": "راتب",
+   "line": 3,
+   "start": 5.6,
+   "end": 5.65,
+   "matched": true
+  },
+  {
+   "word": "شهر",
+   "line": 3,
+   "start": 5.65,
+   "end": 5.95,
+   "matched": true
+  },
+  {
+   "word": "واحد",
+   "line": 3,
+   "start": 5.95,
+   "end": 6.41,
+   "matched": true
+  },
+  {
+   "word": "بس",
+   "line": 3,
+   "start": 6.41,
+   "end": 6.7,
+   "matched": true
+  },
+  {
+   "word": "منه…",
+   "line": 3,
+   "start": 6.7,
+   "end": 7.08,
+   "matched": true
+  },
+  {
+   "word": "يقدر",
+   "line": 3,
+   "start": 7.08,
+   "end": 7.403,
+   "matched": true
+  },
+  {
+   "word": "يغيّر",
+   "line": 3,
+   "start": 7.859,
+   "end": 8.12,
+   "matched": true,
+   "start_whisper": 7.6
+  },
+  {
+   "word": "شكل",
+   "line": 3,
+   "start": 8.12,
+   "end": 8.51,
+   "matched": true
+  },
+  {
+   "word": "عيادتك",
+   "line": 3,
+   "start": 8.51,
+   "end": 9.3,
+   "matched": true
+  },
+  {
+   "word": "كلها.",
+   "line": 3,
+   "start": 9.3,
+   "end": 9.937,
+   "matched": true
+  },
+  {
+   "word": "خلني",
+   "line": 5,
+   "start": 10.489,
+   "end": 9.937,
+   "matched": true,
+   "start_whisper": 9.94
+  },
+  {
+   "word": "أقولك",
+   "line": 5,
+   "start": 10.489,
+   "end": 10.96,
+   "matched": true,
+   "start_whisper": 10.39
+  },
+  {
+   "word": "شلون.",
+   "line": 5,
+   "start": 11.07,
+   "end": 11.574,
+   "matched": true
+  },
+  {
+   "word": "اليوم",
+   "line": 7,
+   "start": 12.201,
+   "end": 12.21,
+   "matched": true,
+   "start_whisper": 11.68
+  },
+  {
+   "word": "في",
+   "line": 7,
+   "start": 12.21,
+   "end": 12.42,
+   "matched": true
+  },
+  {
+   "word": "مريض",
+   "line": 7,
+   "start": 12.42,
+   "end": 12.83,
+   "matched": true
+  },
+  {
+   "word": "يبي",
+   "line": 7,
+   "start": 12.83,
+   "end": 13.14,
+   "matched": true
+  },
+  {
+   "word": "يسوي",
+   "line": 7,
+   "start": 13.14,
+   "end": 13.61,
+   "matched": true
+  },
+  {
+   "word": "تقويم.",
+   "line": 7,
+   "start": 13.61,
+   "end": 14.18,
+   "matched": true
+  },
+  {
+   "word": "أول",
+   "line": 7,
+   "start": 14.756,
+   "end": 14.186,
+   "matched": true,
+   "start_whisper": 14.18
+  },
+  {
+   "word": "شي",
+   "line": 7,
+   "start": 14.756,
+   "end": 14.76,
+   "matched": true,
+   "start_whisper": 14.61
+  },
+  {
+   "word": "سواه؟",
+   "line": 7,
+   "start": 14.76,
+   "end": 15.59,
+   "matched": true
+  },
+  {
+   "word": "راح",
+   "line": 7,
+   "start": 15.59,
+   "end": 15.737,
+   "matched": true
+  },
+  {
+   "word": "يدور",
+   "line": 7,
+   "start": 16.215,
+   "end": 16.61,
+   "matched": true,
+   "start_whisper": 16.04
+  },
+  {
+   "word": "بقوقل.",
+   "line": 7,
+   "start": 16.61,
+   "end": 17.405,
+   "matched": true
+  },
+  {
+   "word": "وشنو",
+   "line": 9,
+   "start": 17.909,
+   "end": 18.21,
+   "matched": true,
+   "start_whisper": 17.56
+  },
+  {
+   "word": "لقى",
+   "line": 9,
+   "start": 18.21,
+   "end": 18.919,
+   "matched": true
+  },
+  {
+   "word": "عنك؟",
+   "line": 9,
+   "start": 19.47,
+   "end": 18.919,
+   "matched": true,
+   "start_whisper": 18.92
+  },
+  {
+   "word": "ولا",
+   "line": 9,
+   "start": 19.47,
+   "end": 19.78,
+   "matched": true,
+   "start_whisper": 19.44
+  },
+  {
+   "word": "شي.",
+   "line": 9,
+   "start": 19.78,
+   "end": 20.067,
+   "matched": true
+  },
+  {
+   "word": "لأن",
+   "line": 11,
+   "start": 20.59,
+   "end": 20.067,
+   "matched": true,
+   "start_whisper": 20.11
+  },
+  {
+   "word": "عيادتك",
+   "line": 11,
+   "start": 20.59,
+   "end": 21.03,
+   "matched": true,
+   "start_whisper": 20.52
+  },
+  {
+   "word": "موجودة",
+   "line": 11,
+   "start": 21.03,
+   "end": 21.62,
+   "matched": true
+  },
+  {
+   "word": "بس",
+   "line": 11,
+   "start": 21.62,
+   "end": 21.82,
+   "matched": true
+  },
+  {
+   "word": "على",
+   "line": 11,
+   "start": 21.82,
+   "end": 22.13,
+   "matched": true
+  },
+  {
+   "word": "الإنستقرام…",
+   "line": 11,
+   "start": 22.13,
+   "end": 23.208,
+   "matched": true
+  },
+  {
+   "word": "والناس",
+   "line": 11,
+   "start": 23.577,
+   "end": 24.06,
+   "matched": true,
+   "start_whisper": 23.29
+  },
+  {
+   "word": "تدور",
+   "line": 11,
+   "start": 24.06,
+   "end": 24.4,
+   "matched": true
+  },
+  {
+   "word": "بقوقل.",
+   "line": 11,
+   "start": 24.4,
+   "end": 25.02,
+   "matched": true
+  },
+  {
+   "word": "فراح",
+   "line": 13,
+   "start": 25.527,
+   "end": 25.027,
+   "matched": true,
+   "start_whisper": 25.13
+  },
+  {
+   "word": "للعيادة",
+   "line": 13,
+   "start": 25.527,
+   "end": 26.26,
+   "matched": true,
+   "start_whisper": 25.47
+  },
+  {
+   "word": "اللي",
+   "line": 13,
+   "start": 26.26,
+   "end": 26.72,
+   "matched": true
+  },
+  {
+   "word": "طلعت",
+   "line": 13,
+   "start": 26.72,
+   "end": 27.17,
+   "matched": true
+  },
+  {
+   "word": "له",
+   "line": 13,
+   "start": 27.17,
+   "end": 27.17,
+   "matched": false
+  },
+  {
+   "word": "أول",
+   "line": 13,
+   "start": 27.17,
+   "end": 27.71,
+   "matched": true
+  },
+  {
+   "word": "وحدة.",
+   "line": 13,
+   "start": 27.71,
+   "end": 27.915,
+   "matched": true
+  },
+  {
+   "word": "والأغرب؟",
+   "line": 15,
+   "start": 28.446,
+   "end": 29.002,
+   "matched": true,
+   "start_whisper": 28.3
+  },
+  {
+   "word": "هالعيادة…",
+   "line": 15,
+   "start": 29.468,
+   "end": 30.175,
+   "matched": true,
+   "start_whisper": 29.17
+  },
+  {
+   "word": "مو",
+   "line": 15,
+   "start": 30.553,
+   "end": 30.175,
+   "matched": true,
+   "start_whisper": 30.23
+  },
+  {
+   "word": "أحسن",
+   "line": 15,
+   "start": 30.553,
+   "end": 31.01,
+   "matched": true,
+   "start_whisper": 30.49
+  },
+  {
+   "word": "منك.",
+   "line": 15,
+   "start": 31.01,
+   "end": 31.454,
+   "matched": true
+  },
+  {
+   "word": "بس",
+   "line": 17,
+   "start": 31.5,
+   "end": 31.454,
+   "matched": true
+  },
+  {
+   "word": "عندها",
+   "line": 17,
+   "start": 31.913,
+   "end": 32.1,
+   "matched": true,
+   "start_whisper": 31.72
+  },
+  {
+   "word": "موقع.",
+   "line": 17,
+   "start": 32.1,
+   "end": 32.89,
+   "matched": true
+  },
+  {
+   "word": "بصمة",
+   "line": 17,
+   "start": 33.459,
+   "end": 32.929,
+   "matched": true,
+   "start_whisper": 32.89
+  },
+  {
+   "word": "رقمية",
+   "line": 17,
+   "start": 33.459,
+   "end": 33.87,
+   "matched": true,
+   "start_whisper": 33.31
+  },
+  {
+   "word": "تخلي",
+   "line": 17,
+   "start": 33.87,
+   "end": 34.34,
+   "matched": true
+  },
+  {
+   "word": "أي",
+   "line": 17,
+   "start": 34.34,
+   "end": 34.55,
+   "matched": true
+  },
+  {
+   "word": "أحد",
+   "line": 17,
+   "start": 34.55,
+   "end": 34.89,
+   "matched": true
+  },
+  {
+   "word": "يدور",
+   "line": 17,
+   "start": 34.89,
+   "end": 35.35,
+   "matched": true
+  },
+  {
+   "word": "عليها",
+   "line": 17,
+   "start": 35.35,
+   "end": 35.91,
+   "matched": true
+  },
+  {
+   "word": "يلقاها.",
+   "line": 17,
+   "start": 35.91,
+   "end": 36.76,
+   "matched": true
+  },
+  {
+   "word": "ولما",
+   "line": 19,
+   "start": 37.159,
+   "end": 37.22,
+   "matched": true,
+   "start_whisper": 36.76
+  },
+  {
+   "word": "المريض",
+   "line": 19,
+   "start": 37.22,
+   "end": 37.91,
+   "matched": true
+  },
+  {
+   "word": "ضغط",
+   "line": 19,
+   "start": 37.91,
+   "end": 38.24,
+   "matched": true
+  },
+  {
+   "word": "على",
+   "line": 19,
+   "start": 38.24,
+   "end": 38.59,
+   "matched": true
+  },
+  {
+   "word": "«احجز»…",
+   "line": 19,
+   "start": 38.59,
+   "end": 39.14,
+   "matched": true
+  },
+  {
+   "word": "ما",
+   "line": 19,
+   "start": 39.14,
+   "end": 39.294,
+   "matched": true
+  },
+  {
+   "word": "نطر",
+   "line": 19,
+   "start": 39.738,
+   "end": 39.294,
+   "matched": true,
+   "start_whisper": 39.45
+  },
+  {
+   "word": "أحد",
+   "line": 19,
+   "start": 39.738,
+   "end": 40.04,
+   "matched": true,
+   "start_whisper": 39.69
+  },
+  {
+   "word": "يرد",
+   "line": 19,
+   "start": 40.04,
+   "end": 40.46,
+   "matched": true
+  },
+  {
+   "word": "عليه",
+   "line": 19,
+   "start": 40.46,
+   "end": 40.82,
+   "matched": true
+  },
+  {
+   "word": "بالدايركت.",
+   "line": 19,
+   "start": 40.82,
+   "end": 41.871,
+   "matched": true
+  },
+  {
+   "word": "اختار",
+   "line": 21,
+   "start": 42.257,
+   "end": 42.4,
+   "matched": true,
+   "start_whisper": 41.9
+  },
+  {
+   "word": "الموعد",
+   "line": 21,
+   "start": 42.4,
+   "end": 43.0,
+   "matched": true
+  },
+  {
+   "word": "بنفسه،",
+   "line": 21,
+   "start": 43.0,
+   "end": 43.555,
+   "matched": true
+  },
+  {
+   "word": "ووصلته",
+   "line": 21,
+   "start": 44.028,
+   "end": 44.1,
+   "matched": true,
+   "start_whisper": 43.6
+  },
+  {
+   "word": "رسالة",
+   "line": 21,
+   "start": 44.1,
+   "end": 44.6,
+   "matched": true
+  },
+  {
+   "word": "تأكيد",
+   "line": 21,
+   "start": 44.6,
+   "end": 45.1,
+   "matched": true
+  },
+  {
+   "word": "على",
+   "line": 21,
+   "start": 45.1,
+   "end": 45.4,
+   "matched": true
+  },
+  {
+   "word": "الواتساب،",
+   "line": 21,
+   "start": 45.4,
+   "end": 46.187,
+   "matched": true
+  },
+  {
+   "word": "وقبل",
+   "line": 21,
+   "start": 46.77,
+   "end": 46.78,
+   "matched": true,
+   "start_whisper": 46.3
+  },
+  {
+   "word": "موعده",
+   "line": 21,
+   "start": 46.78,
+   "end": 47.4,
+   "matched": true
+  },
+  {
+   "word": "بيوم",
+   "line": 21,
+   "start": 47.4,
+   "end": 47.89,
+   "matched": true
+  },
+  {
+   "word": "وصله",
+   "line": 21,
+   "start": 47.89,
+   "end": 48.46,
+   "matched": true
+  },
+  {
+   "word": "تذكير.",
+   "line": 21,
+   "start": 48.46,
+   "end": 49.175,
+   "matched": true
+  },
+  {
+   "word": "يعني",
+   "line": 23,
+   "start": 49.738,
+   "end": 49.175,
+   "matched": true,
+   "start_whisper": 49.29
+  },
+  {
+   "word": "لا",
+   "line": 23,
+   "start": 49.738,
+   "end": 49.76,
+   "matched": true,
+   "start_whisper": 49.66
+  },
+  {
+   "word": "مكالمات",
+   "line": 23,
+   "start": 49.76,
+   "end": 50.77,
+   "matched": true
+  },
+  {
+   "word": "تضيع،",
+   "line": 23,
+   "start": 50.77,
+   "end": 51.313,
+   "matched": true
+  },
+  {
+   "word": "ولا",
+   "line": 23,
+   "start": 51.687,
+   "end": 51.7,
+   "matched": true,
+   "start_whisper": 51.34
+  },
+  {
+   "word": "مواعيد",
+   "line": 23,
+   "start": 51.7,
+   "end": 52.42,
+   "matched": true
+  },
+  {
+   "word": "تنسى،",
+   "line": 23,
+   "start": 52.42,
+   "end": 52.867,
+   "matched": true
+  },
+  {
+   "word": "ولا",
+   "line": 23,
+   "start": 53.28,
+   "end": 53.32,
+   "matched": true,
+   "start_whisper": 53.03
+  },
+  {
+   "word": "أحد",
+   "line": 23,
+   "start": 53.32,
+   "end": 53.59,
+   "matched": true
+  },
+  {
+   "word": "يظل",
+   "line": 23,
+   "start": 53.59,
+   "end": 53.96,
+   "matched": true
+  },
+  {
+   "word": "طول",
+   "line": 23,
+   "start": 53.96,
+   "end": 54.15,
+   "matched": true
+  },
+  {
+   "word": "اليوم",
+   "line": 23,
+   "start": 54.15,
+   "end": 54.63,
+   "matched": true
+  },
+  {
+   "word": "يلاحق",
+   "line": 23,
+   "start": 54.63,
+   "end": 55.1,
+   "matched": true
+  },
+  {
+   "word": "الدايركت.",
+   "line": 23,
+   "start": 55.1,
+   "end": 55.855,
+   "matched": true
+  },
+  {
+   "word": "زين،",
+   "line": 25,
+   "start": 56.466,
+   "end": 55.855,
+   "matched": true,
+   "start_whisper": 55.98
+  },
+  {
+   "word": "شكثر",
+   "line": 25,
+   "start": 56.466,
+   "end": 56.822,
+   "matched": true,
+   "start_whisper": 56.43
+  },
+  {
+   "word": "يكلفك",
+   "line": 25,
+   "start": 57.187,
+   "end": 57.44,
+   "matched": true,
+   "start_whisper": 56.99
+  },
+  {
+   "word": "هالشي؟",
+   "line": 25,
+   "start": 57.44,
+   "end": 58.18,
+   "matched": true
+  },
+  {
+   "word": "نفس",
+   "line": 27,
+   "start": 59.06,
+   "end": 59.06,
+   "matched": true
+  },
+  {
+   "word": "راتب",
+   "line": 27,
+   "start": 59.06,
+   "end": 59.17,
+   "matched": true
+  },
+  {
+   "word": "شهر",
+   "line": 27,
+   "start": 59.17,
+   "end": 59.58,
+   "matched": true
+  },
+  {
+   "word": "واحد",
+   "line": 27,
+   "start": 59.58,
+   "end": 60.16,
+   "matched": true
+  },
+  {
+   "word": "لدكتور",
+   "line": 27,
+   "start": 60.16,
+   "end": 60.98,
+   "matched": true
+  },
+  {
+   "word": "عندك.",
+   "line": 27,
+   "start": 60.98,
+   "end": 61.561,
+   "matched": true
+  },
+  {
+   "word": "٧٥٠",
+   "line": 27,
+   "start": 62.059,
+   "end": 62.88,
+   "matched": false,
+   "start_whisper": 61.6
+  },
+  {
+   "word": "دينار،",
+   "line": 27,
+   "start": 62.88,
+   "end": 63.59,
+   "matched": true
+  },
+  {
+   "word": "دفعة",
+   "line": 27,
+   "start": 63.59,
+   "end": 64.14,
+   "matched": true
+  },
+  {
+   "word": "وحدة،",
+   "line": 27,
+   "start": 64.14,
+   "end": 64.8,
+   "matched": true
+  },
+  {
+   "word": "بدون",
+   "line": 27,
+   "start": 64.8,
+   "end": 65.27,
+   "matched": true
+  },
+  {
+   "word": "اشتراك…",
+   "line": 27,
+   "start": 65.27,
+   "end": 66.144,
+   "matched": true
+  },
+  {
+   "word": "لين",
+   "line": 27,
+   "start": 66.541,
+   "end": 66.79,
+   "matched": true,
+   "start_whisper": 66.38
+  },
+  {
+   "word": "آخر",
+   "line": 27,
+   "start": 66.79,
+   "end": 67.26,
+   "matched": true
+  },
+  {
+   "word": "السنة",
+   "line": 27,
+   "start": 67.26,
+   "end": 67.65,
+   "matched": true
+  },
+  {
+   "word": "بس.",
+   "line": 27,
+   "start": 67.65,
+   "end": 68.54,
+   "matched": true
+  },
+  {
+   "word": "الفرق",
+   "line": 29,
+   "start": 68.65,
+   "end": 69.05,
+   "matched": true
+  },
+  {
+   "word": "إن",
+   "line": 29,
+   "start": 69.05,
+   "end": 69.57,
+   "matched": true
+  },
+  {
+   "word": "الراتب",
+   "line": 29,
+   "start": 69.57,
+   "end": 69.88,
+   "matched": true
+  },
+  {
+   "word": "تدفعه",
+   "line": 29,
+   "start": 69.88,
+   "end": 70.38,
+   "matched": true
+  },
+  {
+   "word": "كل",
+   "line": 29,
+   "start": 70.38,
+   "end": 70.59,
+   "matched": true
+  },
+  {
+   "word": "شهر…",
+   "line": 29,
+   "start": 70.59,
+   "end": 70.93,
+   "matched": true
+  },
+  {
+   "word": "والموقع",
+   "line": 29,
+   "start": 71.417,
+   "end": 71.94,
+   "matched": true,
+   "start_whisper": 71.23
+  },
+  {
+   "word": "يشتغل",
+   "line": 29,
+   "start": 71.94,
+   "end": 72.66,
+   "matched": true
+  },
+  {
+   "word": "لك",
+   "line": 29,
+   "start": 72.66,
+   "end": 72.66,
+   "matched": false
+  },
+  {
+   "word": "كل",
+   "line": 29,
+   "start": 72.66,
+   "end": 72.89,
+   "matched": true
+  },
+  {
+   "word": "يوم.",
+   "line": 29,
+   "start": 72.89,
+   "end": 73.299,
+   "matched": true
+  },
+  {
+   "word": "وانتبهت؟",
+   "line": 31,
+   "start": 73.791,
+   "end": 74.237,
+   "matched": true,
+   "start_whisper": 73.3
+  },
+  {
+   "word": "وصلت",
+   "line": 31,
+   "start": 74.777,
+   "end": 75.1,
+   "matched": true,
+   "start_whisper": 74.74
+  },
+  {
+   "word": "لآخر",
+   "line": 31,
+   "start": 75.1,
+   "end": 75.56,
+   "matched": true
+  },
+  {
+   "word": "الفيديو",
+   "line": 31,
+   "start": 75.56,
+   "end": 76.19,
+   "matched": true
+  },
+  {
+   "word": "لأنك",
+   "line": 31,
+   "start": 76.19,
+   "end": 76.54,
+   "matched": true
+  },
+  {
+   "word": "كنت",
+   "line": 31,
+   "start": 76.54,
+   "end": 76.81,
+   "matched": true
+  },
+  {
+   "word": "تبي",
+   "line": 31,
+   "start": 76.81,
+   "end": 76.81,
+   "matched": false
+  },
+  {
+   "word": "تعرف",
+   "line": 31,
+   "start": 76.81,
+   "end": 77.26,
+   "matched": true
+  },
+  {
+   "word": "الجواب.",
+   "line": 31,
+   "start": 77.26,
+   "end": 77.764,
+   "matched": true
+  },
+  {
+   "word": "مرضاك",
+   "line": 31,
+   "start": 78.301,
+   "end": 78.45,
+   "matched": true,
+   "start_whisper": 77.86
+  },
+  {
+   "word": "نفس",
+   "line": 31,
+   "start": 78.45,
+   "end": 78.96,
+   "matched": true
+  },
+  {
+   "word": "الشي…",
+   "line": 31,
+   "start": 78.96,
+   "end": 79.378,
+   "matched": true
+  },
+  {
+   "word": "بس",
+   "line": 31,
+   "start": 79.774,
+   "end": 79.378,
+   "matched": true,
+   "start_whisper": 79.45
+  },
+  {
+   "word": "لازم",
+   "line": 31,
+   "start": 79.774,
+   "end": 80.14,
+   "matched": true,
+   "start_whisper": 79.66
+  },
+  {
+   "word": "يلقونك",
+   "line": 31,
+   "start": 80.14,
+   "end": 80.88,
+   "matched": true
+  },
+  {
+   "word": "أول.",
+   "line": 31,
+   "start": 80.88,
+   "end": 81.228,
+   "matched": true
+  },
+  {
+   "word": "دزلي",
+   "line": 33,
+   "start": 81.817,
+   "end": 81.228,
+   "matched": true,
+   "start_whisper": 81.24
+  },
+  {
+   "word": "كلمة",
+   "line": 33,
+   "start": 81.817,
+   "end": 82.34,
+   "matched": true,
+   "start_whisper": 81.77
+  },
+  {
+   "word": "«موقع»",
+   "line": 33,
+   "start": 82.34,
+   "end": 82.83,
+   "matched": true
+  },
+  {
+   "word": "بالخاص،",
+   "line": 33,
+   "start": 82.83,
+   "end": 83.581,
+   "matched": true
+  },
+  {
+   "word": "وأوريك",
+   "line": 33,
+   "start": 84.039,
+   "end": 84.47,
+   "matched": true,
+   "start_whisper": 83.93
+  },
+  {
+   "word": "شلون",
+   "line": 33,
+   "start": 84.47,
+   "end": 84.9,
+   "matched": true
+  },
+  {
+   "word": "ممكن",
+   "line": 33,
+   "start": 84.9,
+   "end": 85.35,
+   "matched": true
+  },
+  {
+   "word": "يطلع",
+   "line": 33,
+   "start": 85.35,
+   "end": 85.9,
+   "matched": true
+  },
+  {
+   "word": "موقع",
+   "line": 33,
+   "start": 85.9,
+   "end": 86.21,
+   "matched": true
+  },
+  {
+   "word": "عيادتك.",
+   "line": 33,
+   "start": 86.21,
+   "end": 86.9,
+   "matched": true
+  }
+ ],
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.11,
+   "end": 5.0
+  },
+  {
+   "line": 3,
+   "start": 5.6,
+   "end": 9.94
+  },
+  {
+   "line": 5,
+   "start": 9.94,
+   "end": 11.68
+  },
+  {
+   "line": 7,
+   "start": 11.68,
+   "end": 17.56
+  },
+  {
+   "line": 9,
+   "start": 17.56,
+   "end": 20.11
+  },
+  {
+   "line": 11,
+   "start": 20.11,
+   "end": 25.02
+  },
+  {
+   "line": 13,
+   "start": 25.13,
+   "end": 28.3
+  },
+  {
+   "line": 15,
+   "start": 28.3,
+   "end": 31.5
+  },
+  {
+   "line": 17,
+   "start": 31.5,
+   "end": 36.76
+  },
+  {
+   "line": 19,
+   "start": 36.76,
+   "end": 41.9
+  },
+  {
+   "line": 21,
+   "start": 41.9,
+   "end": 49.18
+  },
+  {
+   "line": 23,
+   "start": 49.29,
+   "end": 55.98
+  },
+  {
+   "line": 25,
+   "start": 55.98,
+   "end": 58.18
+  },
+  {
+   "line": 27,
+   "start": 59.06,
+   "end": 68.54
+  },
+  {
+   "line": 29,
+   "start": 68.65,
+   "end": 73.3
+  },
+  {
+   "line": 31,
+   "start": 73.3,
+   "end": 81.24
+  },
+  {
+   "line": 33,
+   "start": 81.24,
+   "end": 86.9
+  }
+ ],
+ "match_rate": 0.976,
+ "silences": [
+  [
+   0.607938,
+   1.101875
+  ],
+  [
+   4.313875,
+   4.692438
+  ],
+  [
+   5.05275,
+   5.36425
+  ],
+  [
+   7.403313,
+   7.858812
+  ],
+  [
+   9.936687,
+   10.4895
+  ],
+  [
+   11.574,
+   12.201063
+  ],
+  [
+   14.186312,
+   14.756
+  ],
+  [
+   15.737,
+   16.214813
+  ],
+  [
+   17.405125,
+   17.909125
+  ],
+  [
+   18.918563,
+   19.47
+  ],
+  [
+   20.066875,
+   20.590375
+  ],
+  [
+   23.207875,
+   23.57675
+  ],
+  [
+   25.027062,
+   25.52725
+  ],
+  [
+   27.915188,
+   28.446438
+  ],
+  [
+   29.001812,
+   29.467562
+  ],
+  [
+   30.175,
+   30.5535
+  ],
+  [
+   31.453875,
+   31.913438
+  ],
+  [
+   32.929063,
+   33.458875
+  ],
+  [
+   36.770938,
+   37.159375
+  ],
+  [
+   39.293688,
+   39.737625
+  ],
+  [
+   41.870812,
+   42.257188
+  ],
+  [
+   43.555375,
+   44.02825
+  ],
+  [
+   46.18675,
+   46.7695
+  ],
+  [
+   49.175187,
+   49.73775
+  ],
+  [
+   51.313437,
+   51.687
+  ],
+  [
+   52.866937,
+   53.27975
+  ],
+  [
+   55.854625,
+   56.466313
+  ],
+  [
+   56.82225,
+   57.186813
+  ],
+  [
+   58.472313,
+   59.038688
+  ],
+  [
+   61.561375,
+   62.058813
+  ],
+  [
+   63.675375,
+   64.02625
+  ],
+  [
+   64.892188,
+   65.206688
+  ],
+  [
+   66.14375,
+   66.540688
+  ],
+  [
+   67.787813,
+   68.592313
+  ],
+  [
+   70.929563,
+   71.41675
+  ],
+  [
+   73.298563,
+   73.791
+  ],
+  [
+   74.237437,
+   74.777313
+  ],
+  [
+   77.764313,
+   78.301438
+  ],
+  [
+   79.377562,
+   79.773625
+  ],
+  [
+   81.22825,
+   81.817375
+  ],
+  [
+   83.581063,
+   84.038875
+  ],
+  [
+   86.917563,
+   87.40575
+  ]
+ ],
+ "onsets_moved": 49
+}

@@ -10,6 +10,8 @@ L=$(node styles/<style>/tools/scene-frames.mjs videos/<slug>)      # "S01:66 S02
 node tools/render-keyframes.mjs <Composition> videos/<slug>/keyframes $L
 python3 tools/contact-sheet.py videos/<slug>/keyframes/contact-sheet.png 6 videos/<slug>/keyframes/S*.png
 ```
+`cozy-toon` (SVG, no `--gl`): `L=$(node styles/cozy-toon/tools/shot-frames.mjs videos/<slug>)` gives each shot's start and end; for a key moment use its word's frame + 8. After any change to shared components, re-render every approved still and diff it against the approved one.
+
 `story-telling`: `L=$(node styles/story-telling/tools/shot-frames.mjs videos/<slug>)` gives each shot's start and end (`01a:6 01b:89 …`); render them with `GL=angle`, and look at both ends of every shot: the start shows what the first word names, the end what the last action leaves. In zsh, pass the list as `${=L}`.
 In zsh, write the list as `${=L}`.
 
