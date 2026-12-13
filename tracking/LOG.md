@@ -5,7 +5,7 @@ Each entry: date · what changed · where · outcome / approval.
 ## 2026-12-13: cozy-toon 0.6.0 approved; plugin video-skill 0.5.0
 - User: "Skip, approve style" (no second-VO test, as for story-telling; DECISIONS.md).
 - Style 0.6.0 approved on its pilot «راتب شهر واحد»; `templates/film.ts` + `templates/shots.tsx` (checked by scaffolding a throwaway video and typechecking it), `tools/shot-frames.mjs`; §14 closed, §15 says how a video is built.
-- Plugin 0.5.0: ships cozy-toon and `examples/clinic-toon`; make-video SKILL, storyboard, sound and render guides cover cozy-toon. Committed, not pushed.
+- Plugin 0.5.0: ships cozy-toon and `examples/clinic-toon`; make-video SKILL, storyboard, sound and render guides cover cozy-toon. Committed (15039d5), not pushed.
 
 ## 2026-12-13: cozy-toon pilot: finals approved
 - User: "Approve finals". Style → 0.5.2-draft. Next: second-VO test or skip (user's choice). Nothing committed.

@@ -39,7 +39,7 @@ User asked to copy the style of a reference video (17.9 s, English VO) and save 
 - **Second test approved** by the user (2026-12-08). Style → 0.7.0. All creation checks passed.
 - The pictogram-motion arc-caption changes are still waiting on the user's list of changes.
 
-## Now: style `cozy-toon` 0.6.0 **approved** (2026-12-13, no second test: user's choice); plugin video-skill 0.5.0 committed, not pushed
+## Now: style `cozy-toon` 0.6.0 **approved** (2026-12-13, no second test: user's choice); plugin video-skill 0.5.0 committed (15039d5), not pushed
 - Plugin 0.5.0 ships `cozy-toon` (templates, `tools/shot-frames.mjs`) and the example `examples/clinic-toon` (the pilot «راتب شهر واحد»); make-video guide covers cozy-toon. Built with `node tools/build-plugin.mjs`; committed locally, **not pushed** (waiting on the user).
 User sent `Video 01.mp4` (20.0 s, 720×1280, 24 fps) and asked for a new style. Analysed: frames every 0.5 s and 0.25 s, every frame round the 4 shot changes, colours sampled, sizes measured, audio level + spectrogram.
 - Look: one ball-headed cartoon character (stick limbs, charcoal outfit) in a warm beige room (sofa, table, bookshelf, wall clock, light beam). A mood arc told by the face and floating symbols: calm → pile-up (alert / chat bubbles orbiting the head, sweat, vibration) → shock → turn (phone down, stands, sleeves up, clock spins) → action (✓ / trophy bubbles) → care (drinks water) → proud. Transitions: one dissolve, one run-through, two hard cuts.
