@@ -3,7 +3,7 @@
 > Read this first in every new session, then `tracking/LOG.md` (history) and `DECISIONS.md` (agreed rules).
 > Update this file at the end of every work step: **Now**, **Next**, **Waiting on the user**.
 
-_Last updated: 2026-12-13 (story-telling 0.3.0 approved without a second test; plugin 0.4.0 built, not committed)_
+_Last updated: 2026-12-13 (story-telling 0.3.0 approved without a second test; plugin 0.4.0 committed 72e3234 and pushed)_
 
 ## Project in one line
 A reusable Remotion video system: pick a **style** and an orientation, give a **script and a voice-over**, and get an MP4 that follows the style. Right now we are running the **pilot** of the first style, `styles/pictogram-motion/`, on the dental-booking video `videos/2026-12-08-dental-booking/`. The Skill itself is built only after the pilot is approved.
@@ -39,7 +39,7 @@ User asked to copy the style of a reference video (17.9 s, English VO) and save 
 - **Second test approved** by the user (2026-12-08). Style → 0.7.0. All creation checks passed.
 - The pictogram-motion arc-caption changes are still waiting on the user's list of changes.
 
-## Now: style `story-telling` 0.3.0 **approved** (2026-12-13, no second test: user's choice); plugin video-skill 0.4.0 built, not committed
+## Now: style `story-telling` 0.3.0 **approved** (2026-12-13, no second test: user's choice); plugin video-skill 0.4.0 committed (72e3234) and pushed
 - **Pilot** `videos/2026-12-12-empty-chair/` (user's script + Kuwaiti VO, 91.45 s): timing done (`styles/story-telling/tools/timing-fine.py`), `storyboard.md` v1 **approved**, 27 shots. Vertical keyframes v04 rendered (`keyframes/v04/contact-sheet.png`; K1–K5 = 01, 07, 17, 19, 27): **sent back** (pictures do not follow the voice). User chose "Drop them all" → `storyboard-v2.md` **approved**. Keyframes v06: 8 shots, start + end (`keyframes/v06/review-sheet.png`), **approved**. Horizontal 01 / 27: `keyframes/h02/`, **approved**. Motion draft v01: `drafts/motion-v01-540p.mp4`, **approved** (2026-12-13). Sound draft v02: `drafts/sound-v02-540p.mp4`, **approved** (2026-12-13). Finals: `final/empty-chair-vertical-1080p.mp4` + `-horizontal-1080p.mp4`, **approved** (2026-12-13). Pilot film done.
 From a user reference reel (study copy `videos/_refs/story-telling/`, git-ignored). A sliced-open cartoon world (outlined 3D, street above, rooms below), told as a chain of problems and fixes: one clause = one shot, cut on «لكن / فـ / و»; one caption word at a time (Cairo 900), yellow label pills, ✓ / ✗ verdicts, drawn arrows, flash cuts, no music.
 - `styles/story-telling/style.md` + `references/` + look-test components. Look test: `videos/_checks/story-telling-spike/look-test-540p.mp4` (4 s, silent, our own neutral scene).
@@ -110,13 +110,13 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - Stills: `videos/2026-12-08-dental-booking/keyframes/v04/` (`sheet-v.png`, `sheet-h.png`). Test clip (0–22 s, mastered): `drafts/v04-arc-test.mp4`. Sync check at 8 onsets: `drafts/v04-arc-sync-check.png`.
 
 ## Next
-- `story-telling`: commit + push plugin 0.4.0 (on the user's go-ahead), then update the installed plugin (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`).
+- `story-telling`: update the installed plugin (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`).
 - Plugin 0.3.0 installed and the workspace `~/Desktop/Skill test` refreshed (2026-12-11). Next: the first real production video in `lowpoly-diorama` (the check a rebuild can't give: a new story).
 - Skill (phase 10) **built** (SKILL-PLAN.md → "Built"): generic engine (contract + generated registry; 30/30 stills identical), STYLE-SCHEMA.md + check, specs → scenes tool, make-video skill, plugin build + marketplace (validated), end-to-end test from a fresh workspace (3-scene video to a mastered 1080p final). Git: pushed to the private repo https://github.com/WalidCherifi31/video-skill (2026-12-09). A plugin release = bump `skill/plugin.json` version, `node tools/build-plugin.mjs`, commit, push.
 - After approval: render + master full draft v04; then write the remaining rebuild gaps into style.md; then the Skill build.
 
 ## Waiting on the user
-- **`story-telling`:** go-ahead to commit and push story-telling 0.3.0 + plugin 0.4.0. Other open choices: style.md §14.
+- **`story-telling`:** update the installed plugin to 0.4.0 (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`, restart Claude Code). Other open choices: style.md §14.
 - **Plugin 0.3.0:** restart Claude Code once so the updated make-video skill loads.
 - Nothing for teal-noir: approved and shipped.
 - **kinetic-editorial 0.8.0 SFX −65 %**: listen to a draft with the quieter SFX (quiet roles like `count.tick` or a ring under speech may now be hard to hear). Plugin 0.1.2 is pushed.
