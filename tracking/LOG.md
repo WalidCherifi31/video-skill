@@ -5,7 +5,7 @@ Each entry: date · what changed · where · outcome / approval.
 ## 2026-12-15: mint-arch 0.6.0 approved; plugin video-skill 0.6.0
 - User: "Skip, release it" (no second-VO test, as for story-telling and cozy-toon; DECISIONS.md).
 - Style 0.6.0 approved on its pilot «ما طلعت بالجواب»; `templates/film.ts` + `templates/shots.tsx` (checked by scaffolding a throwaway video and typechecking it), `tools/scene-frames.mjs`; §14 closed, §15 says how a video is built.
-- Plugin 0.6.0: ships mint-arch and `examples/clinic-arch`; make-video SKILL, storyboard, sound and render guides cover mint-arch. Committed; not pushed (waiting on the user).
+- Plugin 0.6.0: ships mint-arch and `examples/clinic-arch`; make-video SKILL, storyboard, sound and render guides cover mint-arch. Committed (8ad7e3d); pushed on the user's go-ahead ("Push it").
 
 ## 2026-12-15: mint-arch pilot finals approved
 - User: "Approve finals". Style 0.5.3-draft. Pilot «ما طلعت بالجواب» approved end to end. Next: second-VO test or skip (user's call), then templates + plugin.

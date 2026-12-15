@@ -3,7 +3,7 @@
 > Read this first in every new session, then `tracking/LOG.md` (history) and `DECISIONS.md` (agreed rules).
 > Update this file at the end of every work step: **Now**, **Next**, **Waiting on the user**.
 
-_Last updated: 2026-12-15 (`mint-arch` 0.6.0 approved; plugin 0.6.0 committed, push waiting on the user)_
+_Last updated: 2026-12-15 (`mint-arch` 0.6.0 approved; plugin 0.6.0 pushed)_
 
 ## Project in one line
 A reusable Remotion video system: pick a **style** and an orientation, give a **script and a voice-over**, and get an MP4 that follows the style. Right now we are running the **pilot** of the first style, `styles/pictogram-motion/`, on the dental-booking video `videos/2026-12-08-dental-booking/`. The Skill itself is built only after the pilot is approved.
@@ -39,8 +39,8 @@ User asked to copy the style of a reference video (17.9 s, English VO) and save 
 - **Second test approved** by the user (2026-12-08). Style → 0.7.0. All creation checks passed.
 - The pictogram-motion arc-caption changes are still waiting on the user's list of changes.
 
-## Now: style `mint-arch` 0.6.0 **approved** (2026-12-15, no second test: user's choice); plugin video-skill 0.6.0 committed, not pushed
-- Plugin 0.6.0 ships `mint-arch` (templates, `tools/scene-frames.mjs`) and the example `examples/clinic-arch` (the pilot «ما طلعت بالجواب»); the make-video guide covers mint-arch. Built with `node tools/build-plugin.mjs`; committed; **push waits on the user**.
+## Now: style `mint-arch` 0.6.0 **approved** (2026-12-15, no second test: user's choice); plugin video-skill 0.6.0 committed (8ad7e3d) and pushed
+- Plugin 0.6.0 ships `mint-arch` (templates, `tools/scene-frames.mjs`) and the example `examples/clinic-arch` (the pilot «ما طلعت بالجواب»); the make-video guide covers mint-arch. Built with `node tools/build-plugin.mjs`; committed (8ad7e3d) and **pushed** to `WalidCherifi31/video-skill` (2026-12-15).
 
 History of the style (from a user reference reel, 2026-12-14):
 - Reel downloaded and analysed (64.7 s, 1080×1920, 30 fps, Egyptian Arabic VO, voice only, −14.2 LUFS). Study copy `videos/_refs/mint-arch/` (git-ignored). The reel is a third-party brand's ad: style only; no script, brand or CTA copied.
@@ -143,7 +143,7 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - Stills: `videos/2026-12-08-dental-booking/keyframes/v04/` (`sheet-v.png`, `sheet-h.png`). Test clip (0–22 s, mastered): `drafts/v04-arc-test.mp4`. Sync check at 8 onsets: `drafts/v04-arc-sync-check.png`.
 
 ## Next
-- `mint-arch`: push plugin 0.6.0 (on the user's go-ahead), update the installed plugin; the first production video in mint-arch is the real second test.
+- `mint-arch`: update the installed plugin to 0.6.0; the first production video in mint-arch is the real second test.
 - `cozy-toon`: update the installed plugin to 0.5.0 (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`, restart Claude Code). The first production video in cozy-toon is the real second test.
 - `story-telling`: update the installed plugin (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`).
 - Plugin 0.3.0 installed and the workspace `~/Desktop/Skill test` refreshed (2026-12-11). Next: the first real production video in `lowpoly-diorama` (the check a rebuild can't give: a new story).
@@ -151,7 +151,7 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - After approval: render + master full draft v04; then write the remaining rebuild gaps into style.md; then the Skill build.
 
 ## Waiting on the user
-- **`mint-arch` / plugin 0.6.0:** push the release commit to `WalidCherifi31/video-skill` (on your go-ahead), then update the installed plugin (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`, restart Claude Code); the first production video is the real test.
+- **`mint-arch` / plugin 0.6.0 (pushed):** update the installed plugin (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`, restart Claude Code); the first production video is the real test.
 - **`cozy-toon`:** update the installed plugin to 0.5.0 (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`, restart Claude Code); the first production video is the real test.
 - **`story-telling`:** update the installed plugin to 0.4.0 (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`, restart Claude Code). Other open choices: style.md §14.
 - **Plugin 0.3.0:** restart Claude Code once so the updated make-video skill loads.
