@@ -3,7 +3,7 @@
 > Read this first in every new session, then `tracking/LOG.md` (history) and `DECISIONS.md` (agreed rules).
 > Update this file at the end of every work step: **Now**, **Next**, **Waiting on the user**.
 
-_Last updated: 2026-12-13 (`cozy-toon` 0.6.0 approved, no second test; plugin video-skill 0.5.0 pushed)_
+_Last updated: 2026-12-15 (`mint-arch` 0.6.0 approved; plugin 0.6.0 committed, push waiting on the user)_
 
 ## Project in one line
 A reusable Remotion video system: pick a **style** and an orientation, give a **script and a voice-over**, and get an MP4 that follows the style. Right now we are running the **pilot** of the first style, `styles/pictogram-motion/`, on the dental-booking video `videos/2026-12-08-dental-booking/`. The Skill itself is built only after the pilot is approved.
@@ -39,7 +39,23 @@ User asked to copy the style of a reference video (17.9 s, English VO) and save 
 - **Second test approved** by the user (2026-12-08). Style → 0.7.0. All creation checks passed.
 - The pictogram-motion arc-caption changes are still waiting on the user's list of changes.
 
-## Now: style `cozy-toon` 0.6.0 **approved** (2026-12-13, no second test: user's choice); plugin video-skill 0.5.0 committed (15039d5) and pushed
+## Now: style `mint-arch` 0.6.0 **approved** (2026-12-15, no second test: user's choice); plugin video-skill 0.6.0 committed, not pushed
+- Plugin 0.6.0 ships `mint-arch` (templates, `tools/scene-frames.mjs`) and the example `examples/clinic-arch` (the pilot «ما طلعت بالجواب»); the make-video guide covers mint-arch. Built with `node tools/build-plugin.mjs`; committed; **push waits on the user**.
+
+History of the style (from a user reference reel, 2026-12-14):
+- Reel downloaded and analysed (64.7 s, 1080×1920, 30 fps, Egyptian Arabic VO, voice only, −14.2 LUFS). Study copy `videos/_refs/mint-arch/` (git-ignored). The reel is a third-party brand's ad: style only; no script, brand or CTA copied.
+- Look: near-white ground + mint glow arch; green-outlined arch frames with flat avatar busts (1, 2 or 3 in a row); stacked headline (1–3 centred lines, normal 80 px + big 120–145 px, key words green) built word by word with a 0.17 s blur-in = the full caption track; numbered chapter chip; UI props on their words (bubbles, week chips, phone + notification, product cards, clock card, stamp, columns); quick 5–6 frame crossfades, rare hard cuts; no camera; green = good, red `#DF3C44` = problem. Font: Cairo 900 (closest match).
+- `styles/mint-arch/style.md` + `references/` (sheets only).
+- User settled (2026-12-14): name kept `mint-arch`; voice + soft UI SFX, no music; hero object in the arch = 3D with three.js.
+- **Pilot** `videos/2026-12-14-not-in-the-answer/` (user's script + Kuwaiti female VO, 81.1 s, no brand named): timing done (134 words, fine pass). `storyboard.md` v1: 19 scenes, chips ①–③, 3D dental chair at 02 and 18, «موقع» end card; K1–K5 = 02, 04, 09, 11, 16. **Approved as proposed** (user, 2026-12-14).
+- **Engine built** (style 0.2.0-draft) and **keyframes v01** rendered: `keyframes/v01/` K1 (02, 3D chair) · K2 (04, five clinics + you) · K3 (09, ghost + «مو موجودة») · K4 (11, website card) · K5 (16, price), `contact-sheet.png`, `compare-reference.png`. **Approved** (user, 2026-12-14).
+- **Horizontal layout** built (style 0.3.0-draft: stage band left, headline column right) + end card (19): `keyframes/h01/` H1 (02), H5 (19), `horizontal-sheet.png`, `V19.png`. **Approved** (user, 2026-12-14). Approved K1–K5 unchanged (byte-identical).
+- **Motion draft v01**: all 19 scenes built, `videos/2026-12-14-not-in-the-answer/drafts/motion-v01-540p.mp4` (vertical 540p, voice only, −14 LUFS). **Approved** (user, 2026-12-14).
+- **Sound draft v01**: `videos/2026-12-14-not-in-the-answer/drafts/sound-v01-540p.mp4` (voice + soft UI SFX, 14.8 dB under the voice, −14 LUFS). **Approved** (user, 2026-12-14).
+- **Finals**: `videos/2026-12-14-not-in-the-answer/final/` vertical + horizontal 1080p, −14 LUFS (horizontal fixed: wider text column, stage × 0.84). **Approved** (user, 2026-12-15).
+- Second-VO test **skipped** (user: "Skip, release it", 2026-12-15); style 0.6.0 approved and released in plugin 0.6.0.
+
+## Earlier: style `cozy-toon` 0.6.0 **approved** (2026-12-13, no second test: user's choice); plugin video-skill 0.5.0 committed (15039d5) and pushed
 - Plugin 0.5.0 ships `cozy-toon` (templates, `tools/shot-frames.mjs`) and the example `examples/clinic-toon` (the pilot «راتب شهر واحد»); make-video guide covers cozy-toon. Built with `node tools/build-plugin.mjs`; committed and **pushed** to `WalidCherifi31/video-skill` (2026-12-13).
 User sent `Video 01.mp4` (20.0 s, 720×1280, 24 fps) and asked for a new style. Analysed: frames every 0.5 s and 0.25 s, every frame round the 4 shot changes, colours sampled, sizes measured, audio level + spectrogram.
 - Look: one ball-headed cartoon character (stick limbs, charcoal outfit) in a warm beige room (sofa, table, bookshelf, wall clock, light beam). A mood arc told by the face and floating symbols: calm → pile-up (alert / chat bubbles orbiting the head, sweat, vibration) → shock → turn (phone down, stands, sleeves up, clock spins) → action (✓ / trophy bubbles) → care (drinks water) → proud. Transitions: one dissolve, one run-through, two hard cuts.
@@ -127,6 +143,7 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - Stills: `videos/2026-12-08-dental-booking/keyframes/v04/` (`sheet-v.png`, `sheet-h.png`). Test clip (0–22 s, mastered): `drafts/v04-arc-test.mp4`. Sync check at 8 onsets: `drafts/v04-arc-sync-check.png`.
 
 ## Next
+- `mint-arch`: push plugin 0.6.0 (on the user's go-ahead), update the installed plugin; the first production video in mint-arch is the real second test.
 - `cozy-toon`: update the installed plugin to 0.5.0 (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`, restart Claude Code). The first production video in cozy-toon is the real second test.
 - `story-telling`: update the installed plugin (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`).
 - Plugin 0.3.0 installed and the workspace `~/Desktop/Skill test` refreshed (2026-12-11). Next: the first real production video in `lowpoly-diorama` (the check a rebuild can't give: a new story).
@@ -134,6 +151,7 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - After approval: render + master full draft v04; then write the remaining rebuild gaps into style.md; then the Skill build.
 
 ## Waiting on the user
+- **`mint-arch` / plugin 0.6.0:** push the release commit to `WalidCherifi31/video-skill` (on your go-ahead), then update the installed plugin (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`, restart Claude Code); the first production video is the real test.
 - **`cozy-toon`:** update the installed plugin to 0.5.0 (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`, restart Claude Code); the first production video is the real test.
 - **`story-telling`:** update the installed plugin to 0.4.0 (`/plugin marketplace update video-skill`, `/plugin update video-skill@video-skill`, restart Claude Code). Other open choices: style.md §14.
 - **Plugin 0.3.0:** restart Claude Code once so the updated make-video skill loads.
@@ -150,6 +168,7 @@ User asked, before the gap fixes: (1) one grid kind, not all at once; (2) remove
 - Disk: freed (50 GB). `node_modules` had been removed with the cleanup; reinstalled with `npm ci` from the lockfile (2026-12-08).
 
 ## Where things are
+- Approved style: `styles/mint-arch/style.md` 0.6.0 (+ `references/`); pilot `videos/2026-12-14-not-in-the-answer/`; study copy `videos/_refs/mint-arch/`
 - Approved style: `styles/cozy-toon/style.md` 0.6.0 (+ `references/`); pilot `videos/2026-12-13-one-month-salary/`; study copy `videos/_refs/cozy-toon/`
 - New style draft: `styles/story-telling/style.md` (+ `references/`); look test `videos/_checks/story-telling-spike/`
 - New style draft: `styles/lowpoly-diorama/style.md` (+ `references/`); 3D spike `videos/_checks/lowpoly-spike/`

@@ -21,6 +21,7 @@ const EXAMPLES = [
 	{name: 'clinic-lowpoly', from: 'videos/2026-12-10-clinic-night-message', brands: ['dental-clinic']},
 	{name: 'clinic-story', from: 'videos/2026-12-12-empty-chair', brands: [], skip: ['storyboard.md', 'voice-vs-picture.html', 'voice-vs-picture.png', 'render-keys.sh', 'render-wide.sh']},
 	{name: 'clinic-toon', from: 'videos/2026-12-13-one-month-salary', brands: []},
+	{name: 'clinic-arch', from: 'videos/2026-12-14-not-in-the-answer', brands: []},
 ];
 const ENGINE = ['src/index.ts', 'src/Root.tsx', 'src/contract.ts', 'src/assets.d.ts', 'package.json', 'package-lock.json', 'remotion.config.ts', 'tsconfig.json', 'STYLE-SCHEMA.md'];
 const TOOLS = ['align.py', 'refine_onsets.py', 'captions.py', 'sfx_peaks.py', 'master.py', 'contact-sheet.py', 'timing.sh', 'render-keyframes.mjs', 'register.mjs', 'check-style.mjs', 'new-video.mjs'];

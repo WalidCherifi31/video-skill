@@ -2,6 +2,62 @@
 
 Each entry: date · what changed · where · outcome / approval.
 
+## 2026-12-15: mint-arch 0.6.0 approved; plugin video-skill 0.6.0
+- User: "Skip, release it" (no second-VO test, as for story-telling and cozy-toon; DECISIONS.md).
+- Style 0.6.0 approved on its pilot «ما طلعت بالجواب»; `templates/film.ts` + `templates/shots.tsx` (checked by scaffolding a throwaway video and typechecking it), `tools/scene-frames.mjs`; §14 closed, §15 says how a video is built.
+- Plugin 0.6.0: ships mint-arch and `examples/clinic-arch`; make-video SKILL, storyboard, sound and render guides cover mint-arch. Committed; not pushed (waiting on the user).
+
+## 2026-12-15: mint-arch pilot finals approved
+- User: "Approve finals". Style 0.5.3-draft. Pilot «ما طلعت بالجواب» approved end to end. Next: second-VO test or skip (user's call), then templates + plugin.
+
+## 2026-12-14: mint-arch pilot finals
+- `videos/2026-12-14-not-in-the-answer/final/`: vertical 1080×1920 + horizontal 1920×1080, 82.6 s, −14.0 LUFS / −1.5 dBTP.
+- Horizontal fixed (style 0.5.2-draft): the first render stopped on «"شنو أحسن عيادة أسنان» (69 px in a 780 px column, floor 72) → column lines ≤ 840 px, same centre; stage band × 0.86 → × 0.84 so the 08 chip and 17 week row fit. All 35 headlines checked in horizontal. Waiting on approval. Nothing committed.
+
+## 2026-12-14: mint-arch sound draft v01 approved
+- User: "Approve sound". Style 0.5.1-draft. Next: finals (vertical + horizontal 1080p).
+
+## 2026-12-14: mint-arch pilot sound draft v01
+- Style 0.5.0-draft: `components/sfx.ts` (sounds placed from what each scene draws; crossfades silent; same role within 0.25 s once); engine plays VO + cues, `mix` stems.
+- Pilot kit: 12 Soundza sounds reused from the approved cozy-toon pilot (`from_kit`). 14 story cues (typing, phone whooshes, scans, tap).
+- `videos/2026-12-14-not-in-the-answer/drafts/sound-v01-540p.mp4` (−14.0 LUFS / −1.5 dBTP); SFX 14.8 dB under the voice. Waiting on approval. Nothing committed.
+
+## 2026-12-14: mint-arch motion draft v01 approved
+- User: "Approve motion". Style 0.4.1-draft. Next: sound draft (soft UI SFX).
+
+## 2026-12-14: mint-arch pilot motion draft v01
+- All 19 scenes built (phone chat, AI picks card, flying pages, photo profile + scan, linked five, site scan, AI cards that know DR, booking + two notifications, patients + week row, green chair + «عيادتك» tag). Style 0.4.0-draft (UI kit: Phone, Bubble, Typing, Notice, Confetti).
+- `videos/2026-12-14-not-in-the-answer/drafts/motion-v01-540p.mp4` (vertical, voice only, −14.0 LUFS / −1.5 dBTP). Checked 18 cuts + 28 action words; three fixes (empty bubble 03, chip on phone 08, card at edge 14). Waiting on approval. Nothing committed.
+
+## 2026-12-14: mint-arch horizontal H1 / H5 approved
+- User: "Approve horizontal". Style 0.3.1-draft. Next: all 19 scenes, motion draft v01.
+
+## 2026-12-14: mint-arch horizontal layout + end card (H1 / H5)
+- Style 0.3.0-draft: horizontal = stage band (vertical y 540–1796, × 0.86) left, headline column right; `glow` per scene; `Confetti`; pilot scene 19 end card built.
+- Pilot `keyframes/h01/` H1 (02) @175, H5 (19) @2415, `horizontal-sheet.png`, `V19.png`. Approved K1–K5 re-rendered byte-identical. Waiting on approval.
+
+## 2026-12-14: mint-arch pilot keyframes v01 approved
+- User: "Approve keyframes". Style 0.2.1-draft. Next: horizontal layout, H = 02 and 19.
+
+## 2026-12-14: mint-arch engine + pilot keyframes v01
+- Engine (style 0.2.0-draft): `MintFilm.tsx`, `Headline.tsx` (storyboard notation → stacked headline; word-track and stage-overlap checks throw), `stage.tsx` (ground, glow arch, arches, avatars, marks), `Chair3D.tsx` (three.js dental chair + podium), fonts + palette in the style folder. Typecheck clean; `check-style` passes.
+- Pilot `shots.tsx` + `film.ts`; keyframes v01 K1–K5 (`videos/2026-12-14-not-in-the-answer/keyframes/v01/`, `contact-sheet.png`, `compare-reference.png`). Waiting on approval.
+
+## 2026-12-14: mint-arch pilot storyboard v1 approved
+- User: "Approve as proposed" (cast as written, chips ①–③, «موقع» end card). Style 0.1.3-draft. Next: engine + keyframes K1–K5.
+
+## 2026-12-14: mint-arch pilot «ما طلعت بالجواب»: timing + storyboard v1
+- User gave the pilot script + VO (Kuwaiti female voice, 81.1 s; website offer to clinic owners, AI-search angle). Folder `videos/2026-12-14-not-in-the-answer/` (Script.md, vo.mp3, VIDEO.md).
+- Timing: `tools/timing.sh` + fine pass, 134 words, 0.09–80.76 s; checked against the pauses.
+- `storyboard.md` v1: 19 scenes, chips ① ليش ما طلعت؟ / ② العيادات الخمس / ③ اللي نسويه, 3D dental chair at the hook (02) and the return (18), «موقع» end card; K1–K5 = 02, 04, 09, 11, 16. Every script word in the headlines (diff). Style 0.1.2-draft. Waiting on approval.
+
+## 2026-12-14: new style `mint-arch` (working name) started from a user reference reel
+- User sent an Instagram reel (a third-party loyalty-card ad for barbershops) and asked for a new style. Downloaded with yt-dlp (64.7 s, 1080×1920, 30 fps); study copy `videos/_refs/mint-arch/` (git-ignored).
+- Analysed: frames every 0.5 s, 0.1 s strips round five scene changes, every frame round the three hard cuts and one word reveal, colours sampled, text bands measured, VO transcribed (pace only), loudness, spectrogram + high-band check for SFX, headline font compared with Cairo / Alexandria (`videos/_checks/font-cmp/`).
+- Findings: near-white ground with a mint glow arch; green-outlined arch frames holding flat avatar busts; stacked headline (1–3 lines, normal + big, key words green) built word by word with a 0.17 s blur-in; numbered chapter chip; UI props (bubbles, week chips, phone notifications, cards, clock card, stamp); quick crossfades; no camera; voice only (no music, no SFX), −14.2 LUFS.
+- `styles/mint-arch/style.md` 0.1.0-draft (all sections) + `references/` (sheets only). Open choices for the user: name, sound, the 3D chair, pilot brand + script, horizontal layout. Not committed.
+- User settled: name kept `mint-arch`; voice + soft UI SFX, no music; hero object = 3D with three.js (style 0.1.1-draft, DECISIONS.md). Still open: pilot brand + script + VO; horizontal layout (at the horizontal keyframes).
+
 ## 2026-12-13: cozy-toon 0.6.0 approved; plugin video-skill 0.5.0
 - User: "Skip, approve style" (no second-VO test, as for story-telling; DECISIONS.md).
 - Style 0.6.0 approved on its pilot «راتب شهر واحد»; `templates/film.ts` + `templates/shots.tsx` (checked by scaffolding a throwaway video and typechecking it), `tools/shot-frames.mjs`; §14 closed, §15 says how a video is built.
